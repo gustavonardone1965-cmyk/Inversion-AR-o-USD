@@ -1,11 +1,859 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="refresh" content="0; url=FCI_PF_USD.html">
-  <title>Redirigiendo...</title>
-</head>
-<body>
-  <p>Si no eres redirigido automáticamente, <a href="FCI_PF_USD.html">haz clic aquí</a>.</p>
-</body>
-</html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pesos o dólares 2027</title>
+<meta name="claude:search" content="Tablero para vivir de intereses en pesos y decidir cuándo comprar dólares en la Argentina de 2027. Tiene un plan de acción con fechas y montos, el mes para cambiar de moneda, el capital necesario para vivir de intereses, dólar futuro, tasas proyectadas y avisos antes de cada vencimiento.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#dff1f7;--ink:#06222e;--mut:#3f5a66;--card:#fff;--line:#b5d3de;--soft:#c9e5ee;--hot:#d6125f;--hotbg:#ff2e7e;--ok:#0b6b52;--bad:#b3261e}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;line-height:1.1;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(25px,3.4vw,34px)}p{margin:0 0 10px;max-width:72ch}.w{max-width:1240px;margin:auto;padding:0 20px}section{padding:44px 0}
+.mut{color:var(--mut)}small,.s{font-size:13.5px}button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:8px;min-height:44px;padding:0 18px;background:var(--ink);color:#fff;font-weight:600}
+:focus-visible{outline:3px solid var(--hotbg);outline-offset:2px}a{color:inherit;text-underline-offset:3px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th{font-weight:600;text-align:right;font-size:13.5px;color:var(--mut);padding:8px 10px;vertical-align:bottom}
+td{text-align:right;padding:11px 10px;border-top:1px solid var(--line);vertical-align:top}th:first-child,td:first-child,.l{text-align:left!important}td small{display:block;color:var(--mut)}
+.ok{color:var(--ok);font-weight:650}.bad{color:var(--bad);font-weight:650}tr.sel td{background:var(--soft)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:14px}#tab,#cal,#pos{min-width:760px}#ops,#rank{min-width:480px}.name{min-width:112px}.w{padding:0 16px}section{padding:34px 0}.scroll .name{position:sticky;left:0;background:var(--bg);z-index:1}tr.sel .name{background:var(--soft)}}
+</style></head><body>
+<style>
+.top{display:flex;gap:10px 18px;align-items:center;flex-wrap:wrap;padding:14px 0 8px}.top h1{font-size:20px;margin-right:auto}
+#chips{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;color:var(--mut);padding-bottom:10px}#chips span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--mut)}
+#chips .v::before{background:var(--ok)}#chips .r::before{background:#fff;box-shadow:inset 0 0 0 2px var(--bad)}
+.dat{background:var(--ink);color:#fff}.dat .mut{color:#b9d3dd}.dat>.w>details>summary{gap:14px;flex-wrap:wrap;text-decoration:none;padding:10px 0;font-weight:500}.dat summary u{font-weight:600;text-underline-offset:4px}.dat>.w>details[open]{padding-bottom:22px}
+.f{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 20px}.f label{display:block;font-size:14px;font-weight:500}.f label small{display:block;font-weight:400;color:#b9d3dd;margin-top:4px}
+.f input:not([type=checkbox]),.f select{display:block;width:100%;height:46px;margin-top:5px;border:1px solid #6f93a1;border-radius:8px;background:#fff;color:#06222e;padding:0 11px;font-size:16px}
+.ch{display:flex!important;gap:10px;align-items:flex-start;padding-top:8px}.ch input{width:22px;height:22px;flex:none;accent-color:var(--hotbg)}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:900px){.f{grid-template-columns:1fr 1fr}}@media(max-width:480px){.f{grid-template-columns:1fr}}
+.tabs{position:sticky;top:0;z-index:5;background:var(--soft)}.tabs .w{display:flex;overflow-x:auto}.tabs button{flex:none;background:none;color:var(--ink);border-radius:0;min-height:52px;padding:0 16px;font-weight:500;border-bottom:4px solid transparent}.tabs button[aria-selected=true]{border-color:var(--hotbg);font-weight:700}
+[role=tabpanel][hidden]{display:none}section{padding:38px 0}.sub{margin-top:10px;color:var(--mut)}
+svg{display:block;width:100%;overflow:visible}svg text{font:13px Inter,sans-serif;fill:var(--ink)}.tip{min-height:42px;font-size:13.5px;color:var(--mut)}
+.dos{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}#pos td:nth-child(2){white-space:nowrap}#tab .name,#fut .name,#tpr .name{white-space:nowrap}.lg{display:inline-block;width:16px;height:12px;border-radius:2px;margin-right:5px;vertical-align:middle}#kg .name{white-space:nowrap}@media(max-width:700px){#mapa thead{display:none}#mapa,#mapa tbody,#mapa tr,#mapa td{display:block;text-align:left}#mapa tr{padding:12px 0;border-top:1px solid var(--line)}#mapa td{border:0;padding:2px 0;white-space:normal}#mapa td[data-l]:not(:empty)::before{content:attr(data-l) ": ";font-weight:400}#mapa .name{position:static}#mapa td:empty{display:none}#mapa tr.sel{padding:12px 10px}}@media(max-width:700px){#atb thead{display:none}#atb,#atb tbody,#atb tr,#atb td{display:block;text-align:left}#atb tr{padding:12px 0;border-top:1px solid var(--line)}#atb td{border:0;padding:2px 0;white-space:normal}#atb td[data-l]:not(:empty)::before{content:attr(data-l) ": ";font-weight:400}#atb .name{position:static}#atb td:empty{display:none}#atb tr.sel{padding:12px 10px}}@media(max-width:700px){#etb thead{display:none}#etb,#etb tbody,#etb tr,#etb td{display:block;text-align:left}#etb tr{padding:12px 0;border-top:1px solid var(--line)}#etb td{border:0;padding:2px 0;white-space:normal}#etb td[data-l]:not(:empty)::before{content:attr(data-l) ": ";font-weight:400}#etb .name{position:static}#etb td:empty{display:none}#etb tr.sel{padding:12px 10px}}@media(max-width:700px){#irk thead{display:none}#irk,#irk tbody,#irk tr,#irk td{display:block;text-align:left}#irk tr{padding:12px 0;border-top:1px solid var(--line)}#irk td{border:0;padding:2px 0;white-space:normal}#irk td[data-l]:not(:empty)::before{content:attr(data-l) ": ";font-weight:400}#irk .name{position:static}#irk td:empty{display:none}#irk tr.sel{padding:12px 10px}}@media(max-width:700px){#ibo thead{display:none}#ibo,#ibo tbody,#ibo tr,#ibo td{display:block;text-align:left}#ibo tr{padding:12px 0;border-top:1px solid var(--line)}#ibo td{border:0;padding:2px 0;white-space:normal}#ibo td[data-l]:not(:empty)::before{content:attr(data-l) ": ";font-weight:400}#ibo .name{position:static}#ibo td:empty{display:none}#ibo tr.sel{padding:12px 10px}}#gq,.tn input{border:1px solid #6b93a1;border-radius:8px;background:#fff;color:var(--ink);font:inherit}#gq{display:block;width:100%;height:46px;padding:0 12px;margin-top:4px;font-weight:400}.tn{display:block;font-size:13px;white-space:nowrap}.tn input{display:inline-block;width:78px;height:36px;padding:4px 8px;margin:0}.resp{list-style:none;margin:18px 0 0;padding:0}.resp li{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr) 110px;gap:6px 24px;padding:13px 0;border-top:1px solid var(--line);align-items:baseline}.resp b{font-size:17px}.resp button{text-align:right}@media(max-width:700px){.resp li{grid-template-columns:minmax(0,1fr)}.resp button{text-align:left;padding:0}}.x{background:none;color:var(--ink);text-decoration:underline;padding:0 6px;font-weight:500}.mas{border-top:1px solid var(--line)}.mas>summary{min-height:56px;font-size:18px}.blanco{background:#fff;--bg:#fff}
+@media(max-width:900px){.dos,.hero{grid-template-columns:minmax(0,1fr)!important}.dos{gap:34px}}
+@media(max-width:600px){#tab{min-width:1000px}#pos{min-width:760px}#ops,#rank,#tpr,#cap{min-width:500px}#fut{min-width:640px}#men{min-width:560px}.name{min-width:112px}}
+</style>
+<div class="w"><div class="top"><h1>¿Pesos o dólares? Tablero 2027</h1><span class="s mut" id="hora" aria-live="polite"></span><button id="act">Actualizar ahora</button></div><div id="chips"></div></div>
+<div class="dat"><div class="w"><details id="dd"><summary><span id="res"></span><u>Cambiar gasto y preferencias</u></summary>
+<div class="f" id="form">
+<label>Gasto mensual que quiero cubrir<input id="gasto" type="text" inputmode="numeric"><small>0 = calcular el máximo que pagan mis intereses</small></label>
+<label>Empiezo a retirar en<input id="desde" type="month"></label>
+<label>Día del mes en que pago<input id="dia" type="number" min="1" max="31" step="1"></label>
+<label>Plazo de los plazos fijos nuevos<select id="T"><option value="30">30 días</option><option value="60">Hasta 60 días</option><option value="90">Hasta 90 días</option></select></label>
+
+<label>Plazo para comparar pesos y dólares<select id="H"></select></label>
+<label>Dónde cambio<select id="canal"><option value="oficial">Banco (dólar oficial)</option><option value="bolsa">MEP (cuenta comitente)</option><option value="blue">Informal</option><option value="propio">Mi propia cotización</option></select></label>
+<label>Dólar esperado según<select id="ref"><option value="ambos">Punto medio entre REM y futuro</option><option value="rem">Encuesta del BCRA (REM)</option><option value="fut">Dólar futuro A3 (ex ROFEX)</option></select></label>
+<label>Mi banco<select id="banco"></select></label>
+<label>Mi otra entidad<select id="banco2"></select></label>
+
+<label>Pérdida máxima que tolero (% del total, en dólares)<input id="tol" type="number" min="0.5" max="100" step="0.5"></label>
+<label class="ch"><input type="checkbox" id="abiertos"><span>Comparar también bancos y apps que toman plazo fijo a no clientes</span></label>
+<label class="ch"><input type="checkbox" id="evitar"><span>No quedar encerrado en un plazo que venza después del 24/10/2027</span></label>
+<label class="ch"><input type="checkbox" id="lecapOn"><span>Sumar Lecap/Boncap a la comparación</span></label>
+</div>
+<details><summary>Supuestos que podés cambiar</summary><div class="f" style="padding-top:8px">
+<label>Comisión MEP por operación (%)<input id="com" type="number" step="0.1" min="0" max="5"><small>Supuesto. Usá la de tu broker.</small></label>
+<label>Lo que rinden tus dólares (% anual)<input id="yusd" type="number" step="0.1" min="0" max="20"></label>
+<label>Probabilidad de salto al techo de la banda antes de dic-27 (%)<input id="pj" type="number" step="1" min="0" max="100"><small>Supuesto, no es un dato oficial.</small></label>
+<label>Volatilidad anual del dólar (%)<input id="vol" type="number" step="0.5" min="0" max="100"><small id="lvol"></small></label>
+<label>Rendimiento mensual de Lecap (TEM %)<input id="lecap" type="number" step="0.05" min="0" max="20"><small>Referencia de mercado del 21/12: 2,00% a 2,34%. Se carga a mano.</small></label>
+<label>Mi cotización: a cuánto vendo<input id="pbid" type="number" step="1" min="1"></label>
+<label>Mi cotización: a cuánto compro<input id="pask" type="number" step="1" min="1"></label>
+<label style="align-self:end"><button id="reset" type="button" style="background:#fff;color:#06222e">Volver a los valores iniciales</button></label>
+</div></details></details></div></div>
+<nav class="tabs"><div class="w" role="tablist" id="tl"></div></nav>
+
+<div role="tabpanel" id="p-plan" aria-labelledby="t-plan">
+<style>.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:34px;align-items:center}#ver{font-size:clamp(31px,4.1vw,46px);line-height:1.06}#porque{font-size:17px;margin-top:16px}
+.cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 20px;margin-top:20px}.cifras div{border-top:2px solid var(--ink);padding-top:7px}.cifras b{display:block;font:500 clamp(18px,2vw,24px)/1.15 "Space Grotesk",Inter,sans-serif;overflow-wrap:anywhere}
+.plan{list-style:none;margin:20px 0 0;padding:0}.plan li{display:grid;grid-template-columns:128px minmax(0,1fr) minmax(0,230px);gap:6px 24px;padding:15px 0;border-top:1px solid var(--line)}.plan time{font:500 18px "Space Grotesk",Inter,sans-serif}.plan time small{display:block;font:400 13.5px Inter,sans-serif;color:var(--mut)}.plan b{font-size:17px}.plan p{margin:3px 0 0;font-size:15px}.plan .q{text-align:right;font:500 19px/1.25 "Space Grotesk",Inter,sans-serif}.plan .q small{display:block;font:400 13.5px Inter,sans-serif;color:var(--mut)}.plan .hoy time,.plan .cambio time{color:var(--hot)}
+@media(max-width:700px){.plan li{grid-template-columns:minmax(0,1fr)}.plan .q{text-align:left}.cifras{grid-template-columns:1fr 1fr}}
+.ins{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px;margin-top:18px}.ins div{border-top:2px solid var(--ink);padding-top:9px}.ins b{display:block;font-size:17px}.ins p{margin:3px 0 0;font-size:15px}@media(max-width:700px){.ins{grid-template-columns:minmax(0,1fr)}}</style>
+<section style="padding-top:28px"><div class="w hero"><div><h2 id="ver" aria-live="polite">Calculando…</h2><p id="porque"></p><label style="display:block;font-weight:600;max-width:340px;margin:14px 0 4px">¿Cuánto querés cubrir por mes, en pesos?<input id="gq" type="text" inputmode="numeric" placeholder="Vacío: calcula el máximo"></label><div class="cifras" id="cifras"></div></div>
+<div><h3 style="font-size:19px;margin-bottom:8px">Intereses que cobrás cada mes contra tu gasto</h3><p class="s" style="margin:0 0 6px"><span class="lg" style="background:#06222e"></span>Con el plan &nbsp; <span class="lg" style="background:#7fb0c1"></span>Como estás hoy &nbsp; <span class="lg" style="background:#ff2e7e;height:4px"></span>Tu gasto</p><svg id="g5" height="330" role="img" aria-label="Intereses por mes con el plan, intereses como hoy y gasto"></svg></div></div></section>
+<section class="blanco" id="asec"><div class="w"><h2 id="at"></h2><p class="sub" id="as"></p>
+<div class="scroll"><table id="atb"><thead><tr><th>Dónde está la plata</th><th>Interés mensual sin aportar</th><th>Capital que falta</th><th>Capital total</th></tr></thead><tbody></tbody></table></div><p class="s" id="an" style="margin-top:12px;max-width:none"></p><h3 id="ammt" style="margin-top:26px"></h3><p class="s" id="arem" style="margin:6px 0 10px;max-width:none"></p><div class="scroll"><table id="amm"><thead><tr><th>Mes</th><th>Inflación REM</th><th>Interés que genera</th><th>Tu gasto ajustado</th><th>Sobra o falta</th><th>Fondo Cocos a fin de mes</th></tr></thead><tbody></tbody></table></div><p class="s" id="ammn" style="margin-top:12px;max-width:none"></p></div></section>
+<section id="esec"><div class="w"><h2 id="et"></h2><p class="sub" id="es"></p>
+<div class="scroll"><table id="etb"><thead><tr><th>Dónde ponerlos</th><th>Interés hasta el 31/12/2027</th><th>Si la inflación es 5 puntos más baja</th><th>Si es 5 puntos más alta</th></tr></thead><tbody></tbody></table></div>
+<p id="eq" style="margin-top:14px"></p><label style="display:block;font-weight:600;max-width:520px;margin-top:12px">Combinación: <span id="lmixB"></span><input type="range" id="mixB" min="0" max="100" step="10"></label>
+<p style="margin-top:14px"><button id="aplica" type="button">Usar esta combinación en mi plan</button></p><p class="s">Hasta que lo toques, el plan de abajo usa el plazo fijo que más paga entre tus entidades. Se puede deshacer.</p></div></section>
+<section class="blanco"><div class="w"><h2>Tu plata hoy y qué hacer con cada parte</h2><div class="scroll" style="margin-top:14px"><table id="mapa"><thead><tr><th>Dónde está</th><th>Monto</th><th>Tasa anual hoy</th><th class="l">Qué hacer</th><th>Tasa anual nueva</th></tr></thead><tbody></tbody></table></div><p id="hech" style="margin-top:16px;max-width:none"><button id="hecho" type="button">Ya hice los pasos de hoy</button> <button id="deshacer" type="button" class="x">Deshacer</button> <button id="ir" type="button" class="x">Corregir montos o tasas</button></p></div></section>
+<section><div class="w"><h2>Tus decisiones</h2><ul class="resp" id="resp"></ul></div></section>
+<section class="blanco"><div class="w"><h2>Plan de acción con fechas</h2><p class="sub" id="psub"></p><ol class="plan" id="plan"></ol><details class="mas" id="masplan"><summary id="masplans"></summary><ol class="plan" id="plan2" style="margin-top:0"></ol></details><p style="margin-top:18px"><button id="ics" type="button">Llevar el plan a mi calendario</button> <span class="s" id="icsm" role="status"></span></p></div></section>
+<section class="blanco"><div class="w"><h2 id="mixt"></h2><p class="sub">Compará cuánto podés gastar por mes según cómo repartas la plata.</p>
+<div class="f" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr));max-width:820px"><label>Plazo fijo que mantengo en Galicia, en pesos<input id="minG" type="text" inputmode="numeric"></label><label>Plata disponible que mantengo en el Fondo Cocos<input id="disp" type="text" inputmode="numeric"></label></div>
+<div class="dos" style="margin-top:20px"><div><h3>Reparto entre Galicia y Cocos</h3><div class="scroll"><table id="mix"><thead><tr><th>En Galicia</th><th>En Cocos</th><th>Gasto por mes</th><th>Contra la mejor</th></tr></thead><tbody></tbody></table></div></div>
+<div><h3>Plata disponible en el fondo</h3><div class="scroll"><table id="liq"><thead><tr><th>Siempre disponible</th><th>Gasto por mes</th></tr></thead><tbody></tbody></table></div></div></div>
+<h3 style="margin-top:26px">Tus tasas, comparadas</h3><div class="scroll"><table><thead><tr><th>Dónde</th><th>Nominal anual</th><th>Efectiva anual</th><th>Interés de $1.000.000 en 30 días</th><th>Cuándo la retirás</th></tr></thead><tbody id="tas"></tbody></table></div></div></section>
+<section><div class="w dos"><div><h2>¿Plazos fijos a 30, 60 o 90 días?</h2><p class="sub">Lo máximo que podés gastar por mes según el plazo que elijas al renovar.</p><div class="scroll"><table id="plz"><thead><tr><th>Plazo</th><th>Gasto por mes</th><th>Contra 30 días</th><th class="l">Qué cambia</th></tr></thead><tbody></tbody></table></div></div>
+<div><h2>El riesgo: todo tu capital está en pesos</h2><p id="rusd" style="margin-top:12px"></p><label style="display:block;font-weight:600">Parte que paso a dólares: <span id="lpusd"></span><input type="range" id="pusd" min="0" max="100" step="5"></label><p id="rpusd"></p></div></div></section>
+<section class="blanco"><div class="w"><h2>Por qué</h2><div class="ins" id="ins"></div></div></section></div>
+
+<div role="tabpanel" id="p-flujo" aria-labelledby="t-flujo" hidden>
+<style>.tag{display:inline-block;background:#d6125f;color:#fff;font-weight:600;font-size:12px;border-radius:5px;padding:2px 7px}.tag.ap{background:#06222e}.flu{font-size:14px}.flu td,.flu th{padding-left:7px;padding-right:7px}.flu .qh{min-width:215px;white-space:normal}.flu .name{white-space:nowrap}</style>
+<section><div class="w"><h2>Tu flujo de fondos en 2027</h2><p class="sub">Qué aportar, cuándo pasar a dólares y cómo queda el capital. Los retiros se ajustan por la inflación del REM.</p>
+<div class="f" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))"><label>Escenario A, retiro por mes<input id="esc1" type="text" inputmode="numeric"></label><label>Escenario B, retiro por mes<input id="esc2" type="text" inputmode="numeric"></label><label>Capital inicial que querés conservar<input id="baseV" type="text" inputmode="numeric"></label><label>Aporte para no perder contra la inflación<select id="apQ"><option value="ene">Una vez, ahora</option><option value="mes">Todos los meses</option><option value="jun">Una vez, a mitad de año</option><option value="dic">Una vez, en diciembre</option><option value="no">Sin aportes</option></select></label><label>Intereses en dólares de Balanz, por mes<input id="uBal" type="text" inputmode="numeric"></label><label>Dólares que ya juntaste en Balanz, a valor de hoy<input id="uYa" type="text" inputmode="numeric"></label><label>Cuándo los cobrás<select id="uCada"><option value="mes">Todos los meses</option><option value="sem">Cada 6 meses, enero y julio</option></select></label><label>Qué hacés con esos dólares<select id="uMod"><option value="ao28">Los reinvierto en AO28</option><option value="usd">Los guardo en dólares</option><option value="bono">Los paso al bono CER</option><option value="fondo">Los paso al Fondo Cocos</option></select></label><label>Precio del AO28 hoy, en dólares<input id="aoP" type="number" min="1" max="110" step="0.01"></label><label>Precio que suponés al 31/12/2027<input id="aoF" type="number" min="1" max="110" step="0.01"></label><label class="ch"><input id="dolOn" type="checkbox"><span>Pasar a dólares en las fechas sugeridas</span></label></div>
+<div class="niv" id="fcab" style="margin-top:20px"></div><p class="s" id="fley" style="margin:22px 0 6px"></p><svg id="gf" height="300" role="img" aria-label="Capital a fin de cada mes en los dos escenarios"></svg><p class="s" id="fnota" style="margin-top:10px;max-width:none"></p></div></section>
+<section class="blanco" id="bsec"><div class="w"><h2 id="bt"></h2><p class="sub" id="bs"></p><div class="scroll"><table><thead><tr id="bh"></tr></thead><tbody id="bb"></tbody></table></div><p id="bn" style="margin-top:14px;max-width:none"></p><div id="aox" style="margin-top:44px"><h2 id="aot"></h2><p class="sub" id="aos"></p><div class="scroll"><table><thead><tr id="aoh"></tr></thead><tbody id="aob"></tbody></table></div><p style="margin-top:14px;max-width:none">El AO28 paga 6% anual en dólares, con intereses todos los meses, y devuelve 100 el 31/10/2028. Su precio no se actualiza solo: cambialo arriba cuando lo mires en Balanz.</p></div></div></section>
+<section class="blanco"><div class="w"><h2 id="fapt"></h2><p class="sub" id="faps"></p><div class="scroll"><table style="max-width:900px"><thead><tr id="faph"></tr></thead><tbody id="fapb"></tbody></table></div></div></section>
+<section><div class="w"><h2 class="fdolt"></h2><p class="sub">Una fecha para cada inversión que tenés.</p><div class="scroll"><table><thead><tr><th>Qué pasar</th><th>Cuándo</th><th>Dólares que obtenés</th><th class="l">Por qué</th></tr></thead><tbody class="fdol"></tbody></table></div></div></section>
+<div id="ftab"></div></div>
+<div role="tabpanel" id="p-cuando" aria-labelledby="t-cuando" hidden>
+<style>.sem{display:grid;grid-template-columns:130px repeat(12,minmax(62px,1fr));gap:4px;min-width:900px;font-size:13px}.sem div{padding:9px 6px;text-align:center;border-radius:4px}.sem .h{font-weight:600;padding-bottom:2px}.sem{grid-template-columns:150px repeat(12,minmax(74px,1fr))!important;min-width:1090px!important}.sem .r{text-align:left;font-weight:600;font-size:15px;position:sticky;left:0;background:#fff;border-radius:0}.sem .p{background:var(--ink);color:#fff}.sem .d{background:var(--hotbg);color:#06222e;font-weight:600}.sem .n{background:var(--soft)}</style>
+<section class="blanco"><div class="w"><h2 class="fdolt"></h2><p class="sub">Una fecha para cada inversión que tenés.</p><div class="scroll"><table><thead><tr><th>Qué pasar</th><th>Cuándo</th><th>Dólares que obtenés</th><th class="l">Por qué</th></tr></thead><tbody class="fdol"></tbody></table></div></div></section>
+<section class="blanco"><div class="w"><h2 id="ct"></h2><p class="sub" id="csub"></p><div class="scroll" style="margin-top:16px"><div class="sem" id="sem"></div></div><p class="s mut" style="margin-top:12px">Las filas dicen en qué moneda conviene estar cada mes. La primera es la plata que querés cuidar en dólares; la segunda, la que tiene que darte intereses. La última muestra cuánto más rinde uno que otro ese mes; «No hay acuerdo» significa que la encuesta del Banco Central y el dólar futuro dan resultados opuestos.</p></div></section>
+<section><div class="w"><div><h3 style="font-size:19px;margin-bottom:4px">¿El dólar va a costar más que tu límite?</h3><svg id="g1" height="380" role="img" aria-label="Dólar esperado, dólar futuro, encuesta y dólar límite"></svg><div class="tip" id="tip1"></div></div></div></section>
+<section class="blanco"><div class="w dos"><div><h2 id="g3t"></h2><p class="sub" id="g3s"></p><svg id="g3" height="310" role="img" aria-label="Ganancia en dólares según el mes de cambio"></svg></div>
+<div><h2 id="g4t"></h2><p class="sub" id="g4s"></p><svg id="g4" height="310" role="img" aria-label="Ganancia de entrar a pesos según el mes"></svg></div></div></section>
+<section><div class="w"><h2>Plazo por plazo: ¿pesos o dólares?</h2><p class="sub" id="tsub"></p><div class="scroll"><table id="tab"><thead></thead><tbody></tbody></table></div>
+<p class="s mut" style="margin-top:12px"><b>Dólar límite:</b> si al vencer el dólar cuesta menos, ganaste estando en pesos; si cuesta más, convenía estar en dólares. <b>Tasa que haría falta:</b> la tasa anual que debería pagar un plazo fijo en pesos para igualar la suba esperada del dólar.</p></div></section>
+<style>.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 84px;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}.bar i{display:block;height:24px;position:absolute;border-radius:3px}.bar .p{position:relative;height:24px;background:linear-gradient(var(--ink),var(--ink)) 50%/1.5px 100% no-repeat}.bar b{text-align:right}@media(max-width:480px){.bar{grid-template-columns:104px minmax(0,1fr) 70px;gap:8px;font-size:14px}}input[type=range]{width:100%;height:44px;accent-color:var(--hotbg)}</style>
+<section><div class="w"><details class="mas" id="mas1"><summary>Ver más: comparar inversiones en pesos y probar un salto del dólar</summary><div class="dos" style="margin-top:18px"><div><h2 id="ot"></h2><p class="sub" id="osub"></p><div class="scroll"><table id="ops"><thead><tr><th>Inversión en pesos</th><th>Tasa hoy</th><th>Terminás con</th><th>Dólar límite</th></tr></thead><tbody></tbody></table></div><p class="s" id="onota" style="margin-top:12px"></p></div>
+<div><h2>Cuánto pierden los pesos si el dólar salta</h2><p class="sub" id="esub"></p><div id="esc"></div><label style="display:block;margin-top:16px;font-weight:600">Tu propia prueba: el dólar <span id="lsalto"></span> respecto de lo esperado<input type="range" id="salto" min="-10" max="60" step="1"></label><p id="monmax" style="margin-top:8px"></p></div></div></details></div></section></div>
+
+<div role="tabpanel" id="p-renta" aria-labelledby="t-renta" hidden>
+<style>.niv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:22px}.niv div{border-top:3px solid var(--ink);padding-top:10px}.niv b{display:block;font:500 clamp(25px,3.1vw,36px)/1.1 "Space Grotesk",Inter,sans-serif;margin:3px 0 6px}.niv p{font-size:15px;margin:0}@media(max-width:800px){.niv{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="blanco"><div class="w"><h2 id="rt"></h2><p class="sub" id="rs"></p><div class="f" style="margin-top:18px;max-width:860px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))"><label>Gasto que quiero cubrir por mes, en pesos<input id="rg" type="text" inputmode="numeric"></label><label>Capital para comparar, en pesos<input id="rk" type="text" inputmode="numeric"></label><label class="ch"><input type="checkbox" id="sube"><span>Mi gasto sube con la inflación proyectada</span></label></div>
+<div class="niv" id="niv"></div><p id="rc" style="margin-top:24px;font-size:17px"></p></div></section>
+<section><div class="w dos"><div><h2>Qué capital pide cada nivel de gasto</h2><p class="sub">Con el reparto y las tasas del plan.</p><div class="scroll"><table><thead><tr><th>Gasto por mes</th><th>Capital total</th><th>Para vos</th></tr></thead><tbody id="kg"></tbody></table></div></div>
+<div><h2>Capital para tu gasto en cada inversión en pesos</h2><p class="sub">Para comparar entidades e instrumentos.</p><div class="scroll"><table id="cap"><thead><tr><th>Inversión en pesos</th><th>12 meses seguidos</th><th>Sin perder contra la inflación</th></tr></thead><tbody></tbody></table></div><p class="s" id="rn" style="margin-top:12px"></p></div></div></section>
+<section class="blanco"><div class="w"><details class="mas"><summary>Ver mes a mes: intereses y gasto</summary><p class="sub">Los intereses se cuentan el mes en que se generan. Si un mes falta y otro sobra, se compensan dentro del año.</p><div class="scroll"><table id="men"><thead><tr><th>Mes</th><th>Intereses con el plan</th><th>Intereses como estás hoy</th><th>Tu gasto</th><th>Sobra o falta con el plan</th></tr></thead><tbody></tbody></table></div></details></div></section></div>
+
+<div role="tabpanel" id="p-infla" aria-labelledby="t-infla" hidden>
+<section class="blanco"><div class="w"><h2 id="it"></h2><p class="sub" id="is"></p>
+<div class="scroll" style="margin-top:14px"><table id="irk"><thead><tr><th>Instrumento</th><th>Le gana a la inflación por</th><th>Si la inflación es 5 puntos más alta</th><th>Rinde en pesos, por año</th><th>Vence</th><th class="l">¿Asegura ganarle?</th></tr></thead><tbody></tbody></table></div><p class="s" id="inota" style="margin-top:12px;max-width:none"></p>
+<div class="f" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr));max-width:820px;margin-top:14px"><label>Tasa que suma Galicia sobre la UVA, %<input id="tasaU" type="number" step="0.05" min="0" max="30"></label><label>Comisión al comprar bonos, %<input id="comB" type="number" step="0.05" min="0" max="5"></label></div></div></section>
+<section id="isec"><div class="w"><h2 id="ibt"></h2><p class="sub" id="ibs"></p><div class="scroll"><table id="ibo"><thead><tr><th>Al bono</th><th id="ibh"></th><th>Ese total, en pesos de hoy</th><th>Gasto mensual sin bajar de tu capital</th></tr></thead><tbody></tbody></table></div><p id="ibr" style="margin-top:14px"></p></div></section>
+<section class="blanco"><div class="w dos"><div><h2>Vivir de lo que le ganás a la inflación</h2><p class="sub">El gasto sube con los precios y tu capital sigue comprando lo mismo.</p><div class="scroll"><table><thead><tr><th>Inversión</th><th id="ich"></th><th>Gasto mensual con tu capital</th></tr></thead><tbody id="ica"></tbody></table></div></div>
+<div><h2>Qué tenés que saber antes de comprar</h2><ul style="margin-top:10px;padding-left:20px"><li>El bono asegura la tasa solo si lo mantenés hasta el vencimiento. Si lo vendés antes, el precio puede estar más bajo.</li><li>No paga intereses todos los meses: cobrás todo junto al final. Los gastos salen del Fondo Cocos.</li><li>El que paga es el Tesoro Nacional. No tiene la garantía de los depósitos, y 2027 es año electoral.</li><li>Ajusta por la inflación con un atraso de más de un mes.</li><li>Se compra en Cocos o en Galicia, buscando el código del bono, y se liquida al día hábil siguiente.</li></ul></div></div></section>
+</div>
+<div role="tabpanel" id="p-merc" aria-labelledby="t-merc" hidden>
+<section class="blanco"><div class="w dos"><div><h2 id="ft"></h2><p class="sub" id="fs"></p><div class="scroll"><table id="fut"><thead><tr><th>Fecha</th><th>Dólar futuro</th><th>Dólar según encuesta</th><th>Suba anual del dólar futuro</th><th>Tasa anual del mejor plazo fijo</th><th class="l">Qué rinde más</th></tr></thead><tbody></tbody></table></div><p class="s" id="fn" style="margin-top:12px"></p>
+<details><summary>Cargar precios del futuro a mano</summary><p class="s">Copiá los precios del <a href="https://rofex.primary.ventures/futuros/agropecuarios" target="_blank" rel="noopener">visor oficial de A3</a>. Todo el tablero se recalcula.</p><div class="f" id="fe" style="grid-template-columns:repeat(auto-fit,minmax(120px,1fr))"></div><p style="margin-top:12px"><button id="fr" type="button">Volver al último cierre cargado</button></p></details></div>
+<div><h2 id="tth"></h2><p class="sub" id="tsn"></p><svg id="g2" height="250" role="img" aria-label="Tasa TAMAR y proyección"></svg><div class="scroll" style="margin-top:14px"><table id="tpr"><thead><tr><th>Mes</th><th>Tasa mayorista (TAMAR)</th><th>Mejor plazo fijo a 30 días</th><th id="tpb"></th><th>Inflación</th></tr></thead><tbody></tbody></table></div></div></div></section>
+<section><div class="w"><h2>Qué banco o app paga más por un plazo fijo en pesos</h2><p class="sub" id="rsub"></p><div class="scroll"><table id="rank"><thead><tr><th>Entidad</th><th>30 días</th><th>90 días</th><th>180 días</th><th>360 días</th></tr></thead><tbody></tbody></table></div></div></section>
+<section class="blanco"><div class="w"><details class="mas"><summary>Ver qué puede mover el dólar y la tasa en 2027</summary>
+<div class="scroll" style="margin-top:14px"><table><thead><tr><th>Qué</th><th class="l">Dato</th><th class="l">Qué cambia para vos</th></tr></thead><tbody>
+<tr><td class="name"><b>Elección</b></td><td class="l">Sin PASO. Cierre de listas 15/8, general 24/10, balotaje eventual 21/11.</td><td class="l">El tramo caro para estar en pesos empieza antes: la encuesta del Banco Central espera que el dólar suba cerca de 2,2% mensual entre mayo y noviembre.</td></tr>
+<tr><td class="name"><b>Dólar</b></td><td class="l">Encuesta del Banco Central (REM) de noviembre: $1.761 en mayo y $2.028 en diciembre de 2027. Entre $1.792 y $2.320 según quién responde.</td><td class="l">Son los escenarios calmo, esperado y tenso del tablero.</td></tr>
+<tr><td class="name"><b>Banda</b></td><td class="l">Techo de $2.061 a fin de enero; sube con la inflación de dos meses antes.</td><td class="l">Es la prueba ácida. El dólar puede llegar ahí sin que se rompa ninguna regla.</td></tr>
+<tr><td class="name"><b>Inflación</b></td><td class="l">1,5% en noviembre. REM: 23,2% para todo 2027.</td><td class="l">Mueve al plazo fijo UVA, que copia los precios con un mes de demora.</td></tr>
+<tr><td class="name"><b>Cepo cruzado</b></td><td class="l">Comprar en el oficial te impide operar MEP por 90 días, y al revés.</td><td class="l">Elegí un solo camino de ida y vuelta. El tablero nunca mezcla los dos.</td></tr>
+<tr><td class="name"><b>Garantía</b></td><td class="l">$50 millones por persona y por banco desde abril de 2026. No cubre fondos comunes ni billeteras que no son banco.</td><td class="l">Por encima de ese monto, repartí entre entidades.</td></tr>
+</tbody></table></div>
+<p class="s mut" id="macro" style="margin-top:14px"></p></details></div></section></div>
+
+<div role="tabpanel" id="p-pf" aria-labelledby="t-pf" hidden><style>.pos .f{grid-template-columns:1.4fr 1.2fr .8fr 1fr .8fr 1fr auto;align-items:end;margin:18px 0}.pos .f label{font-size:13.5px}@media(max-width:1000px){.pos .f{grid-template-columns:1fr 1fr}}.x{background:none;color:var(--ink);text-decoration:underline;padding:0 6px;font-weight:500}</style>
+<section class="pos blanco"><div class="w"><h2>Mi situación: dónde está mi plata</h2><p style="margin-top:10px">Todo el tablero sale de acá. Actualizalo cuando muevas plata. Se guarda solo en este navegador.</p>
+<h3 style="margin-top:20px">Plata disponible</h3><div class="f" id="fd" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))"><label>Fondo Cocos, en pesos<input id="fci" type="text" inputmode="numeric"></label><label>Tasa anual del fondo, %<input id="fciT" type="number" step="0.05" min="0" max="300"></label><label>Dólares<input id="usdh" type="text" inputmode="numeric"></label></div>
+<div class="f" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))"><label>Tasa de Galicia a 30 días, nominal %<input id="tasaB" type="number" step="0.05" min="0" max="300"></label><label>Letras que mi banco no ofrece<input id="noletra" type="text"></label><label class="ch"><input id="pfB2" type="checkbox"><span>Puedo hacer plazos fijos en Cocos</span></label></div>
+<h3>Plazos fijos</h3><div class="f" id="pf"><label>Banco o nombre<input id="pn" type="text"></label><label>Capital en pesos<input id="pc" type="text" inputmode="numeric"></label><label>TNA %<input id="pt" type="number" step="0.05" min="0" max="300"></label><label>Desde<input id="pi" type="date"></label><label>Días<input id="pd" type="number" min="1" max="1095"></label><label>Tipo<select id="pk"><option value="t">Tradicional</option><option value="u">UVA + tasa</option></select></label><button id="padd" type="button">Agregar</button></div>
+<div class="scroll"><table id="pos"><thead><tr><th>Plazo fijo</th><th>Vence</th><th>Cobrás</th><th>Dólar límite</th><th>Dólar esperado</th><th class="l">Aviso</th><th></th></tr></thead><tbody></tbody></table></div>
+<p class="s" id="pmsg" role="status"></p><p class="s mut" style="margin-top:12px">Asegurar el dólar con futuros: comprás contratos de USD 1.000 que vencen el mes en que cobrás. Sirve para cubrirte sin esperar al vencimiento. Pide cuenta en un agente, garantía y diferencias diarias; esos costos no están incluidos.</p></div></section></div>
+
+<div role="tabpanel" id="p-como" aria-labelledby="t-como" hidden><section><div class="w dos"><div><h2>Cómo calcula</h2><div style="margin-top:12px">
+<p><b>Dólar límite.</b> El precio del dólar al vencer que deja igual haber estado en pesos o en dólares. Es el mismo concepto que en tu Excel, ahora calculado solo.</p>
+<p><b>Dólar esperado.</b> Punto medio entre dos caminos: la mediana del REM y el dólar futuro A3. Podés elegir uno solo. Los días intermedios se interpolan. Después del último contrato, el futuro sigue la pendiente del REM.</p>
+<p><b>Escenarios.</b> Dólar calmo y dólar tenso son el mínimo y el máximo que respondieron en el REM. El techo de la banda sube con la inflación de dos meses antes.</p>
+<p><b>Pesos o dólares.</b> Se compara invertir en pesos y comprar dólares al vencer contra comprar dólares hoy.</p>
+<p><b>Tasas.</b> Cada renovación parte de la tasa de hoy y sigue el camino que el REM proyecta para la TAMAR. El BCRA no publica un pronóstico propio de tasas: el REM es su encuesta a bancos y consultoras.</p>
+<p><b>Cuándo cambiar.</b> Toma el plazo más corto que logra al menos 80% de la mejor ganancia, con 50% o más de probabilidad de no perder. Para vender dólares exige 60%.</p>
+<p><b>Cuánto podés gastar.</b> Simula 365 días con tus vencimientos, el rendimiento diario del fondo y el gasto del día que elegiste. Busca el gasto más alto que deja intacto tu capital en pesos.</p>
+<p><b>Cómo reinvierte.</b> Cada vez que entra plata, deja en el fondo lo necesario hasta el próximo vencimiento y el resto va al mejor plazo fijo de tus entidades. Si el vencimiento cae en fin de semana, alarga el plazo hasta el lunes. No contempla feriados.</p>
+<p><b>Como estás hoy.</b> Renueva los plazos fijos en el mismo banco y deja el fondo como está.</p>
+<p><b>Probabilidad.</b> Volatilidad real del último año más el salto al techo que pusiste como supuesto.</p>
+<p><b>Tasas que usa.</b> Para Galicia, la que cargaste en «Mi situación» (21,25% nominal a 30 días). Para el Fondo Cocos, 22,5% nominal anual con intereses que se suman todos los días. Para el plazo fijo de Cocos, la publicada. No descuenta impuestos.</p></div></div>
+<div><h2>De dónde salen los datos</h2><div id="fuentes" style="margin-top:12px"></div><p class="s mut">No hace falta clave. Si una fuente no responde o trae un valor imposible, queda el último dato válido y se marca arriba. Es una herramienta de cálculo, no asesoramiento financiero: los escenarios son estimaciones de terceros y pueden fallar.</p>
+</div></div></section></div>
+<script>
+/* ===== MOTOR DE CÁLCULO (sin dependencias) ===== */
+const DAY=864e5, D=s=>{const[a,m,d]=s.slice(0,10).split('-').map(Number);return new Date(a,m-1,d,12)};
+const addD=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const diff=(a,b)=>Math.round((b-a)/DAY), ym=d=>d.getFullYear()*12+d.getMonth();
+/* Foto de respaldo: 27/12/2026. Se pisa con los datos en vivo al abrir. */
+const SNAP={
+ v:7,fecha:'2026-12-27',
+ fx:{oficial:[1605,1655,'2026-12-30'],blue:[1695,1715,'2026-12-30'],bolsa:[1641.4,1667.5,'2026-12-30'],mayorista:[1621,1630,'2026-12-30']},
+ riesgo:[791,'2026-12-25'], ipc:[1.5,'2026-11-30'], uva:[2263.41,'2026-12-31'], tamar:[24.625,'2026-12-23'], dep30:[22.44,'2026-12-23'], reservas:[52115,'2026-12-22'],
+ rem:{informe:'2026-11',
+  tc:[['2027-01',1644.9],['2027-02',1674.3],['2027-03',1701.5],['2027-04',1729.8],['2027-05',1760.7],['2027-11',2008.3],['2027-12',2028,1792,2320]],
+  ipcM:{'2026-12':1.9,'2027-01':1.8,'2027-02':1.7,'2027-03':1.8,'2027-04':1.7,'2027-05':1.6}, ipcA:{2027:23.2,2028:17.1},
+  tamar:[['2027-01',24.1],['2027-02',23.9],['2027-03',23.8],['2027-04',23.7],['2027-05',23.5],['2027-12',22.5]]},
+ /* Dólar futuro A3 (ex ROFEX): cierre del 23/12/2026, igual en TradingView y Docta (diferencias de hasta $1) */
+ fut:{fecha:'2026-12-30',spot:1630,c:[['2027-01-29',1664],['2027-02-26',1696.5],['2027-03-31',1732],['2027-04-30',1766],['2027-05-31',1800],['2027-06-30',1836.5],['2027-07-30',1872.5],['2027-08-31',1910],['2027-09-30',1966],['2027-10-29',2035],['2027-11-30',2110]]},
+ techo:[['2026-12-31',2032.88],['2027-01-31',2061.39]],
+ pf:[['Nación',.2025,0,[[60,60,.20],[90,90,.2275],[365,365,.25]]],['Galicia',.1825,0,[[60,60,.16],[90,90,.17],[365,365,.205]]],
+ ['BBVA',.17,0,[[30,30,.17,0,9999999],[30,30,.18,1e7,29999999],[30,30,.19,3e7],[60,60,.1975,0,9999999],[60,60,.20,1e7],[90,90,.195,3e6],[120,120,.2125,3e6],[150,150,.2425,3e6],[180,180,.26,0,9999999],[180,180,.2625,1e7],[270,270,.2775,0,9999999],[270,270,.28,1e7],[360,360,.2975,0,9999999],[360,360,.30,1e7]]],
+ ['Santander',.185,0,[[60,60,.17],[90,90,.1825],[365,365,.175]]],['Provincia (Bs. As.)',.21,.21,[[30,59,.21],[60,89,.2175],[90,119,.22],[120,179,.225],[180,364,.23],[365,365,.2325]]],
+ ['Macro',.2125,0,[[30,59,.2125,0,4999999.99],[30,59,.2175,5e6],[60,119,.2175,0,4999999.99],[60,119,.2225,5e6],[120,270,.2275,0,4999999.99],[120,270,.2325,5e6],[271,365,.2325,0,4999999.99],[271,365,.2375,5e6]]],
+ ['ICBC',.191,0,[[60,60,.176],[90,90,.182],[365,365,.227]]],['Ciudad',.17,0,[[60,60,.17],[90,90,.17],[365,365,.17]]],['Patagonia',.16,0,[]],['Credicoop',.20,.20,[[60,60,.23],[90,90,.23],[365,365,.23]]],
+ ['Bica',.24,.24,[]],['CMF',.24,.24,[]],['Comafi',.20,.20,[]],['Comercio',.2425,.2425,[]],['Bancor (Córdoba)',.215,.215,[[60,60,.21],[90,90,.2125],[365,365,.22]]],['Del Sol',.23,.23,[[30,30,.23],[60,60,.2325],[90,90,.235]]],
+ ['Hipotecario',.195,.22,[[60,60,.18],[90,90,.18],[365,365,.18]]],['Mariva',.24,.24,[]],['Meridian',.2425,.2425,[[60,60,.235],[90,90,.23]]],['VOII',.23,.23,[]],['Bibank',.225,.225,[]],['Crédito Regional',.2375,.2375,[]],['Reba',.24,.24,[[60,60,.24],[90,90,.25],[365,365,.30]]],
+ ['Ualá',.22,.22,[[30,30,.22],[60,60,.22],[90,90,.23],[180,180,.25],[270,270,.27],[365,365,.28]]],['Cocos',.24,.24,[[30,30,.24],[60,60,.245],[90,90,.2475]]],['Brubank',.21,.19,[[30,30,.19],[60,60,.195],[90,90,.195],[180,180,.198],[365,365,.20]]]],
+ /* Bonos CER (precio, TIR real %, vencimiento, volumen) y Lecap/Boncap (precio, TEA %, vencimiento): ArgentinaDatos, actualización del 31/12/2026 */
+ cer:{fecha:'2026-12-31',b:[['TZXM7',242.95,5.95,'2027-03-31',50000000],['TZXA7',134,5.99,'2027-04-30',3143186987],['TZXY7',131.3,6.93,'2027-05-31',222128119],['TZX27',430.15,6.78,'2027-06-30',8689330],['TZXS7',117.45,6.54,'2027-09-30',11116789],['TZXO7',105.15,8.54,'2027-10-29',15000000],['TZXD7',297.35,11.04,'2027-12-15',16313962],['TZXM8',107.15,11.57,'2028-03-31',29822365],['TXMJ8',108,5.76,'2028-06-30',16813775],['TZX28',373.65,12.31,'2028-06-30',31449909],['TZXS8',101.2,11.9,'2028-09-30',43322510],['TX28',1460,10.37,'2028-11-09',869076],['TZXD8',91.8,10.97,'2028-12-15',4038040],['TXMD8',99.15,7.48,'2028-12-15',17702493]]},
+ letras:{fecha:'2026-12-31',b:[['S16F7',102.5,29.48,'2027-02-16'],['S26F7',104.05,32.31,'2027-02-26'],['S16A7',101.9,30.91,'2027-04-16'],['T30A7',144.9,29.59,'2027-04-30'],['T31Y7',137.22,28,'2027-05-31'],['T30J7',137,30.78,'2027-06-30'],['S16L7',104.98,29.68,'2027-07-16'],['S31G7',104,31.6,'2027-08-31']]},
+ uvaPf:[['Nación (pago periódico)',90,119,.0225],['Nación (pago periódico)',120,179,.025],['Nación (pago periódico)',180,269,.0275],['Nación (pago periódico)',270,359,.03],['Nación (pago periódico)',360,449,.0325],['BBVA precancelable',180,180,.025],['BBVA precancelable',270,365,.03],['Provincia precancelable',90,9999,.01],['Brubank precancelable',90,90,.01],['Brubank precancelable',180,180,.01]],
+ wal:[['Naranja X',.20,1e6,''],['Naranja X Frascos 28 días',.20,3e7,'Plazo de 28 días'],['Ualá',.19,1e6,''],['Belo',.19,0,''],['Montemar Pay',.19,0,''],['Brubank Cuenta Max',.19,1e6,'']],
+ /* Fondos money market de billeteras: no hay API gratuita que los traiga ya calculados. El Economista, 11/12/2026 */
+ fci:[['Fondo de Mercado Pago',.1972,0,''],['Fondo de Personal Pay',.1976,0,''],['Fondo de Lemon',.2122,0,'']],
+ hTam:[['2026-01-02',29.38],['2026-01-09',32.63],['2026-01-16',35.56],['2026-01-22',38.06],['2026-01-30',32.94],['2026-02-06',31.81],['2026-02-13',33.44],['2026-02-23',36.5],['2026-02-27',31.06],['2026-03-06',30.88],['2026-03-13',31.06],['2026-03-20',26.75],['2026-03-27',26.13],['2026-04-01',26.25],['2026-04-10',22.81],['2026-04-17',22.75],['2026-04-24',22.44],['2026-05-08',22.56],['2026-05-15',22.81],['2026-05-22',22.94],['2026-05-29',22.25],['2026-06-05',21.81],['2026-06-12',21.38],['2026-06-19',22.19],['2026-06-26',22.56],['2026-07-03',21.88],['2026-07-08',21.94],['2026-07-17',22.88],['2026-07-24',22.69],['2026-07-31',23.31],['2026-08-07',23.38],['2026-08-14',24.56],['2026-08-20',26.5],['2026-08-28',24.63],['2026-09-04',24.06],['2026-09-11',23.44],['2026-09-18',23.25],['2026-09-25',23.63],['2026-10-02',24.56],['2026-10-09',24.06],['2026-10-16',24.63],['2026-10-23',24.38],['2026-10-30',24.06],['2026-11-05',24.13],['2026-11-13',24.13],['2026-11-20',23.75],['2026-11-27',23.31],['2026-12-04',24.56],['2026-12-11',25.25],['2026-12-18',24.5],['2026-12-23',24.63]],
+ hFx:[['2026-01-02',1469.6],['2026-01-09',1466.5],['2026-01-16',1431.1],['2026-01-23',1433.2],['2026-01-30',1447.7],['2026-02-06',1430.6],['2026-02-13',1395.4],['2026-02-20',1384.2],['2026-02-27',1409],['2026-03-06',1413.8],['2026-03-13',1393],['2026-03-20',1393.4],['2026-03-27',1376.1],['2026-04-01',1387.7],['2026-04-10',1373.9],['2026-04-17',1360],['2026-04-24',1397.2],['2026-04-30',1381.1],['2026-05-08',1394.1],['2026-05-15',1395.3],['2026-05-22',1393.5],['2026-05-29',1410.3],['2026-06-05',1442.4],['2026-06-12',1430.8],['2026-06-19',1460.2],['2026-06-26',1474.7],['2026-07-03',1488.6],['2026-07-08',1490.9],['2026-07-17',1480.1],['2026-07-24',1494.4],['2026-07-31',1488.5],['2026-08-07',1498.4],['2026-08-14',1488.7],['2026-08-21',1497.5],['2026-08-28',1513],['2026-09-04',1507.4],['2026-09-11',1509.9],['2026-09-18',1512.3],['2026-09-25',1524],['2026-10-02',1523.1],['2026-10-09',1515.9],['2026-10-16',1514.6],['2026-10-23',1528.3],['2026-10-30',1537.3],['2026-11-05',1545.4],['2026-11-13',1547],['2026-11-20',1576],['2026-11-27',1600.9],['2026-12-04',1619.1],['2026-12-11',1629.1],['2026-12-18',1622.9],['2026-12-24',1629.9]]
+};
+const HS=[30,60,90,120,150,180,210,240,270,300,330,360], ESC=['calmo','base','tenso','techo'];
+
+function volat(h){const r=[];let T=0;for(let i=1;i<h.length;i++){const dt=diff(D(h[i-1][0]),D(h[i][0]))/365;if(dt<=0)continue;r.push(Math.log(h[i][1]/h[i-1][1]));T+=dt}
+ const m=r.reduce((a,b)=>a+b,0)/r.length;return Math.sqrt(r.reduce((a,b)=>a+(b-m)**2,0)/(r.length-1)/(T/r.length))}
+function phi(z){const t=1/(1+.2316419*Math.abs(z)),d=.3989422804*Math.exp(-z*z/2);const p=d*t*(.31938153+t*(-.356563782+t*(1.781477937+t*(-1.821255978+t*1.330274429))));return z>0?1-p:p}
+
+/* Inflación mensual por mes: dato real, REM mensual y, para el resto del año, la tasa pareja que cierra con el REM anual */
+function mkIpc(d){const M={},r=d.rem;const u=D(d.ipc[1]);
+ for(const k in r.ipcM){const[a,m]=k.split('-').map(Number);M[a*12+m-1]=r.ipcM[k]/100}
+ M[ym(u)]=d.ipc[0]/100;(d.ipcReal||[]).forEach(([f,v])=>M[ym(D(f))]=v/100);
+ for(const Y in r.ipcA){let p=1,f=[];for(let m=0;m<12;m++){const k=Y*12+m;k in M?p*=1+M[k]:f.push(k)}
+  if(f.length){const g=Math.pow((1+r.ipcA[Y]/100)/p,1/f.length)-1;f.forEach(k=>M[k]=g)}}
+ const ks=Object.keys(M).map(Number).sort((a,b)=>a-b),lo=ks[0],hi=ks[ks.length-1];
+ return k=>k in M?M[k]:k<lo?M[lo]:k>hi?M[hi]:M[ks.filter(x=>x<k).pop()]}
+
+function model(d,s,hoy){
+ const ipc=mkIpc(d), may=d.fx.mayorista[1], sig=s.vol>0?s.vol/100:Math.max(.04,volat(d.hFx));
+ /* interpolación geométrica entre nodos del REM (promedio mensual = día 15) */
+ const lin=(xs,t)=>{if(t<=xs[0][0])return xs[0][1];for(let i=1;i<xs.length;i++)if(t<=xs[i][0]){const[a,p]=xs[i-1],[b,q]=xs[i];return p+(q-p)*(t-a)/(b-a)}
+  if(xs.length<2)return xs[0][1];const[a,p]=xs[xs.length-2],[b,q]=xs[xs.length-1];return q+(q-p)*(t-b)/(b-a)};
+ const T=k=>diff(hoy,D(k+'-15')), N=d.rem.tc.filter(n=>T(n[0])>=10).sort((a,b)=>T(a[0])-T(b[0]));
+ const nm=[[0,Math.log(may)],...N.map(n=>[T(n[0]),Math.log(n[1])])];
+ const W=N.filter(n=>n[2]&&n[3]), lo=[[0,0],...W.map(n=>[T(n[0]),Math.log(n[2]/n[1])])], hi=[[0,0],...W.map(n=>[T(n[0]),Math.log(n[3]/n[1])])];
+ /* techo de la banda: último publicado y luego IPC con dos meses de rezago */
+ const tn=d.techo.map(x=>[D(x[0]),x[1]]);while(diff(hoy,tn[tn.length-1][0])<430){const[u,v]=tn[tn.length-1],nx=new Date(u.getFullYear(),u.getMonth()+2,0,12);tn.push([nx,v*(1+ipc(ym(nx)-2))])}
+ const tl=tn.map(([f,v])=>[diff(hoy,f),Math.log(v)]);
+ /* futuros: se conserva la tasa implícita del cierre y se aplica al mayorista de hoy; después del último contrato sigue la pendiente del REM */
+ const fk=may/d.fut.spot, FU=d.fut.c.map(([f,p])=>({f,p,t:diff(hoy,D(f))})).filter(x=>x.t>=3), fn=[[0,Math.log(may)],...FU.map(x=>[x.t,Math.log(x.p*fk)])], fu=fn[fn.length-1];
+ const remL=t=>lin(nm,t), futL=t=>t<=fu[0]?lin(fn,t):fu[1]+remL(t)-remL(fu[0]);
+ const ref=FU.length<3?'rem':s.ref, baseL=t=>ref==='rem'?remL(t):ref==='fut'?futL(t):(remL(t)+futL(t))/2;
+ const mayT=(t,e)=>{if(t<=0)return may;const b=remL(t);
+  if(e==='rem')return Math.exp(b);if(e==='fut')return Math.exp(futL(t));
+  if(e==='calmo')return Math.exp(b+lin(lo,t));if(e==='tenso')return Math.exp(b+lin(hi,t));if(e==='techo')return Math.exp(lin(tl,t));if(e==='salto')return Math.exp(baseL(t))*(1+s.salto/100);return Math.exp(baseL(t))};
+ const c=s.canal==='bolsa'?s.com/100:0,[bid,ask]=s.canal==='propio'?[s.pbid,s.pask]:d.fx[s.canal];
+ const askT=(t,e)=>t<=0?ask:mayT(t,e)*ask/may, bidT=(t,e)=>t<=0?bid:mayT(t,e)*bid/may;
+ const tamN=[[0,d.tamar[0]],...d.rem.tamar.map(n=>[T(n[0]),n[1]]).filter(n=>n[0]>10)], tamT=t=>tamN.length<2?tamN[0][1]:lin(tamN,Math.min(t,tamN[tamN.length-1][0])), esc=t=>tamT(t)/tamT(0);
+ /* UVA: del 16 al 15 siguiente ajusta por el IPC del mes anterior */
+ const uvaC=[1];{let f=1;for(let i=1;i<=430;i++){const x=addD(hoy,i-1),k=x.getDate()>=16?1:0,y=x.getFullYear(),m=x.getMonth()+k-1;
+  const n=diff(new Date(y,m,15,12),new Date(y,m+1,15,12));f*=Math.pow(1+ipc(y*12+m-1),1/n);uvaC.push(f)}}
+ const uvaF=(a,b)=>uvaC[Math.min(b,430)]/uvaC[Math.min(a,430)];
+ /* TNA de un banco para un plazo y un monto; si hay varias filas válidas toma la menor (prudente) */
+ const tnaPF=(b,t,A,cli)=>{const q=b[3].filter(r=>(r[0]<=t&&t<=r[1]||(t===360&&r[0]>=360&&r[0]<=365))&&A>=(r[3]||0)&&A<=(r[4]||1e18)).map(r=>r[2]);
+  if(q.length)return Math.min(...q);return t===30?(cli?b[1]:b[2]||b[1]):0};
+ const TERM=[30,60,90,120,150,180,270,360];
+ const planPF=(b,H,A,cli,t0=0)=>{let best=null;for(const t of TERM){if(H%t)continue;const r=tnaPF(b,t,A,cli);if(!r)continue;let f=1;for(let k=0;k<H/t;k++)f*=1+r*esc(t0+k*t)/esc(0)*t/365;if(!best||f>best.f+1e-9)best={f,t,k:H/t,tna:r}}return best};
+ /* la tasa a 30 días que le confirmó su banco reemplaza a la publicada; se puede excluir el plazo fijo de la otra entidad */
+ d={...d,pf:d.pf.filter(b=>!(s.pfB2===false&&b[0]===s.banco2)).map(b=>b[0]===s.banco&&s.tasaB>0?[b[0],s.tasaB/100,b[2],[[30,59,s.tasaB/100],...b[3].filter(r=>r[0]>59)]]:b)};
+ const mine=d.pf.find(b=>b[0]===s.banco), mias=new Set([s.banco,s.banco2]);
+ const bestPF=(H,A,t0=0)=>{let o=null;for(const b of d.pf){const my=mias.has(b[0]);if(!my&&!(s.abiertos&&b[2]>0))continue;const p=planPF(b,H,A,my,t0);if(p&&(!o||p.f>o.f))o={...p,n:b[0]}}return o};
+ const uvaP=(H,t0=0)=>{let o=null;for(const u of d.uvaPf)if(H>=u[1]&&H<=u[2]&&(!o||u[3]>o[3]))o=u;return o&&{n:o[0],tna:o[3],t:H,k:1,f:uvaF(t0,t0+H)*(1+o[3]*H/365)}};
+ const uvaPer=H=>d.uvaPf.filter(u=>/peri/.test(u[0])&&H>=u[1]&&H<=u[2]).sort((a,b)=>b[3]-a[3])[0]||null;
+ const wals=[...(s.fciN&&s.fciT>0?[[s.fciN,s.fciT/100,0,'',1]]:[]),...d.wal,...d.fci];
+ const walF=(w,H,A,t0=0)=>{let g=1;for(let i=0;i<H;i++)g*=1+w[1]*esc(t0+i)/365;const c=w[2]?Math.min(1,w[2]/A):1;return 1+(g-1)*c};
+ const bestW=(H,A,t0=0)=>{const L=wals.map(w=>({n:w[0],tna:w[1],tope:w[2],f:walF(w,H,A,t0),t:1,k:H,mio:w[4]})),x=L.reduce((a,b)=>b.f>a.f?b:a),p=L.find(w=>w.mio);return p&&(x.f-p.f)*365/H<.01?p:x};
+ const opts=(H,A,t0=0)=>{const o=[];const b=bestPF(H,A,t0);if(b)o.push({tit:'Plazo fijo '+b.n,...b,kk:b.k,k:'pf'});
+  if(mine&&b&&b.n!==mine[0]){const m=planPF(mine,H,A,true,t0);if(m)o.push({tit:'Plazo fijo '+mine[0],n:mine[0],...m,kk:m.k,k:'mio'})}
+  const u=uvaP(H,t0);if(u)o.push({tit:'Plazo fijo UVA '+u.n,...u,kk:1,k:'uva'});
+  const w=bestW(H,A,t0);if(w)o.push({tit:w.n,...w,kk:H,k:'wal'});
+  if(s.lecapOn)o.push({k:'lec',tit:'Lecap / Boncap',n:'Tesoro',tna:s.lecap/100,t:H,kk:1,f:Math.pow(1+s.lecap/100,H/30)});
+  return o.map(x=>({...x})).sort((a,b)=>b.f-a.f)};
+ const enUsd=s.tengo==='usd', yU=s.yusd/100;
+ const reserva=s.gasto*s.meses, P0=enUsd?s.monto*bid*(1-c):s.monto, U0=enUsd?s.monto:s.monto/(ask*(1+c));
+ const inv=Math.max(0,P0-reserva);
+ /* resultado en USD por cada USD que podrías tener hoy */
+ const usdRel=(f,H,e,en=enUsd)=>en?bid*(1-c)*f/(askT(H,e)*(1+c))/(1+yU*H/365)-1 : ask*f/askT(H,e)/(1+yU*H/365)-1;
+ const be=(f,H,en=enUsd)=>en?bid*(1-c)*f/((1+c)*(1+yU*H/365)):ask*f/(1+yU*H/365);
+ const tnaMin=(H,e,en=enUsd)=>((en?askT(H,e)*(1+c)/(bid*(1-c)):askT(H,e)/ask)*(1+yU*H/365)-1)*365/H;
+ const H10=diff(hoy,D('2027-12-10')), pj=H=>s.pj/100*Math.min(1,H/Math.max(H,H10,1));
+ const prob=(f,H,en=enUsd)=>{const B=be(f,H,en),sd=sig*Math.sqrt(H/365),q=pj(H);return(1-q)*phi(Math.log(B/askT(H,'base'))/sd)+q*phi(Math.log(B/Math.max(askT(H,'techo'),askT(H,'base')))/sd)};
+ /* recorrido mes a mes */
+ const A=Math.max(inv,1e5);
+ const mk=en=>HS.map(H=>{const o=opts(H,A)[0];return{H,o,g:usdRel(o.f,H,'base',en),gr:usdRel(o.f,H,'rem',en),gf:usdRel(o.f,H,'fut',en),be:be(o.f,H,en),p:prob(o.f,H,en)}});
+ const tabP=mk(false),tabU=mk(true),tabla=enUsd?tabU:tabP;
+ /* salida óptima: por defecto sin quedar encerrado en la elección */
+ const Hel=diff(hoy,D('2027-10-24')), lim=s.evitar&&Hel>30?Hel:1e9;
+ /* el plazo más corto que logra al menos 80% de la mejor ganancia: esperar más suma poco y expone más */
+ const mejor=(T,gm,pm)=>{const v=T.filter(q=>q.H<lim&&q.g>gm&&q.p>=pm);if(!v.length)return null;const mx=Math.max(...v.map(q=>q.g));return v.find(q=>q.g>=.8*mx)};
+ const salP=mejor(tabP,.001,.5), salU=mejor(tabU,.003,.6), sal=enUsd?salU:salP;
+ const meses=HS.map((H,i)=>{const t0=H-30,o=opts(30,A,t0)[0],dev=askT(H,'base')/askT(t0,'base')-1;
+  let v=null;for(let k=30;k<=180&&t0+k<=360;k+=30){const x=opts(k,A,t0)[0],g=bidT(t0,'base')*(1-c)*x.f/(askT(t0+k,'base')*(1+c))-1;if(!v||g>v.g)v={g,k,o:x}}
+  const dv=e=>mayT(H,e)/mayT(t0,e)-1;return{t0,H,o,tem:o.f-1,dev,dif:o.f-1-dev,difR:o.f-1-dv('rem'),difF:o.f-1-dv('fut'),ent:v}});
+ const maxPesos=(f,H,en=enUsd)=>{const L=-usdRel(f,H,'techo',en);return L<=0?1:Math.min(1,s.tol/100/L)};
+ /* ventana de entrada desde dólares: primer mes con ganancia neta de al menos 1% */
+ const ventana=meses.filter(x=>x.ent&&x.ent.g>=.01).sort((a,b)=>b.ent.g-a.ent.g)[0]||null;
+ /* reparto: la liquidez va primero; a plazo solo lo que cabe en la pérdida tolerada */
+ const mx=sal?maxPesos(sal.o.f,sal.H):0, aPlazo=sal?Math.max(0,Math.min(inv,P0*mx-reserva)):0, liq=Math.min(P0,reserva);
+ const rep={mx,liq,plazo:aPlazo<1e5?0:aPlazo};rep.dolar=Math.max(0,P0-rep.liq-rep.plazo);rep.usd=enUsd?s.monto-(rep.liq+rep.plazo)/(bid*(1-c)):rep.dolar/(ask*(1+c));
+ /* inflación acumulada día por día, por mes calendario */
+ const infC=[1];for(let i=1;i<=430;i++){const x=addD(hoy,i-1),n=new Date(x.getFullYear(),x.getMonth()+1,0).getDate();infC.push(infC[i-1]*Math.pow(1+ipc(ym(x)),1/n))}
+ const infF=(a,b)=>infC[b]/infC[a];
+ const mepT=t=>d.fx.bolsa[0]*mayT(t,'base')/mayT(0,'base');
+ return{mepT,uva0:d.uva[0],hel:s.evitar&&Hel>0?Hel:0,bancos:d.pf,abiertos:s.abiertos,mias,uvaPer,infF,FU,fk,ref,tabP,tabU,salP,salU,ventana,rep,lim,wals,walF,esc,hoy,ipc,may,sig,mayT,askT,bidT,bid,ask,c,tamT,uvaF,planPF,bestPF,uvaP,bestW,opts,mine,enUsd,reserva,P0,U0,inv,A,usdRel,be,tnaMin,prob,tabla,sal,meses,maxPesos,pj,
+  vuelta:1-bid*(1-c)/(ask*(1+c)),tnaPF};
+}
+/* ===== VIVIR DE INTERESES: usa las mismas tasas, inflación y dólar del modelo ===== */
+function renta(m,G,K,sube){const N=12,g=Array.from({length:N},(_,i)=>sube?G*m.infF(0,30*i):G), inf=m.infF(0,360);
+ /* i[k]: rendimiento del mes k+1; se cobra al final de cada mes de 30 días */
+ const curva=(tna)=>Array.from({length:N},(_,k)=>tna*m.esc(30*k)*30/365);
+ const calc=(tasa)=>{/* tasa(C)->tna; se itera porque la tasa y los topes dependen del capital */
+  const fix=f=>{let C=1e7;for(let n=0;n<60;n++){const t=tasa(C),x=f(curva(t));if(!(x>0)||!isFinite(x))return null;if(Math.abs(x/C-1)<1e-9){C=x;break}C=x>1e13?1e13:x}return C>=1e13?null:C};
+  const hoyC=fix(i=>g[0]/i[0]), anio=fix(i=>{let P=1,W=0;for(let k=0;k<N;k++){P*=1+i[k];W=W*(1+i[k])+g[k]}return W/(P-1)});
+  const real=fix(i=>{let P=1,W=0;for(let k=0;k<N;k++){P*=1+i[k];W=W*(1+i[k])+g[k]}return P>inf?W/(P-inf):NaN});return{hoyC,anio,real}};
+ const pf=C=>{const b=m.bestPF(30,C);return b?b.tna:0}, mio=C=>m.mine?m.tnaPF(m.mine,30,C,true):0, wal=C=>{const w=m.bestW(30,C);return w?(w.f-1)*365/30:0};
+ const uv=m.uvaPer(360), ops=[{k:'pf',n:C=>{const b=m.bestPF(30,C||K);return b?'Plazo fijo '+b.n:'Plazo fijo'},t:pf},{k:'mio',n:()=>'Plazo fijo '+(m.mine?m.mine[0]:''),t:mio},{k:'wal',n:C=>m.bestW(30,C||K).n,t:wal}].map(o=>{const r=calc(o.t);return{k:o.k,tna:o.t(r.anio||K),n:o.n(r.anio),...r}});
+ /* UVA con pago mensual: el capital ajusta por UVA y el interés real se cobra cada 30 días */
+ if(uv){const x=uv[3]*30/365;ops.push({k:'uva',n:'Plazo fijo UVA '+uv[0],tna:uv[3],hoyC:null,anio:null,real:Math.max(...g.map((q,k)=>q/(x*m.uvaF(0,30*(k+1)))))})}
+ /* tu capital, mes a mes, retirando solo intereses */
+ const t=pf(K),i=curva(t),filas=g.map((q,k)=>({H:30*(k+1),i:K*i[k],g:q,dif:K*i[k]-q,real:K/m.infF(0,30*(k+1)),usd:K/m.askT(30*(k+1),'base')}));
+ let P=1,W=0;for(let k=0;k<N;k++){P*=1+i[k];W=W*(1+i[k])+m.infF(0,30*k)}
+ return{ops,filas,tna:t,nom:pf(K),seguro:Math.max(0,K*(P-inf)/W),inf,usd0:K/m.ask,banco:m.bestPF(30,K)}}
+
+/* ===== SIMULADOR DÍA POR DÍA de la situación real =====
+ pos: {fci, pf:[{n,c,t,i,d,k}]}. o: {G gasto mensual, dia, colchon (meses), usd (0..1), T plazo máximo, opt: plan o seguir igual, sube}
+ Capital intacto = pesos al final + pesos usados en comprar dólares >= capital inicial. */
+function simular(m,pos,o){const hoy=m.hoy,N=diff(hoy,new Date(hoy.getFullYear()+1,hoy.getMonth()+1,0,12)),F=pos.fciT/100,ym2=x=>x.getFullYear()*12+x.getMonth(),fin=x=>x.getDay()%6===0;
+ const e0=m.esc(0),K=Array.from({length:N+1},(_,t)=>m.esc(t)/e0);let caja=pos.fci,usd=o.ao?0:o.u0||0,ao=o.ao?(o.u0||0)/o.ao.P(0):0,costo=0,falta=0,agot=null,fut=[],act=[];const ev=[],mes={};
+ const b=(t,k,v)=>{const y=ym2(addD(hoy,Math.max(0,t)));const q=mes[y]=mes[y]||{int:0,gasto:0};q[k]=(q[k]||0)+v};
+ let W0=pos.fci+(o.u0||0)*m.askT(0,'base');pos.pf.forEach((p,j)=>{const ini=diff(hoy,D(p.i)),f=ini+p.d,tn=p.t/100;W0+=p.c;const x={j,b:p.b,n:p.n,c:p.k==='u'&&p.u0&&ini<=0?p.c*m.uva0/p.u0:p.c,tn,ini,f,d:p.d,k:p.k};
+  if(p.k==='u')x.uv=1;if(ini>0)fut.push(x);else if(f<=0){caja+=p.c*(1+tn*p.d/365);ev.push({t:0,k:'vencido',x,cob:p.c*(1+tn*p.d/365)})}else act.push(x)});
+ /* valor de cada inversión el día t: el ajuste por inflación también alcanza a los intereses; los bonos capitalizan */
+ const V=(x,t)=>x.c*(x.uv?m.uvaF(Math.max(0,x.ini),Math.max(0,t)):1)*(x.b?Math.pow(1+x.tn*x.d/365,(t-x.ini)/x.d):1+x.tn*(t-x.ini)/365), vale=x=>V(x,x.f);
+ const pagoEn=t=>{const x=addD(hoy,t),u=new Date(x.getFullYear(),x.getMonth()+1,0).getDate();return t>0&&t>=tD&&x.getDate()===Math.min(o.dia,u)}, tD=o.desde?Math.max(0,diff(hoy,D(o.desde))):0, kG=o.desde?ym2(D(o.desde)):0, gas=t=>{if(!o.sube)return o.G;if(!o.desde)return o.G*m.infF(0,Math.min(t,430));let g=o.G;const k=ym2(addD(hoy,t));for(let j=kG;j<k;j++)g*=1+m.ipc(j);return g}; /* ajusta desde el primer retiro, aunque ya haya pasado */
+ const Hel=m.hel;let pend=true,quieto=0;const KT=t=>t<=7?1:K[t]; /* hasta 7 días rige la tasa publicada hoy */
+ const minG=(o.minG||0)*(1-o.usd),piso=Math.max(o.disp||0,(o.colchon||0)*o.G);
+ if(o.opt)fut=fut.filter(x=>{if(x.b)return true;const q=mejorPF(m,x.c,30,0);const fz=(Math.pow(1+F/365,x.d)-1)*365/x.d,pz=q&&q.tna>F+.002?q.tna:0,mj=pz||fz;
+  const resto=[...act,...fut].filter(y=>y!==x&&!y.no&&m.mine&&y.n===m.mine[0]).reduce((a,y)=>a+y.c,0),falt=x.n===(m.mine||[])[0]?Math.max(0,minG-resto):0;
+  if(mj>x.tn+.002&&falt<x.c*.9){x.no=1;quieto+=x.c;ev.push({t:0,k:'cancela',x,tn:mj,n:pz?q.n:'',falt});return false}return true});
+ /* foto al cierre de cada mes, con los intereses del último día adentro */
+ const cierre=t=>{const y=ym2(addD(hoy,t-1)),z={t:t-1,fondo:caja+quieto,pf:0,cer:0,fija:0};for(const x of act)z[x.b?(x.uv?'cer':'fija'):'pf']+=V(x,t);for(const x of fut)z.pf+=x.c;z.aoV=ao?ao*o.ao.P(t):0;z.aoN=ao*100;z.usd=usd+z.aoV;z.usdP=z.usd*m.askT(t,'base');z.tot=z.fondo+z.pf+z.cer+z.fija+(o.dolar||o.ext||o.u0?z.usdP:0);z.enUsd=z.tot/m.askT(t,'base');(mes[y]=mes[y]||{int:0,gasto:0}).cie=z};
+ for(let t=0;t<=N;t++){
+  if(t>0){const i=caja*F*K[t]/365;caja+=i;b(t-1,'int',i);for(const x of act)b(t-1,'int',V(x,t)-V(x,t-1));if((o.dolar||o.ext||o.u0)&&usd)b(t-1,'cam',usd*(m.askT(t,'base')-m.askT(t-1,'base')));if(ao){b(t-1,'cam',ao*o.ao.P(t)*(m.askT(t,'base')-m.askT(t-1,'base')));b(t-1,'int',ao*(o.ao.P(t)-o.ao.P(t-1))*m.askT(t-1,'base'))}if(addD(hoy,t).getDate()===1)cierre(t)}
+  for(const a of(o.aportes||[]).filter(a=>a.t===t)){b(t,'ap',a.c);const q=o.apB,tb=o.dolar&&o.dolar.tB?o.dolar.tB:1e9;if(q&&Math.min(q.f,tb)-t>=30){const c=a.c*(1-o.cm);b(t,'int',-a.c*o.cm);act.push({b:1,uv:1,n:q.n,c,tn:(Math.pow(1+q.r,(q.f-t)/365)-1)*365/(q.f-t),ini:t,f:q.f,d:q.f-t,k:'u'})}else{caja+=a.c;pend=true}}
+  /* dólares que entran por afuera (intereses de bonos en Balanz): se guardan, o se venden al MEP y se invierten en pesos hasta la fecha de pasar a dólares */
+  if(o.ext)for(const a of o.ext.l.filter(a=>a.t===t)){const tb=o.dolar&&o.dolar.tB!=null?o.dolar.tB:1e9,q=o.apB,md=o.ext.modo,sigue=md==='bono'?q&&Math.min(q.f,tb)-t>=30:md==='fondo'&&!(o.dolar&&t>=o.dolar.t1);b(t,'extU',a.u);
+   /* AO28: el cobro y el interés que ya paga el propio bono (0,50 cada 100 por mes) compran más AO28 */
+   if(md==='ao28'&&o.ao&&t<o.ao.mat){const A=m.askT(t,'base'),cu=ao*o.ao.cup,pl=a.u+cu,n=pl*(1-o.cm)/o.ao.P(t);ao+=n;b(t,'ext',a.u*A);b(t,'int',(cu-pl*o.cm)*A);b(t,'aoC',n*100);b(t,'aoI',cu);continue}
+   if(!sigue){usd+=a.u;b(t,'ext',a.u*m.askT(t,'base'))}
+   else{const v=a.u*m.mepT(t);b(t,'ext',v);if(md==='bono'){const c=v*(1-o.cm);b(t,'int',-v*o.cm);act.push({b:1,uv:1,n:q.n,c,tn:(Math.pow(1+q.r,(q.f-t)/365)-1)*365/(q.f-t),ini:t,f:q.f,d:q.f-t,k:'u'})}else{caja+=v;pend=true}}}
+  if(ao&&t>=o.ao.mat){usd+=ao*o.ao.P(t);ao=0}
+  if(o.dolar&&t===o.dolar.t1)pend=true;
+  if(o.dolar&&t===o.dolar.tB){const w=act.filter(x=>x.b&&x.uv);if(w.length){let c=0;w.forEach(x=>c+=V(x,t));const co=c*o.cm;act=act.filter(x=>!w.includes(x));caja+=c-co;b(t,'int',-co);pend=true;ev.push({t,k:'vendeB',v:w,cob:c-co})}}
+  for(const x of fut.filter(x=>x.ini===t)){act.push(x);fut=fut.filter(y=>y!==x);ev.push({t,k:'arranca',x})}
+  const v=act.filter(x=>x.f===t);if(v.length){act=act.filter(x=>x.f!==t);let c=0;v.forEach(x=>c+=vale(x));caja+=c;pend=true;ev.push({t,k:'vence',v,cob:c})}
+  if(pagoEn(t)&&o.G>0){const g=gas(t);b(t,'gasto',g);caja-=g;if(caja<-1e-6){falta-=caja;if(agot===null)agot=t;caja=0}}
+  if(Hel&&t===Hel+1)pend=true;{const y=ym2(addD(hoy,t));if(mes[y])mes[y].caja=caja}
+  const dia=addD(hoy,t);if(!pend||fin(dia)||t>=N)continue;pend=false;caja+=quieto;quieto=0;
+  /* cuánto tiene que quedar a mano: pagos hasta la próxima entrada de plata, con el colchón como piso */
+  const prox=Math.min(...act.map(x=>x.f).filter(f=>f>t),...fut.map(x=>x.f),1e9);
+  if(!o.opt){const w=v.filter(x=>!x.b);for(const x of w){const T=30,due=debe(t,Math.min(prox,t+T)),c=Math.min(vale(x),caja-due);if(c>=1e3){const z=habil(t,T),q=m.mine&&x.n===m.mine[0]?m.tnaPF(m.mine,30,c,true):0,bs=q||x.bs||x.tn,y={n:x.n,c,bs,tn:bs*KT(t),ini:t,f:t+z,d:z};caja-=c;act.push(y);ev.push({t,k:'hace',x:y})}}continue}
+  /* paso a dólares: desde la fecha indicada, lo que no hace falta para los retiros del año compra dólares y no se arman más plazos fijos */
+  if(o.dolar&&t>=o.dolar.t1){const q=caja-debe(t,o.dolar.tR||N);if(q>=1e5){const a=m.askT(t,'base');usd+=q/a;caja-=q;b(t,'cpra',q);b(t,'cprU',q/a);ev.push({t,k:'dolar',c:q,u:q/a})}continue}
+  if(o.usd>0){let W=caja;act.forEach(x=>W+=x.c);fut.forEach(x=>W+=x.c);const ob=o.usd*(W+usd*m.askT(t,'base')),q=Math.min(ob-usd*m.askT(t,'base'),caja-Math.max(piso,debe(t,Math.min(prox,t+30))));if(q>=1e5){const u=q/(m.askT(t,'base')*(1+m.c));caja-=q;usd+=u;costo+=q;ev.push({t,k:'dolar',c:q,u})}}
+  /* primero, lo que quiere mantener en su banco */
+  if(minG>0&&m.mine){let hay=0;[...act,...fut].forEach(x=>{if(x.n===m.mine[0])hay+=x.c});const z=habil(t,30),c=Math.floor((Math.min(minG-hay,caja-debe(t,Math.min(prox,t+z)))+1)/1e4)*1e4,tn=m.tnaPF(m.mine,30,c,true);
+   if(c>=1e5&&tn){const x={n:m.mine[0],c,tn:tn*KT(t),ini:t,f:t+z,d:z,g:1};caja-=c;act.push(x);ev.push({t,k:'hace',x,queda:caja})}}
+  let best=null;for(const T of[30,60,90]){if(T>o.T)continue;if(Hel&&t<Hel&&t+habil(t,T)>=Hel)continue;const z=habil(t,T),res=Math.max(piso,debe(t,Math.min(prox,t+z))),c=caja-res;if(c<1e5)continue;const q=mejorPF(m,c,T,t);if(!q)continue;const tn=q.tna*KT(t);if(tn<=F*KT(t)+.002)continue;best={n:q.n,c:Math.floor(c/1e4)*1e4,tn,ini:t,f:t+z,d:z,res}}
+  if(best){caja-=best.c;act.push(best);ev.push({t,k:'hace',x:best,queda:caja})}
+  else if(caja>1e5&&v.length&&!ev.some(x=>x.t===t&&x.k==='hace'))ev.push({t,k:'fondo',c:caja});
+ }
+ function debe(a,z){let s=0;for(let t=a+1;t<=Math.min(z,N);t++)if(pagoEn(t))s+=gas(t);return s}
+ function habil(t,T){while(fin(addD(hoy,t+T)))T++;return T}
+ {const i=caja*F*m.esc(N)/e0/365;caja+=i;b(N,'int',i);for(const x of act)b(N,'int',V(x,N+1)-V(x,N));if((o.dolar||o.ext||o.u0)&&usd)b(N,'cam',usd*(m.askT(N+1,'base')-m.askT(N,'base')));if(ao){b(N,'cam',ao*o.ao.P(N+1)*(m.askT(N+1,'base')-m.askT(N,'base')));b(N,'int',ao*(o.ao.P(N+1)-o.ao.P(N))*m.askT(N,'base'))}const y=ym2(addD(hoy,N));if(mes[y])mes[y].caja=caja;cierre(N+1)} /* interés del último día */
+ let W=caja+quieto;act.forEach(x=>{W+=V(x,N+1)});fut.forEach(x=>W+=x.c);
+ /* devengado previo a hoy de los plazos fijos vigentes: no es ganancia de este año */
+ const prev=pos.pf.reduce((a,p)=>{const i=diff(D(p.i),hoy);return a+(i>0?p.c*p.t/100*Math.min(i,p.d)/365:0)},0);
+ /* con fecha de inicio: además, los intereses desde ese mes hasta el último mes completo tienen que cubrir lo retirado */
+ const k0=Math.max(ym2(addD(hoy,tD)),ym2(hoy)+1),kD=ym2(addD(hoy,tD)),kF=kD-kD%12+11,k1=k0<=kF?Math.min(kF,ym2(addD(hoy,N))):ym2(addD(hoy,N)),SI=k=>{let s=0;for(let y=k0;y<=k1;y++)s+=(mes[y]||{int:0,gasto:0})[k];return s},sInt=SI('int'),sGas=SI('gasto'),nM=k1-k0+1;
+ const usdF=usd*m.askT(360,'base');let cadaMes=true;for(let y=k0;y<=k1;y++){const q=mes[y]||{int:0,gasto:0};if(q.int<q.gasto-1)cadaMes=false}
+ return{sInt,sGas,nM,k0,k1,cadaMes,ev,mes,W0,W,usd,costo,falta,agot,ok:falta<1&&W+costo>=W0&&(!o.desde||sInt>=sGas-1),int:Object.values(mes).reduce((a,x)=>a+x.int,0),prev,usdF,caja,N}}
+function mejorPF(m,c,T,t){let o=null;for(const b of m.bancos){const my=m.mias.has(b[0]);if(!my&&!(m.abiertos&&b[2]>0))continue;const r=m.tnaPF(b,T,c,my);if(r&&(!o||r>o.tna+1e-9||(Math.abs(r-o.tna)<1e-9&&my&&!o.my)))o={n:b[0],tna:r,my}}return o}
+function gastoMax(m,pos,o){let a=0,b=pos.fci+pos.pf.reduce((x,p)=>x+p.c,0);for(let i=0;i<38;i++){const g=(a+b)/2;simular(m,pos,{...o,G:g}).ok?a=g:b=g}return a}
+
+/* ===== GANARLE A LA INFLACIÓN: rendimiento real neto de comisión, a precio de hoy y hasta el vencimiento ===== */
+const noL=s=>String(s.noletra||'').toUpperCase().split(/[^A-Z0-9]+/).filter(Boolean);
+function ranking(m,d,s){const hoy=m.hoy,cm=(s.comB||0)/100,MX=730,inA=n=>Math.pow(m.infF(0,Math.min(n,430)),365/Math.min(n,430))-1,neto=(r,n)=>(1+r)*Math.pow(1-cm,365/n)-1;
+ const fila=(o)=>{const i=inA(o.d);return{...o,inf:i,real:o.cer?o.r:(1+o.r)/(1+i)-1,nom:o.cer?(1+i)*(1+o.r)-1:o.r,mas5:o.cer?o.r:(1+o.r)/(1+i+.05)-1}};
+ const cer=d.cer.b.map(b=>({n:b[0],tipo:'Bono CER del Tesoro',venc:b[3],d:diff(hoy,D(b[3])),bruta:b[2]/100,vol:b[4],cer:1,t:'cer'})).filter(b=>b.d>=90&&b.d<=MX&&b.vol>=1e6).map(b=>fila({...b,r:neto(b.bruta,b.d)})).sort((a,b)=>b.real-a.real);
+ const let_=d.letras.b.filter(b=>!noL(s).includes(b[0])).map(b=>({n:b[0],tipo:b[0][0]==='S'?'Lecap del Tesoro, tasa fija':'Boncap del Tesoro, tasa fija',venc:b[3],d:diff(hoy,D(b[3])),bruta:b[2]/100,t:'fija'})).filter(b=>b.d>=60&&b.d<=430).map(b=>fila({...b,r:neto(b.bruta,b.d)})).sort((a,b)=>b.real-a.real);
+ const corto=cer.find(b=>b.d<=370),largo=cer.find(b=>b.d>370);
+ const u=d.uvaPf.filter(x=>x[1]<=365&&x[2]>=360).sort((a,b)=>b[3]-a[3])[0],per=u&&/peri/.test(u[0]),ru=u&&(per?Math.pow(1+u[3]*30/365,365/30)-1:u[3]);
+ const uva=u&&fila({n:'Plazo fijo UVA '+u[0].replace(/ \(.*/,''),tipo:'Plazo fijo que ajusta por CER, a 1 año',d:365,bruta:u[3],r:ru,cer:1,t:'uva'});
+ const mio=s.banco&&fila({n:'Plazo fijo UVA '+s.banco,tipo:'Plazo fijo que ajusta por CER',d:365,bruta:(s.tasaU||0)/100,r:(s.tasaU||0)/100,cer:1,t:'uva',mio:1});
+ const p=m.bestPF(30,1e7),pl=p&&(()=>{let f=1;for(let k=0;k<12;k++)f*=1+p.tna*m.esc(30*k)/m.esc(0)*30/365;return fila({n:'Plazo fijo '+p.n,tipo:'Tasa fija, renovado cada 30 días',d:365,bruta:p.tna,r:Math.pow(f,365/360)-1,t:'pf',ref:1})})();
+ const lista=[corto,largo,let_[0],uva,mio,pl].filter(Boolean).sort((a,b)=>b.real-a.real);return{lista,corto,largo,letra:let_[0],uva,mio,pf:pl,inf:inA(365)}}
+/* plata todavía no colocada: pesos que junta cada estrategia hasta fin de 2027, por cada peso, con la inflación corrida di puntos por año */
+function estrategia(m,d,s,ini,fin){const hoy=m.hoy,t0=Math.max(0,diff(hoy,D(ini))),N=diff(hoy,D(fin)),Q=ranking(m,d,s),cm=(s.comB||0)/100,F=s.fciT/100,esc=t=>m.esc(t)/m.esc(0),i0=m.infF(0,365)-1;
+ const fo=(a,b)=>{let v=1;for(let t=a;t<b;t++)v*=1+F*esc(t)/365;return v}, u=(n,di)=>m.uvaF(t0,n)*Math.pow((1+i0+di)/(1+i0),(n-t0)/365);
+ const pf=(b,cli)=>{if(!b)return null;const r=m.tnaPF(b,30,1e7,cli);let v=1,t=t0;while(t+30<=N){v*=1+r*(t<=7?1:esc(t))*30/365;t+=30}return v*fo(t,N)};
+ const cerD=[...d.cer.b].map(b=>({n:b[0],d:diff(hoy,D(b[3])),r:b[2]/100,vol:b[4],venc:b[3]})).filter(b=>b.d<=N&&b.d>=t0+90&&b.vol>=1e6);
+ const vc=(b,di)=>(1-cm)*u(b.d,di)*Math.pow(1+b.r,(b.d-t0)/365)*fo(b.d,N), cer=cerD.sort((a,b)=>vc(b,0)-vc(a,0))[0];
+ const letD=d.letras.b.filter(b=>!noL(s).includes(b[0])).map(b=>({n:b[0],d:diff(hoy,D(b[3])),r:b[2]/100,venc:b[3]})).filter(b=>b.d<=N&&b.d>=t0+60), vl=b=>(1-cm)*Math.pow(1+b.r,(b.d-t0)/365)*fo(b.d,N), let_=letD.sort((a,b)=>vl(b)-vl(a))[0];
+ const b2=m.bancos.find(b=>b[0]===s.banco2),fb2=pf(b2,true);
+ return{t0,N,cer,letra:let_,cm,f:{cer:di=>cer?vc(cer,di):0,letra:()=>let_?vl(let_):0,b2:()=>fb2,mio:()=>pf(m.mine,true),fondo:()=>fo(t0,N)}}}
+/* cuándo pasar cada inversión a dólares: la fecha que deja más dólares; si es después de la elección y salir antes cuesta poco, se sale antes */
+function fechasDolar(m,s,pos){const hoy=m.hoy,cm=(s.comB||0)/100,EL=D('2027-10-24'),tE=diff(hoy,addD(EL,-30)),ask=t=>m.askT(t,'base'),L=[];
+ L.push({n:'plazos',t:m.salP?m.salP.H:0});
+ for(const p of pos.pf.filter(p=>p.b)){const ini=diff(hoy,D(p.i)),f=ini+p.d;if(f<=0)continue;const g=Math.pow(1+p.t/100*p.d/365,1/p.d),c=p.k==='u'&&p.u0&&ini<=0?p.c*m.uva0/p.u0:p.c,V=t=>c*Math.pow(g,t-ini)*(p.k==='u'?m.uvaF(0,t):1)*(t<f?1-cm:1)/ask(t),C=[f];
+  for(let k=1;k<=24;k++){const x=new Date(hoy.getFullYear(),hoy.getMonth()+k+1,0,12);while(x.getDay()%6===0)x.setDate(x.getDate()-1);const t=diff(hoy,x);if(t>0&&t<f)C.push(t)}
+  const mx=C.reduce((a,t)=>V(t)>V(a)?t:a),r={n:p.n,k:p.k,f,mx,uMx:V(mx),t:mx,u:V(mx),uF:V(f)};
+  {const te=Math.max(0,tE);if(s.evitar&&diff(hoy,EL)>0&&diff(hoy,EL)<mx&&V(te)>=V(mx)*.97){r.t=te;r.u=V(te);r.antes=1}}L.push(r)}
+ return L}
+/* cobros en dólares por afuera: todos los meses, o cada seis meses como pagan los AL y GD */
+function cobrosUSD(hoy,u,cada,y){const L=[],hab=(x,s)=>{while(x.getDay()%6===0)x=addD(x,s);return x};if(!(u>0))return L;for(let k=0;k<12;k++){if(cada==='sem'&&k!==0&&k!==6)continue;const t=diff(hoy,cada==='sem'?hab(new Date(y,k,9,12),1):hab(new Date(y,k,k===1?28:30,12),-1));if(t>0)L.push({t,u:cada==='sem'?u*6:u})}return L}
+/* AO28: precio en dólares cada 100, en línea recta entre el de hoy y el que se supone al 31/12/2027, y de ahí a 100 al vencimiento */
+function ao28(hoy,p0,pf){const f=diff(hoy,D('2027-12-31'))+1,mat=diff(hoy,D('2028-10-31'));return{cup:.5,mat,P:t=>t>=mat?100:f>0&&t<=f?p0+(pf-p0)*Math.max(0,t)/f:(b=>b+(100-b)*(t-Math.max(f,0))/(mat-Math.max(f,0)))(f>0?pf:p0)}}
+/* rendimiento anual efectivo del AO28 a un precio, y precio que resulta de mantenerlo */
+function ao28Px(d0,r){let v=0;for(let y=2026;y<=2028;y++)for(let k=0;k<12;k++){const x=new Date(y,k,k===1?28:30,12);if(x>d0&&(y<2028||k<10))v+=.5/Math.pow(1+r,diff(d0,x)/365)}return v+100/Math.pow(1+r,diff(d0,D('2028-10-31'))/365)}
+function ao28Tir(d0,p){let a=-.5,b=3;for(let i=0;i<60;i++){const c=(a+b)/2;ao28Px(d0,c)>p?a=c:b=c}return a}
+/* capital inicial ajustado por la inflación desde su fecha hasta diciembre del año y */
+function metaCap(m,b0,y){const f=D(b0.f);let v=b0.v;for(let k=ym(f)+1;k<=y*12+11;k++)v*=1+m.ipc(k);return v}
+/* aportes que hacen falta para terminar el año con el capital inicial más la inflación */
+function planAporte(m,pos,o,modo,bono,b0){const hoy=m.hoy,N=diff(hoy,new Date(hoy.getFullYear()+1,hoy.getMonth()+1,0,12)),hab=x=>{x=new Date(x);while(x.getDay()%6===0)x=addD(x,1);return x},y=hoy.getMonth()===11&&hoy.getDate()>=15?hoy.getFullYear()+1:hoy.getFullYear(),NF=Math.min(N,diff(hoy,new Date(y,11,31,12))),T=[];
+ if(modo==='mes'){for(let k=0;k<12;k++){const t=diff(hoy,hab(new Date(y,k,1,12)));if(t>3&&t<NF)T.push([t,m.infF(0,t)])}}
+ else{const x=modo==='ene'?hab(addD(hoy,hoy.getMonth()===11&&hoy.getDate()>28?4:1)):modo==='jun'?hab(new Date(y,5,30,12)):hab(new Date(y,11,15,12)),t=diff(hoy,x);if(t>0&&t<NF)T.push([t,1])}
+ if(!T.length)return null;const ap=c=>T.map(([t,w])=>({t,c:c*w})),run=c=>simular(m,pos,{...o,aportes:ap(c),apB:bono}),fin=r=>r.mes[y*12+11].cie.tot,meta=metaCap(m,b0,y);
+ let a=0,z=1e6;if(fin(run(0))<meta){while(fin(run(z))<meta&&z<1e10)z*=2;for(let i=0;i<27;i++){const c=(a+z)/2;fin(run(c))<meta?a=c:z=c}}else z=0;
+ const l=ap(z),r=run(z);return{l,r,meta,tot:l.reduce((s,x)=>s+x.c,0),modo}}
+/* capital que falta para cobrar G por mes solo de intereses, sin bajar del capital aportado.
+ modo: 'igual' = todo como está y el aporte al plazo fijo del banco; número 0..1 = parte en el bono CER y el resto en la Lecap */
+function aporte(m,d,s,pos,o,modo){const hoy=m.hoy,j=pos.pf.findIndex(p=>!p.b&&D(p.i)>hoy),ini=j>=0?pos.pf[j].i:isoD(habilD(addD(hoy,1))),z=modo==='igual'?null:estrategia(m,d,s,ini,'2027-12-31');if(z&&(!z.cer||!z.letra))return null;
+ const arma=X=>{if(modo==='igual')return{...pos,pf:[...pos.pf,...(X>0?[{n:s.banco,c:X,t:m.tnaPF(m.mine,30,X,true)*100,i:ini,d:30,k:'t'}]:[])]};
+  const mk=(b,c,u)=>{const dd=b.d-z.t0,f=Math.pow(1+b.r,dd/365)*(1-z.cm);return{n:b.n,c,t:(f-1)*365/dd*100,i:ini,d:dd,k:u?'u':'t',b:1,...(u?{u0:d.uva[0]*m.uvaF(0,z.t0)}:{})}},B=X+(j>=0?pos.pf[j].c:0);
+  return{...pos,pf:[...pos.pf.filter((p,k)=>k!==j),...(B*modo>0?[mk(z.cer,B*modo,1)]:[]),...(B*(1-modo)>0?[mk(z.letra,B*(1-modo),0)]:[])]}};
+ const oo={...o,usd:0,opt:modo!=='igual'},corre=(X,G)=>simular(m,arma(X),{...oo,G}),ok=(X,G)=>{const r=corre(X,G);return r.ok&&r.agot===null&&(!o.cadaMes||r.cadaMes)};
+ const max=X=>{let a=0,b=5e7;for(let i=0;i<36;i++){const c=(a+b)/2;ok(X,c)?a=c:b=c}return a};
+ let X=0;if(!ok(0,o.G)){let a=0,b=1e6;while(!ok(b,o.G)&&b<1e11)b*=2;if(b>=1e11)return null;for(let i=0;i<40;i++){const c=(a+b)/2;ok(c,o.G)?b=c:a=c}X=b}
+ const r=corre(X,o.G);return{X,max0:max(0),r,z,pos:arma(X)}}
+const isoD=x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0'),habilD=x=>{while(x.getDay()%6===0)x=addD(x,1);return x};
+/* capital que paga un gasto ajustado por inflación durante 12 meses y termina con el mismo poder de compra */
+function capReal(G,r){let s=0;for(let i=1;i<=12;i++)s+=Math.pow(1+r,(12-i)/12);return r>0?G*s/r:Infinity}
+/* pasar B pesos a un bono CER: B sale del plazo fijo que se cancela hoy o, si no hay, del próximo que vence */
+function conBono(m,pos,o,bono,cm,B){const base=simular(m,pos,o),can=base.ev.find(e=>e.k==='cancela'),ve=base.ev.find(e=>e.k==='vence'&&e.v.some(x=>x.j!==undefined)),x=can?can.x:ve&&ve.v.find(x=>x.j!==undefined);if(!x)return null;
+ const t0=can?0:x.f,g=can?1:1+x.tn*x.d/365,max=x.c*g,b=Math.min(B,max),dB=bono.d,F=pos.fciT/100;if(dB<=t0+30)return null;
+ const p2={...pos,pf:pos.pf.map((p,j)=>j===x.j?{...p,c:p.c-b/g}:p)},c2={...o,minG:Math.min(o.minG||0,pos.pf.reduce((a,p,j)=>a+(p.n===(m.mine||[])[0]&&j!==x.j?p.c:0),0)||0)};
+ const val=n=>{const f=Math.min(n,dB);let v=b*(1-cm)*m.uvaF(t0,f)*Math.pow(1+bono.bruta,(f-t0)/365);for(let t=dB+1;t<=n;t++)v*=1+F*m.esc(t)/m.esc(0)/365;return v};
+ const corre=G=>{const r=simular(m,p2,{...c2,G}),W=r.W+val(r.N);return{W,agot:r.agot,N:r.N,real:W/m.infF(0,r.N),ok:r.agot===null&&W>=base.W0}};
+ const mx=()=>{let a=0,z=base.W0/12;for(let i=0;i<30;i++){const q=(a+z)/2;corre(q).ok?a=q:z=q}return a};
+ return{t0,max,b,...corre(o.G),gasto:mx(),W0:base.W0,x,can:!!can}}
+
+/* ===== LECTORES DE DATOS EN VIVO: validan antes de pisar el respaldo ===== */
+const num=(x,a,b)=>typeof x==='number'&&isFinite(x)&&x>=a&&x<=b;
+const LIND=[[/TIERRA DEL FUEGO/,'Tierra del Fuego'],[/NACION/,'Nación'],[/GALICIA/,'Galicia'],[/BBVA/,'BBVA'],[/SANTANDER/,'Santander'],[/PROVINCIA DE BUENOS/,'Provincia (Bs. As.)'],[/MACRO/,'Macro'],[/INDUSTRIAL AND|ICBC/,'ICBC'],[/CIUDAD/,'Ciudad'],[/PATAGONIA/,'Patagonia'],[/CREDICOOP/,'Credicoop'],[/CORDOBA/,'Bancor (Córdoba)'],[/BICA/,'Bica'],[/CMF/,'CMF'],[/COMAFI/,'Comafi'],[/COMERCIO/,'Comercio'],[/DEL SOL/,'Del Sol'],[/HIPOTECARIO/,'Hipotecario'],[/MARIVA/,'Mariva'],[/MERIDIAN/,'Meridian'],[/VOII/,'VOII'],[/BIBANK/,'Bibank'],[/CREDITO REGIONAL/,'Crédito Regional'],[/REBA/,'Reba'],[/UALA/,'Ualá'],[/COCOS/,'Cocos'],[/BRUBANK/,'Brubank'],[/FORMOSA/,'Formosa'],[/CHUBUT/,'Chubut'],[/DINO/,'Dino'],[/JULIO/,'Julio'],[/PIANO/,'Piano']];
+const lindo=n=>{const k=String(n).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();const h=LIND.find(x=>x[0].test(k));return h?h[1]:String(n).slice(0,40)};
+const LEER={
+ fut(d,j,hoy){if(!Array.isArray(j.data)||j.totalEntries>j.data.length)throw Error('respuesta incompleta');let f='',c=[];
+  for(const x of j.data){const m=/^DLR(\d{2})(\d{4})$/.exec(String(x.symbol||'').trim()),p=+x.settlement,q=String(x.dateTime||'').slice(0,10);if(!m||+m[1]<1||+m[1]>12||!num(p,100,1e6)||!/^\d{4}-\d\d-\d\d$/.test(q)||q<f)continue;if(q>f){f=q;c=[]}
+   const u=new Date(+m[2],+m[1],0,12);while(u.getDay()%6===0||(u.getMonth()===11&&u.getDate()===31))u.setDate(u.getDate()-1);
+   c.push([u.getFullYear()+'-'+String(u.getMonth()+1).padStart(2,'0')+'-'+String(u.getDate()).padStart(2,'0'),p])}
+  if(c.length<5)throw Error('pocos contratos');if(f<d.fut.fecha)return'viejo';c.sort((a,b)=>a[0]<b[0]?-1:1);
+  const may=d.fx.mayorista[1];if(Math.abs(c[0][1]/may-1)>.25)throw Error('fuera de rango');const h=d.hFx.filter(x=>x[0]<=f).pop();d.fut={fecha:f,spot:h?h[1]:may,c}},
+ fx(d,j){const av=[];let ok=0;for(const x of j){const k={contadoconliqui:'ccl'}[x.casa]||x.casa;if(!['oficial','blue','bolsa','mayorista'].includes(k))continue;
+   const f=String(x.fechaActualizacion||'').slice(0,10);if(!num(x.compra,100,1e6)||!num(x.venta,100,1e6)||x.venta<x.compra){av.push(k);continue}
+   if(k==='bolsa'&&x.venta/x.compra>1.03){av.push('bolsa');continue}
+   d.fx[k]=[x.compra,x.venta,f];ok++}
+  if(!ok)throw Error('sin cotizaciones');return av},
+ mep(d,j){for(let i=j.length-1;i>=Math.max(0,j.length-30);i--){const x=j[i];if(num(x.compra,100,1e6)&&num(x.venta,100,1e6)&&x.venta>=x.compra&&x.venta/x.compra<=1.03&&x.venta/d.fx.mayorista[1]>.95&&x.venta/d.fx.mayorista[1]<1.6){if(x.fecha>=d.fx.bolsa[2])d.fx.bolsa=[x.compra,x.venta,x.fecha];return}}throw Error('sin MEP válido')},
+ pf(d,j){const M=new Map();for(const b of j){const n=lindo(b.entidad),c=b.tnaClientes||0,o=b.tnaNoClientes||0;if(!num(c||o,.01,3))continue;
+   const t=(b.tasas||[]).filter(r=>num(r.tna,.01,3)&&num(r.plazoMinDias,1,2000)).map(r=>[r.plazoMinDias,r.plazoMaxDias||r.plazoMinDias,r.tna,r.montoMinimo||0,r.montoMaximo||1e18]);
+   if(M.has(n)){const a=M.get(n);if(c)a[1]=Math.min(a[1]||c,c);if(o)a[2]=a[2]?Math.min(a[2],o):0;if(!a[3].length)a[3]=t}else M.set(n,[n,c||o,o,t])}
+  if(M.size<8)throw Error('pocas entidades');d.pf=[...M.values()]},
+ uvaP(d,j){const o=[];for(const b of j)for(const r of b.tasas||[])if(num(r.tna,0,.3))o.push([lindo(b.entidad)+' (pago periódico)',r.plazoMinDias,r.plazoMaxDias||9999,r.tna]);if(!o.length)throw Error('vacío');d.uvaPf=[...o,...d.uvaPf.filter(x=>/precanc/.test(x[0]))]},
+ uvaC(d,j){const o=j.filter(r=>num(r.tna,0,.3)&&!r.montoMaximo).map(r=>[lindo(r.entidad)+' precancelable',r.plazoMinDias,r.plazoMaxDias||9999,r.tna]);if(!o.length)throw Error('vacío');d.uvaPf=[...d.uvaPf.filter(x=>!/precanc/.test(x[0])),...o]},
+ cer(d,j){const b=(j.bonos||[]).filter(x=>num(x.precioArs,1,1e7)&&num(x.tirPorcentaje,-30,60)&&/^\d{4}-\d\d-\d\d$/.test(x.fechaVencimiento)).map(x=>[String(x.ticker).replace(/\W/g,'').slice(0,8),x.precioArs,x.tirPorcentaje,x.fechaVencimiento,Math.max(+x.volumen||0,(d.cer.b.find(y=>y[0]===x.ticker)||[])[4]||0)]);/* el volumen del día puede venir en cero: vale el mayor visto */const f=String(j.fechaActualizacion||'').slice(0,10);
+  if(b.length<5)throw Error('pocos bonos');if(f<d.cer.fecha)return'viejo';d.cer={fecha:f,b}},
+ letras(d,j){const b=(j.letras||[]).filter(x=>num(x.precioArs,1,1e7)&&num(x.teaPorcentaje,1,300)&&/^[ST]\d\d[A-Z]\d$/.test(x.ticker)&&/^\d{4}-\d\d-\d\d$/.test(x.fechaVencimiento)).map(x=>[x.ticker,x.precioArs,x.teaPorcentaje,x.fechaVencimiento]);const f=String(j.fechaActualizacion||'').slice(0,10);
+  if(b.length<3)throw Error('pocas letras');if(f<d.letras.fecha)return'viejo';d.letras={fecha:f,b}},
+ wal(d,j){const no=/sueldo|jur[ií]dica|seleccionada|bonificaci|acumul|hit iol|ingresar|sumás/i,o=[];for(const w of j){if(!num(w.tna,.01,3)||no.test((w.condiciones||'')+(w.condicionesCorto||''))||/BICA|7-13|14-27/.test(w.fondo))continue;
+   o.push([String(w.fondo).slice(0,40).toLowerCase().replace(/(^|\s)\S/g,c=>c.toUpperCase()),w.tna,w.tope||0,w.plazoMinDias?'Plazo de '+w.plazoMinDias+' días':''])}
+  if(!o.length)throw Error('vacío');d.wal=o},
+ bcra(d,j){const m={};j.results.forEach(v=>m[v.idVariable]=v);const g=(id,k,a,b)=>{const v=m[id];if(v&&num(+v.ultValorInformado,a,b)){d[k]=[+v.ultValorInformado,v.ultFechaInformada];return 1}return 0};
+  const n=g(27,'ipc',-5,60)+g(31,'uva',100,1e7)+g(44,'tamar',1,300)+g(12,'dep30',1,300)+g(1,'reservas',1,1e6);if(n<3)throw Error('faltan series')},
+ serie(d,k,j,a,b){const s=j.results[0].detalle.map(x=>[x.fecha,+x.valor]).filter(x=>num(x[1],a,b)).reverse();if(s.length<30)throw Error('serie corta');d[k]=s},
+ ipcR(d,j){const o=j.results[0].detalle.map(x=>[x.fecha,+x.valor]).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x[0])&&num(x[1],-5,60));if(!o.length)throw Error('sin datos');d.ipcReal=o.slice(0,24)},
+ riesgo(d,j){if(!num(j.valor,50,2e4))throw Error('fuera de rango');d.riesgo=[j.valor,j.fecha]},
+ rem(d,j){const inf=j[0].informe;if(inf<=d.rem.informe)return'viejo';const T=j.filter(x=>x.muestra==='todos'),R={informe:inf,tc:[],ipcM:{},ipcA:{},tamar:[]};
+  const cuando=x=>x.periodoTipo==='mensual'?x.periodoDesde.slice(0,7):(x.referenciaFecha||'').slice(0,7);
+  for(const x of T)if(/IPC nivel general/.test(x.indicador)&&x.periodoTipo==='anual'&&num(x.mediana,-20,1000)&&/^\d{4}$/.test(x.periodo))R.ipcA[+x.periodo]=x.mediana;
+  const tc=new Map();for(const x of T){const k=cuando(x);if(!k)continue;
+   if(/^Tipo de cambio/.test(x.indicador)&&num(x.mediana,100,1e6))tc.set(k,[k,x.mediana,x.minimo,x.maximo]);
+   if(/IPC nivel general/.test(x.indicador)){if(x.periodoTipo==='mensual'&&num(x.mediana,-10,100))R.ipcM[k]=x.mediana}
+   if(/TAMAR/.test(x.indicador)&&num(x.mediana,1,300))R.tamar.push([k,x.mediana])}
+  R.tc=[...tc.values()].sort((a,b)=>a[0]<b[0]?-1:1);R.tamar=[...new Map(R.tamar)].sort((a,b)=>a[0]<b[0]?-1:1);
+  if(R.tc.length<3||Object.keys(R.ipcM).length<4||!Object.keys(R.ipcA).some(y=>+y>=+inf.slice(0,4))||!R.tamar.length)throw Error('REM incompleto');d.rem=R}
+};
+
+</script>
+<script>
+{
+const $=i=>document.getElementById(i), F=(n,d=0)=>Number(n).toLocaleString('es-AR',{minimumFractionDigits:d,maximumFractionDigits:d}), P=(x,d=1)=>F(100*x,d)+'%', Ps=(x,d=1)=>(x>0.00005?'+':'')+P(x,d);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'), fe=d=>d.toLocaleDateString('es-AR',{day:'numeric',month:'short',year:'numeric'}).replace(/\.| de/g,''), iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const mi=t=>t.replace(/^Plazo/,'plazo'),cl=x=>x>0.0005?'ok':x<-0.0005?'bad':'';
+const DEF={fci:8000000,fciT:22.5,tasaB:21.25,pfB2:true,minG:7800000,tasaU:0,mixB:70,canc:null,noletra:'S31G7',comB:.5,disp:8000000,usdh:0,gasto:850000,esc1:850000,esc2:1200000,baseV:41713136,apQ:'ene',dolOn:true,uBal:600,uYa:0,uMod:'ao28',aoP:84.35,aoF:84.35,uCada:'mes',desde:'2027-02',dia:1,T:30,pusd:0,banco:'Galicia',banco2:'Cocos',canal:'oficial',H:90,abiertos:false,evitar:true,lecapOn:false,tol:3,com:.5,yusd:0,pj:15,vol:0,lecap:2.1,salto:20,pbid:1605,pask:1655,ref:'ambos',rk:0,sube:true};
+const LS={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let S={...DEF,fciF:'2026-12-31',...LS.get('pd36.s',{})}, d=LS.get('pd36.d',null), M, est={};
+if(!d||d.v!==7||d.fecha<SNAP.fecha||!d.rem||d.rem.informe<SNAP.rem.informe)d=JSON.parse(JSON.stringify(SNAP));
+const MIL=['uBal','uYa','baseV','esc1','esc2','minG','disp','fci','gasto','rk','usdh'], hoyF=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate(),12)};
+const vB=(n,q,p,tir,v,fin,u)=>{const c=Math.round(q*p),dd=Math.round((new Date(v+'T12:00')-new Date('2026-12-31T12:00'))/864e5),f=fin?fin/p:Math.pow(1+tir,dd/365),r=Math.pow(f,365/dd)-1;return{n,c,t:(f-1)*365/dd*100,i:'2026-12-31',d:dd,k:u?'u':'t',b:1,ya:1,q,r,nom:u?1.232*(1+r)-1:r,...(u?{u0:u}:{})}};
+let POS=LS.get('pd36.p',null)||[{n:'Galicia',c:7800000,t:21.25,i:'2026-12-23',d:30,k:'t'},vB('Boncap T30J7',5546190,1.37,0,'2027-06-30',1.5604,0),vB('Bono TZXD7',6147142,2.9735,.1104,'2027-12-15',0,2263.41)];
+const TABS=[['plan','Qué hacer'],['flujo','Flujo mes a mes'],['cuando','Cuándo ir a dólares'],['renta','Cuánto capital necesito'],['infla','Ganarle a la inflación'],['merc','Dólar y tasas'],['pf','Mi situación'],['como','Cómo calcula']];
+$('tl').innerHTML=TABS.map(t=>`<button role="tab" id="t-${t[0]}" aria-controls="p-${t[0]}">${t[1]}</button>`).join('');
+function ir(k,mover){if(!TABS.some(t=>t[0]===k))k='plan';TABS.forEach(t=>{const on=t[0]===k;$('p-'+t[0]).hidden=!on;$('t-'+t[0]).setAttribute('aria-selected',on);$('t-'+t[0]).tabIndex=on?0:-1});if(mover){try{history.replaceState(null,'','#'+k)}catch{}const y=document.querySelector('.tabs').offsetTop;if(scrollY>y)scrollTo(0,y)}if(M)graficos()}
+$('resp').onclick=e=>{const b=e.target.closest('[data-ir]');if(b){ir(b.dataset.ir,1);scrollTo(0,document.querySelector('.tabs').offsetTop)}};
+$('tl').onclick=e=>{const b=e.target.closest('button');if(b)ir(b.id.slice(2),1)};
+$('tl').onkeydown=e=>{const i=TABS.findIndex(t=>'t-'+t[0]===e.target.id),n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:-9;if(n>-9&&i>=0){const k=TABS[(n+TABS.length)%TABS.length][0];ir(k,1);$('t-'+k).focus();e.preventDefault()}};
+$('H').innerHTML=HS.map(h=>`<option value="${h}">${h} días</option>`).join('');$('pi').value=iso(hoyF());
+
+const G=[['fx','Dólar','https://dolarapi.com/v1/dolares',j=>LEER.fx(d,j),'DolarApi: oficial, MEP, mayorista e informal'],
+['fut','Dólar futuro',()=>'https://apicem.matbarofex.com.ar/api/v1/closing-prices?product=DLR&from='+iso(addD(hoyF(),-10))+'&to='+iso(hoyF())+'&page=1&pageSize=500',j=>LEER.fut(d,j),'A3 Mercados: cierres del dólar futuro'],
+['pf','Plazos fijos','https://api.argentinadatos.com/v1/finanzas/tasas/plazoFijo',j=>LEER.pf(d,j),'ArgentinaDatos: tasas por banco, plazo y monto'],
+['uvaP','PF UVA','https://api.argentinadatos.com/v1/finanzas/tasas/plazoFijoUvaPagoPeriodico',j=>LEER.uvaP(d,j),'ArgentinaDatos: plazo fijo UVA'],
+['uvaC','','https://api.argentinadatos.com/v1/finanzas/tasas/plazoFijoPrecancelable',j=>LEER.uvaC(d,j),'ArgentinaDatos: UVA precancelable'],
+['cer','Bonos CER','https://api.argentinadatos.com/v1/finanzas/bonos-cer',j=>LEER.cer(d,j),'ArgentinaDatos: bonos CER, precio y tasa real'],
+['letras','Lecap','https://api.argentinadatos.com/v1/finanzas/letras',j=>LEER.letras(d,j),'ArgentinaDatos: Lecap y Boncap, precio y tasa'],
+['wal','Billeteras','https://api.argentinadatos.com/v1/finanzas/fci/otros/ultimo',j=>LEER.wal(d,j),'ArgentinaDatos: cuentas remuneradas y topes'],
+['bcra','BCRA','https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias?limit=60',j=>LEER.bcra(d,j),'BCRA: inflación, UVA, TAMAR, plazo fijo a 30 días, reservas'],
+['ipcR','','https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/27?limit=24',j=>LEER.ipcR(d,j),'BCRA: inflación oficial ya publicada, mes por mes'],
+['hTam','','https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/44?limit=1000&desde=',j=>LEER.serie(d,'hTam',j,1,300),'BCRA: historia de la TAMAR'],
+['hFx','','https://api.bcra.gob.ar/estadisticas/v4.0/Monetarias/5?limit=1000&desde=',j=>LEER.serie(d,'hFx',j,100,1e6),'BCRA: historia del dólar mayorista (volatilidad)'],
+['riesgo','Riesgo país','https://api.argentinadatos.com/v1/finanzas/indices/riesgo-pais/ultimo',j=>LEER.riesgo(d,j),'ArgentinaDatos: riesgo país'],
+['rem','REM','https://api.argentinadatos.com/v1/finanzas/rem/ultimo',j=>LEER.rem(d,j),'ArgentinaDatos: expectativas del BCRA (reemplaza al informe cargado cuando sale uno más nuevo)']];
+async function traer(u){const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);try{const r=await fetch(u,{signal:c.signal,cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
+let yendo=false;
+async function actualizar(){if(yendo)return;yendo=true;$('act').textContent='Actualizando…';const dsd=iso(addD(hoyF(),-365));
+ const pide=async g=>{try{const u=typeof g[2]==='function'?g[2]():g[2];const r=g[3](await traer(u.endsWith('desde=')?u+dsd:u));est[g[0]]={ok:1,av:r}}catch(e){est[g[0]]={ok:0,e:String(e.message||e)}}};await Promise.all(G.filter(g=>g[0]!=='fut').map(pide));await pide(G.find(g=>g[0]==='fut'));
+ if((est.fx.av||[]).includes?.('bolsa')){try{LEER.mep(d,await traer('https://api.argentinadatos.com/v1/cotizaciones/dolares/bolsa'));est.mep='hist'}catch{est.mep='resp'}}else est.mep=0;
+ const n=G.filter(g=>est[g[0]].ok).length;if(n){d.fecha=iso(hoyF());LS.set('pd36.d',d)}
+ $('hora').textContent=n?`Datos en vivo ${new Date().toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit',hour12:false})} (${n} de ${G.length} fuentes)`:`Sin conexión a las fuentes: datos del ${fe(D(d.fecha))}`;
+ $('act').textContent='Actualizar ahora';yendo=false;pintar()}
+
+function campos(){for(const k in DEF){const e=$(k);if(!e||/^banco/.test(k))continue;if(e.type==='checkbox')e.checked=S[k];else e.value=MIL.includes(k)?F(S[k]):S[k]}}
+function bancos(){const v=d.pf.map(b=>b[0]);if(!v.includes(S.banco))S.banco=v[0];$('banco').innerHTML=v.map(b=>`<option${b===S.banco?' selected':''}>${esc(b)}</option>`).join('');if(S.banco2&&!v.includes(S.banco2))S.banco2='';$('banco2').innerHTML='<option value="">Ninguna</option>'+v.map(b=>`<option${b===S.banco2?' selected':''}>${esc(b)}</option>`).join('')}
+const entero=t=>+String(t).replace(/[^\d]/g,'')||0;
+for(const k in DEF){if(k==='canc')continue;$(k).addEventListener(/^(salto|pusd|mixB)$/.test(k)?'input':'change',e=>{let v=e.target.type==='checkbox'?e.target.checked:MIL.includes(k)?entero(e.target.value):['canal','banco','banco2','ref','desde','noletra','apQ','uMod','uCada'].includes(k)?e.target.value:parseFloat(e.target.value);
+  if(typeof v==='number'){if(!isFinite(v))v=DEF[k];if(e.target.min!==''&&e.target.min!=null&&!MIL.includes(k)&&e.target.tagName==='INPUT')v=Math.min(e.target.max?+e.target.max:1e12,Math.max(+e.target.min,v));}
+  if(k==='fci')S.fciF=iso(hoyF());
+  S[k]=v;if(S.pask<S.pbid)S.pask=S.pbid;LS.set('pd36.s',S);campos();pintar()})}
+$('reset').onclick=()=>{S={...DEF,fci:S.fci,fciT:S.fciT,fciF:S.fciF,usdh:S.usdh};LS.set('pd36.s',S);campos();bancos();pintar()};$('act').onclick=actualizar;
+
+
+let PLAN=[];const X$=(n,d)=>'$'+F(n,d), U$=n=>'USD '+F(n), dm=(x)=>x.toLocaleDateString('es-AR',{day:'numeric',month:'long'}), mm=x=>x.toLocaleDateString('es-AR',{month:'long',year:'numeric'});
+const EL=D('2027-10-24'), BA=D('2027-11-21');
+/* ===== SITUACIÓN REAL → SIMULACIÓN → PLAN. Ninguna cifra se escribe a mano ===== */
+let R=null;
+function fciHoy(){const n=Math.max(0,diff(D(S.fciF),hoyF()));return S.fci*Math.pow(1+S.fciT/36500,n)}
+function situacion(){const pos={fci:fciHoy(),fciT:S.fciT,pf:POS},tot=pos.fci+POS.reduce((a,p)=>a+p.c,0);return{pos,tot}}
+function resolver(m,pos,tot){const b={dia:S.dia,colchon:0,minG:S.minG,disp:S.disp,usd:S.pusd/100,sube:S.sube,desde:S.desde&&/^\d{4}-\d\d$/.test(S.desde)?S.desde+'-01':null},g=(opt,T)=>gastoMax(m,pos,{...b,opt,T});
+ const max={30:g(true,30),60:g(true,60),90:g(true,90)},cp=S.canc&&S.canc.p&&S.canc.f>=iso(m.hoy)&&pos.pf.some(p=>p.b),posH=cp?{...pos,pf:[...pos.pf.filter(p=>!p.b),S.canc.p]}:pos,igual=gastoMax(m,posH,{...b,usd:0,opt:false,T:30}),top=max[S.T],auto=!S.gasto,G=auto?Math.floor(top/1e3)*1e3:S.gasto;
+ const gal=pos.pf.filter(p=>p.n===S.banco).reduce((a,p)=>a+p.c,0),mix=[...new Set([0,S.minG,Math.round(tot/2/1e5)*1e5,gal])].filter(x=>x<=tot).sort((a,z)=>a-z).map(x=>{const o={...b,minG:x,opt:true,T:+S.T};return{x,g:gastoMax(m,pos,o)}}),liq=[...new Set([1e6,4e6,S.disp,12e6])].filter(x=>x<=tot).sort((a,z)=>a-z).map(x=>({x,g:gastoMax(m,pos,{...b,disp:x,opt:true,T:+S.T})}));
+ return{mix,liq,b,max,igual,top,auto,G,plan:simular(m,pos,{...b,G,opt:true,T:+S.T}),hoy:simular(m,posH,{...b,usd:0,G,opt:false,T:30}),pos,tot,...(()=>{const w=S.mixB/100,f=mo=>tot<1e5?null:aporte(m,d,S,mo==='igual'?posH:pos,{...b,G,T:+S.T},mo),ap={igual:f('igual'),mix:f(w),cer:f(1)};if(ap.mix)ap.solo=aporte(m,d,S,pos,{...b,G,T:+S.T,cadaMes:true},w);return{ap,falta:G<=top+1||!ap.mix?(top>0?tot*G/top:Infinity):tot+ap.mix.X}})()}}
+const esB=n=>/^(Bono|Lecap|Boncap) /.test(n),dn=n=>esB(n)?(n[0]==='L'?'la Lecap':n.startsWith('Boncap')?'el Boncap':'el bono')+' '+n.split(' ')[1]:'el plazo fijo de '+n,may1=x=>x[0].toUpperCase()+x.slice(1);
+function armarPlan(m){const L=[],h=m.hoy,add=(f,t,q,w,c,z)=>L.push({f,t,q,w,c,z}),A=t=>addD(h,t),E=R.plan.ev,g=X$(R.G);
+ if(R.pos.fci>0)add(h,`Pagá tus gastos desde el Fondo Cocos, el día ${S.dia} de cada mes${S.desde&&D(S.desde+'-01')>h?', desde '+mm(D(S.desde+'-15')):''}`,g+' por mes',`Es la única plata que podés retirar en el día. ${S.sube?'El monto sube con la inflación. ':''}Tratá de mantener ahí ${X$(S.disp)}.`,'hoy','En pesos · Fondo Cocos');
+ E.filter(e=>e.k==='cancela').forEach(e=>add(h,`Cancelá el plazo fijo de ${e.x.n} programado para el ${dm(D(POS[e.x.j].i))}`,X$(e.x.c),`Paga ${P$(e.x.tn)} y en ${e.n?'plazo fijo '+e.n:'el Fondo Cocos'} conseguís ${P$(e.tn)}: son ${X$(e.x.c*(e.tn-e.x.tn)*e.x.d/365)} más en ${e.x.d} días. Hacelo antes de que se debite. Si el banco no lo deja cancelar, seguí igual: el tablero se acomoda solo a partir de esa fecha.`,'hoy','En pesos · tu cuenta de '+e.x.n));
+ E.filter(e=>e.k==='vencido').forEach(e=>add(h,`Tu plazo fijo de ${e.x.n} ya venció: reinvertí esa plata`,X$(e.cob),'Mientras está en la cuenta no rinde.','hoy','En pesos · tu cuenta'));
+ if(S.canc&&S.canc.f>=iso(h)&&POS.some(p=>p.b&&p.i>=iso(h)))add(h,`Cancelá el plazo fijo de ${S.canc.n} programado para el ${dm(D(S.canc.f))}`,X$(S.canc.a),`Hacelo antes de que se debite y pasá la plata a la cuenta donde vas a comprar los bonos. Si el banco no lo deja cancelar, tocá «Deshacer».`,'hoy','En pesos · tu cuenta de '+S.canc.n);
+ const T=[...new Set(E.map(e=>e.t))];
+ T.forEach(t=>{const D0=E.filter(e=>e.t===t),v=D0.find(e=>e.k==='vence'),nn=D0.filter(e=>e.k==='hace'),n=nn.find(e=>!v||v.v.some(x=>x.n===e.x.n))||nn[0],n2=nn.find(e=>e!==n),u=D0.find(e=>e.k==='dolar'),fo=D0.find(e=>e.k==='fondo'),ar=D0.find(e=>e.k==='arranca'&&!e.x.b),vn=v&&v.v.map(x=>x.n).join(' y '),dv=v&&v.v.map(x=>dn(x.n)).join(' y ');
+  D0.filter(e=>e.k==='arranca'&&e.x.b).forEach(q=>{const p=POS[q.x.j];add(A(t),`Comprá ${dn(p.n)}`,X$(p.c),`${p.k==='u'?'Rinde inflación + '+P(p.r,1)+' anual':'Rinde '+P(p.r,1)+' anual, tasa fija'}, ya descontada la comisión, si esperás al vencimiento, el ${fe(A(q.x.f))}. Poné un precio límite cercano al último del día.`,'hoy','En pesos · '+p.n)});
+  if(ar)add(A(t),`Se constituye tu plazo fijo de ${ar.x.n}`,X$(ar.x.c),`${P$(ar.x.tn)} por ${ar.x.d} días. Vence el ${fe(A(ar.x.f))}.`,'','En pesos · plazo fijo '+ar.x.n);
+  if(u)add(A(t),'Comprá dólares',X$(u.c)+' → '+U$(u.u),`Es la parte que elegiste pasar a dólares (${F(S.pusd)}%). Calculado con un dólar a ${X$(m.askT(t,'base'))}.`,'cambio','En dólares');
+  if(n){const mv=v&&v.cob-n.x.c-(n2?n2.x.c:0),fd=v?(mv>=1?` Pasá los ${X$(mv)} restantes al Fondo Cocos.`:mv<=-1?` Sumá ${X$(-mv)} que sobran en el Fondo Cocos.`:''):` Dejá ${X$((n2||n).queda)} en el Fondo Cocos.`;
+   add(A(t),v?(vn===n.x.n?`Renová el plazo fijo de ${vn}`:`Cobrá ${dv} y hacé un plazo fijo en ${n.x.n}`):`Hacé un plazo fijo en pesos en ${n.x.n}`,(v?X$(v.cob)+' → ':'')+X$(n.x.c),`${n.x.d} días al ${P$(n.x.tn)}${t>20?' (tasa esperada para esa fecha)':''}.${fd} Vence el ${fe(A(n.x.f))}.`,t<4?'hoy':'','En pesos · plazo fijo '+n.x.n)}
+  if(n2)add(A(t),`Hacé otro plazo fijo en pesos en ${n2.x.n}`,X$(n2.x.c),`${n2.x.d} días al ${P$(n2.x.tn)}. Vence el ${fe(A(n2.x.f))}.`,t<4?'hoy':'','En pesos · plazo fijo '+n2.x.n);
+  if(n);else if(fo)add(A(t),`Cobrá ${dv} y dejá todo en el Fondo Cocos`,X$(v.cob),m.hel&&t<m.hel&&t+30>=m.hel?'Un plazo fijo nuevo vencería después de la elección. En el fondo rinde y lo retirás en el día.':'Así mantenés tu plata disponible para los gastos.',m.hel&&t<m.hel&&t+30>=m.hel?'mira':'','En pesos · Fondo Cocos');
+  else if(v)add(A(t),`Cobrá ${dv}`,X$(v.cob),'Dejalo en el Fondo Cocos: lo necesitás para tus gastos.','','En pesos · Fondo Cocos')});
+ POS.forEach(p=>{const f=addD(D(p.i),p.d),q=diff(h,f),cn=E.some(e=>e.k==='cancela'&&POS[e.x.j]===p);if(cn)return;[60,30].forEach(k=>{if(q>k&&p.d>k+7)add(addD(f,-k),`Faltan ${k} días para que venza ${dn(p.n)}: decidí pesos o dólares`,null,`${p.b?'':'Sacá la renovación automática. '}Hoy el plan dice volver a invertir en pesos.`,'mira')})});
+ const s=m.salP;if(s){const f=A(s.H),lw=X$(s.be*m.may/m.ask);
+  if(s.H>60)add(addD(f,-60),'Primer control del dólar, 60 días antes',null,`Mirá el dólar futuro para el ${dm(f)}. Hoy marca ${X$(m.mayT(s.H,'fut'))} mayorista y tu límite es ${lw}. Si lo pasa, comprá dólares con el próximo vencimiento.`,'mira');
+  if(s.H>30)add(addD(f,-30),'Segundo control del dólar, 30 días antes',null,`Decidí qué parte de los vencimientos de fines de ${f.toLocaleDateString('es-AR',{month:'long'})} pasás a dólares. Hacé que esa parte no se renueve.`,'mira');
+  add(f,'Fecha sugerida para comprar dólares con lo que quieras proteger',null,`Conviene si el dólar cuesta menos de ${X$(s.be)}. Lo que pases a dólares deja de darte intereses para tus gastos.`,'cambio')}
+ DOL.filter(x=>x.n!=='plazos'&&x.t>0).forEach(x=>add(A(x.t),`${x.antes?'Falta un mes para la elección: momento':'Momento'} de pasar ${dn(x.n)} a dólares, si querés cuidarte de una suba`,null,`${x.antes?`Vendelo ese día. ${x.uMx<=x.u?'Esperar no suma dólares.':''}`+(x.uMx<=x.u?'':`Esperar al ${fe(A(x.mx))} suma solo ${P(x.uMx/x.u-1,1)} en dólares.`):'Cobralo y comprá dólares en vez de reinvertir.'} Está en «Flujo mes a mes».`,'cambio'));
+ if(m.ventana&&S.usdh>0)add(A(m.ventana.t0),'Vendé dólares y hacé un plazo fijo en pesos',null,`Ganancia esperada: ${Ps(m.ventana.ent.g)} en dólares en ${m.ventana.ent.k} días.`,'cambio','En pesos · '+m.ventana.ent.o.tit);
+ const e=diff(h,EL);if(S.evitar&&e>30)add(addD(EL,-30),'Faltan 30 días para la elección: no hagas más plazos fijos',null,'Lo que venza de acá al 24/10 dejalo en el Fondo Cocos, que se retira en el día, o pasalo a dólares.','mira');
+ if(e>0)add(addD(EL,1),'Pasó la elección: volvé a comparar plazo fijo y dólar',null,'Si hay balotaje, es el 21/11.','mira');
+ return L.map((x,i)=>[x,i]).sort((a,b)=>a[0].f-b[0].f||a[1]-b[1]).map(x=>x[0])}
+const P$=x=>P(x,2);
+
+let FL=[],DOL=[];const usd=(x,d)=>'US$\u00a0'+(d?x.toLocaleString('es-AR',{minimumFractionDigits:d,maximumFractionDigits:d}):F(x));
+const nomD=x=>x.n==='plazos'?'Plazos fijos y lo que sobre del fondo':x.n;
+function pintaFechas(m){const hoy=m.hoy,A=t=>fe(addD(hoy,t)),ul=DOL.length?DOL.reduce((a,x)=>x.t>a.t?x:a):null;
+ const fil=DOL.map(x=>{const w=x.n==='plazos'?(x.t?'Desde esa fecha, el dólar esperado sube más que lo que paga un plazo fijo.':'Hoy el dólar esperado ya sube más que lo que paga un plazo fijo.'):x.antes?x.uMx<=x.u?'Conviene salir antes de la elección, y esperar no suma dólares.':`Falta un mes para la elección. Esperar al ${A(x.mx)} suma solo ${usd(x.uMx-x.u)} (${P(x.uMx/x.u-1,1)}).`:x.t===x.f?`Vence ese día. Hasta entonces rinde más que el dólar esperado.`:'Es la fecha que deja más dólares.';
+  return`<tr class="${x===ul?'sel':''}"><td class="name"><b>${esc(nomD(x))}</b></td><td><b>${x.t?A(x.t):'Hoy'}</b></td><td>${x.u?usd(x.u):'–'}</td><td class="l">${w}</td></tr>`}).join('');
+ document.querySelectorAll('.fdol').forEach(t=>t.innerHTML=fil);document.querySelectorAll('.fdolt').forEach(t=>t.textContent=ul&&ul.n!=='plazos'?`Pasá todo a dólares en ${mm(addD(hoy,ul.t))}: el ${fe(addD(hoy,ul.t))}`:'Cuándo pasar cada inversión a dólares')}
+function pintaFlujo(m,pos,tot){const hoy=m.hoy,y0=hoy.getMonth()===11&&hoy.getDate()>=15?hoy.getFullYear()+1:hoy.getFullYear(),kF=y0*12+11,k0=Math.max(ym(hoy)+(y0>hoy.getFullYear()?1:0),y0*12),A=t=>addD(hoy,t);
+ const pb=POS.find(p=>p.b&&p.k==='u'),tk=pb?pb.n.split(' ')[1]:'',cb=d.cer.b.find(b=>b[0]===tk)||(q=>q&&[q.n,0,q.bruta*100,q.venc])(ranking(m,d,S).corto),bono=cb&&{n:'Bono '+cb[0],f:diff(hoy,D(cb[3])),r:cb[2]/100},dB=DOL.filter(x=>x.k==='u').sort((a,b)=>b.t-a.t)[0],dol=S.dolOn?{t1:DOL[0]?DOL[0].t:0,tB:dB?dB.t:null,tR:diff(hoy,new Date(y0,11,31,12))}:null,mod=['ene','mes','jun','dic'],ex=mo=>S.uBal>0?{l:cobrosUSD(hoy,S.uBal,S.uCada,y0),modo:mo}:null,AO=ao28(hoy,S.aoP,S.aoF),de=mo=>({ext:ex(mo),ao:mo==='ao28'?AO:null}),B0={v:S.baseV||pos.tot||1,f:'2026-12-31'},meta=metaCap(m,B0,y0),finY=r=>(r.mes[kF]||{}).cie;
+ FL=tot<1e5?[]:[S.esc1,S.esc2].filter(G=>G>0).map(G=>{const o={...R.b,usd:0,u0:S.uYa||0,G,sube:true,opt:true,T:+S.T,cm:S.comB/100,dolar:dol,apB:bono,...de(S.uMod)},base=simular(m,pos,o),pl={};mod.forEach(k=>pl[k]=planAporte(m,pos,o,k,bono,B0));const e=S.apQ!=='no'&&pl[S.apQ],r=e?e.r:base,f=[];let ini=r.W0+r.prev;
+  for(const k of Object.keys(r.mes).map(Number).sort((a,b)=>a-b)){const v=r.mes[k];if(!v.cie)continue;if(k>=k0&&k<=kF)f.push({k,ini,ap:v.ap||0,ext:v.ext||0,extU:v.extU||0,aoC:v.aoC||0,int:v.int,cam:v.cam||0,ret:v.gasto,...v.cie,real:v.cie.tot/m.infF(0,Math.min(v.cie.t,430))});ini=v.cie.tot}
+  const sin={...o,ext:null,ao:null,u0:0},us={no:finY(simular(m,pos,sin))};if(S.uBal>0)['ao28','usd','bono','fondo'].forEach(k=>us[k]=finY(simular(m,pos,{...o,...de(k)})));const p0=S.uBal>0&&planAporte(m,pos,sin,'ene',bono,B0);let mn=0,g1=0;if(S.uBal>0){let a=0,b=5000;for(let i=0;i<15;i++){const c=(a+b)/2;finY(simular(m,pos,{...o,ext:{l:cobrosUSD(hoy,c,S.uCada,y0),modo:S.uMod}})).tot<meta?a=c:b=c}mn=b;a=0;b=5e6;for(let i=0;i<16;i++){const c=(a+b)/2,q=simular(m,pos,{...o,G:c}),tR=diff(hoy,new Date(y0,11,31,12));finY(q).tot>=meta&&(q.agot===null||q.agot>tR)?a=c:b=c}g1=a}
+  return{o,us,p0,mn,g1,G,r,f,pl,ap:e?e.l.filter(x=>x.c>=1):[],base}});
+ const bn=bono?bono.n.split(' ')[1]:'el fondo';
+ $('fcab').innerHTML=FL.map(z=>{const u=z.f[z.f.length-1],a=z.f[0],b=Object.entries(z.base.mes).filter(x=>+x[0]<=kF).pop()[1].cie,ta=z.ap.reduce((s,x)=>s+x.c,0);return`<div>Retirando ${X$(z.G)} por mes<b>${ta>=1?'Aportá '+X$(ta):S.apQ==='no'?X$(u.tot):'No hace falta aportar'}</b><p>${z.r.agot!==null&&z.r.agot<=diff(hoy,new Date(y0,11,31,12))?`<span class="bad">El ${fe(A(z.r.agot))} no te alcanza la plata disponible.</span> `:''}${ta>=1?`Terminás ${y0} con ${X$(u.tot)}: tus ${X$(S.baseV)} del 31/12/2026 más la inflación. Sin aportar, terminás con ${X$(b.tot)}.`:`Terminás ${y0} con ${X$(u.tot)}: ${X$(Math.abs(u.tot-meta))} ${u.tot>=meta?'más':'menos'} que tu capital inicial ajustado por inflación.`} Equivale a ${usd(u.enUsd)}.</p></div>`}).join('');
+ $('bsec').hidden=!(S.uBal>0&&FL.length);if(S.uBal>0&&FL.length){const nU={ao28:'Los reinvertís en AO28',usd:'Los guardás en dólares',bono:'Los vendés y comprás '+bn,fondo:'Los vendés y van al Fondo Cocos'},cu=S.uCada==='sem'?`${usd(S.uBal*6)} en enero y julio`:`${usd(S.uBal)} por mes`,ok=FL.every(z=>z.us[S.uMod].tot>=meta);
+  $('bt').textContent=ok?`Con los ${cu} de Balanz, le ganás a la inflación sin aportar capital`:`Cuánto ayudan los ${cu} de Balanz`;
+  $('bs').textContent=`La meta es terminar ${y0} con ${X$(meta)}: tu capital inicial más la inflación.`;
+  $('bh').innerHTML='<th>Qué hacés con esos dólares</th>'+FL.map(z=>`<th>Capital final, retirando ${X$(z.G)}</th><th>Contra la meta</th>`).join('');
+  $('bb').innerHTML=['no','ao28','usd','bono','fondo'].map(k=>`<tr class="${k===S.uMod?'sel':''}"><td class="name"><b>${k==='no'?'Sin los dólares de Balanz':esc(nU[k])}</b></td>${FL.map(z=>{const x=z.us[k].tot,q=x-meta;return`<td>${X$(x)}</td><td class="${q>=0?'ok':'bad'}">${q>=0?'+':'−'}${X$(Math.abs(q))}</td>`}).join('')}</tr>`).join('');
+  const tF=diff(hoy,new Date(y0,11,31,12)),vende=c=>c.tot-c.usd*(m.askT(tF,'base')-m.bidT(tF,'base'))-(c.aoV||0)*S.comB/100*m.bidT(tF,'base')-meta;
+  const ve=S.uMod==='ao28'&&y0===2027;$('aox').hidden=!ve;if(ve){const tir=ao28Tir(hoy,S.aoP),f27=D('2027-12-31'),L=[[`Queda en ${usd(S.aoP,2)}`,S.aoP],[`Sube a ${usd(ao28Px(f27,tir),2)}, si mantiene su rendimiento`,ao28Px(f27,tir)],[`Baja a ${usd(79.16,2)}, como el 1/12/2026`,79.16],[`Baja a ${usd(70,2)}`,70],[`Baja a ${usd(60,2)}`,60]],Z=L.map(x=>FL.map(z=>finY(simular(m,pos,{...z.o,ext:ex('ao28'),ao:ao28(hoy,S.aoP,x[1])})))),z0=FL[0].us.ao28;
+   $('aot').textContent=`Reinvirtiendo en AO28, juntás ${usd(z0.aoV)} en Balanz para fin de ${y0}`;
+   $('aos').textContent=`Son unos ${F(z0.aoN)} nominales, que suman cerca de ${usd(z0.aoN*.005)} por mes a tus ${usd(S.uBal)}. El resultado depende del precio del bono al 31/12/${y0}.`;
+   $('aoh').innerHTML=`<th>Precio del AO28, cada 100</th><th>Valor de lo reinvertido</th>`+FL.map(z=>`<th>Contra la meta, retirando ${X$(z.G)}</th><th>Si vendés todo</th>`).join('');
+   const sg=q=>`<td class="${q>=0?'ok':'bad'}">${q>=0?'+':'−'}${X$(Math.abs(q))}</td>`;
+   $('aob').innerHTML=L.map((x,i)=>`<tr><td class="name"><b>${x[0]}</b></td><td>${usd(Z[i][0].aoV)}</td>${Z[i].map(c=>sg(c.tot-meta)+sg(vende(c))).join('')}</tr>`).join('')}
+  $('bn').innerHTML=FL.map(z=>`<b>Retirando ${X$(z.G)}:</b> ${z.p0&&z.p0.tot>=1?`sin Balanz tendrías que aportar ${X$(z.p0.tot)} ahora. `:''}Para llegar a la meta alcanza con ${usd(z.mn)} por mes. ${(()=>{const c=z.us[S.uMod],tf=diff(hoy,new Date(y0,11,31,12)),q=vende(c);return`Si al final vendés todo y lo pasás a pesos, quedás ${X$(Math.abs(q))} ${q>=0?'arriba':'abajo'} de la meta.`})()}`).join('<br>')+`<br>Con los ${usd(S.uBal)} por mes, el retiro más alto que conserva tu capital contra la inflación es <b>${X$(Math.floor(FL[0].g1/1e3)*1e3)} por mes</b>. No se cuenta el capital que tenés en bonos soberanos, solo sus intereses. Se venden al dólar MEP comprador y se valúan al dólar vendedor esperado.`}
+ const lab={ene:'Una sola vez, ahora',mes:'Todos los meses, ajustado por inflación',jun:'Una sola vez, a mitad de año',dic:'Una sola vez, en diciembre'},opc=mod.filter(k=>FL[0]&&FL[0].pl[k]);
+ $('fapt').textContent='Cuánto aportar y en qué mes';$('faps').textContent=`Para terminar ${y0} con los ${X$(S.baseV)} que tenías el 31/12/2026, más la inflación. ${bono?`El aporte va al ${bn}.`:''} Cuanto antes, menos plata hace falta.`;
+ $('faph').innerHTML='<th>Cuándo</th>'+FL.map(z=>`<th>Retirando ${X$(z.G)}</th>`).join('');
+ $('fapb').innerHTML=opc.map(k=>{const l=FL[0].pl[k].l;return`<tr class="${k===S.apQ?'sel':''}"><td class="name"><b>${lab[k]}</b><small>${k==='mes'?`${l.length} aportes, desde el ${fe(A(l[0].t))}`:'El '+fe(A(l[0].t))}</small></td>${FL.map(z=>{const p=z.pl[k];return`<td><b>${p&&p.tot>=1?X$(p.tot):'Nada'}</b>${k==='mes'&&p&&p.tot>=1?`<small style="display:block">de ${X$(p.l[0].c)} a ${X$(p.l[p.l.length-1].c)} por mes</small>`:''}</td>`}).join('')}</tr>`}).join('');
+ $('ftab').innerHTML=FL.map(z=>{const tenU=dol||S.uBal>0||S.uYa>0,S1=k=>z.f.reduce((s,x)=>s+x[k],0),a=z.f[0],u=z.f[z.f.length-1],tBx=dol&&dol.tB;return`<section class="blanco"><div class="w"><h2>Retirando ${X$(z.G)} por mes, ajustados por inflación</h2><div class="scroll" style="margin-top:12px"><table class="flu"><thead><tr><th>Mes</th><th class="l">Qué hacer ese mes</th><th>Capital al empezar</th>${S1('ap')>=1?'<th>+ Aporte</th>':''}${S.uBal>0?'<th>+ Balanz</th>':''}<th>+ Interés</th>${tenU?'<th>+ Suba del dólar</th>':''}<th>− Retiro ajustado</th><th>= Capital al terminar</th>${tenU?(S.uMod==='ao28'&&S.uBal>0?'<th>Dólares y AO28 que tenés</th>':'<th>Dólares que tenés</th>'):'<th>En pesos de hoy</th>'}<th>Fondo Cocos</th></tr></thead><tbody>${z.f.map(x=>{const en=t=>ym(A(t))===x.k,ac=[];z.ap.filter(p=>en(p.t)).forEach(p=>ac.push([p.t,`<span class="tag ap">Aporte</span> ${dm(A(p.t))}: ${X$(p.c)} ${bono&&Math.min(bono.f,tBx||1e9)-p.t>=30?'en '+bn:dol&&p.t>=dol.t1?'en dólares':'en el fondo'}`]));let gr=0;if(x.extU)ac.push([-1,`<span class="tag ap">Balanz</span> ${usd(x.extU)}: ${S.uMod==='ao28'?(x.aoC?`comprá ${F(x.aoC)} AO28 con eso y sus intereses`:'guardalos'):S.uMod==='usd'||(dol&&A(S.uMod==='bono'?tBx-30:dol.t1)<new Date(Math.floor(x.k/12),x.k%12,10,12))?'guardalos':S.uMod==='bono'?'vendelos y comprá '+bn:'vendelos y sumalos al fondo'}`]);
+   if(dol)z.r.ev.filter(q=>q.k==='dolar'&&en(q.t)&&q.c>=1e5).forEach(q=>{const v=z.r.ev.filter(w=>w.t===q.t&&(w.k==='vence'||w.k==='vendeB')).flatMap(w=>w.v.map(b=>w.k==='vendeB'?'vendé el '+b.n.split(' ')[1]:'cobrá '+dn(b.n))),un=[...new Set(v)],g=q.t===tBx;if(g)gr=1;ac.push([q.t,`<span class="tag">${g?'Pasá todo a dólares':'Pasá a dólares'}</span> ${dm(A(q.t))}: ${un.length?un.join(', ')+' y ':''}comprá ${usd(q.u)}`])});
+   ac.sort((p,q)=>p[0]-q[0]);return`<tr class="${gr?'sel':''}"><td class="name">${mm(new Date(Math.floor(x.k/12),x.k%12,15))}</td><td class="l qh">${ac.map(p=>p[1]).join('<br>')||'Nada'}</td><td>${X$(x.ini)}</td>${S1('ap')>=1?`<td>${x.ap>=1?X$(x.ap):'–'}</td>`:''}${S.uBal>0?`<td>${x.ext>=1?X$(x.ext):'–'}</td>`:''}<td class="ok">${X$(x.int)}</td>${tenU?`<td>${Math.abs(x.cam)>=1?X$(x.cam):'–'}</td>`:''}<td>${x.ret?X$(x.ret):'–'}</td><td><b>${X$(x.tot)}</b></td>${tenU?`<td>${x.usd>=1?usd(x.usd):'–'}</td>`:`<td>${X$(x.real)}</td>`}<td>${X$(x.fondo)}</td></tr>`}).join('')}<tr class="sel"><td class="name"><b>Total</b></td><td></td><td>${X$(a.ini)}</td>${S1('ap')>=1?`<td><b>${X$(S1('ap'))}</b></td>`:''}${S.uBal>0?`<td><b>${X$(S1('ext'))}</b></td>`:''}<td><b>${X$(S1('int'))}</b></td>${tenU?`<td><b>${X$(S1('cam'))}</b></td>`:''}<td><b>${X$(S1('ret'))}</b></td><td><b>${X$(u.tot)}</b></td><td><b>${tenU?usd(u.usd):X$(u.real)}</b></td><td></td></tr></tbody></table></div></div></section>`}).join('');
+ const nr=new Date(d.rem.informe+'-15T12:00').toLocaleDateString('es-AR',{month:'long',year:'numeric'}),z0=FL[0]&&FL[0].f[FL[0].f.length-1];
+ $('fnota').innerHTML=`Los retiros y los aportes mensuales suben con la inflación: la oficial si ya se publicó, y si no, la del REM de ${nr}. `+(dol?`Los dólares y el AO28 se valúan al dólar vendedor esperado; si los vendés, cobrás cerca de ${P(1-m.bid/m.ask,0)} menos. Los dólares guardados no dan interés; el AO28 sí. En el fondo queda lo necesario para los retiros hasta diciembre de ${y0}.`:'El capital incluye el interés ganado que todavía no cobraste.')+` Las fechas para pasar a dólares son las mismas de «Cuándo ir a dólares».`}
+function grafFlujo(){const s=$('gf'),W=s.clientWidth||600,Hh=300;if(!FL.length)return;const n=FL[0].f.length,al=FL.flatMap(z=>z.f.map(x=>x.tot).concat(z.f[0].ini)),a=Math.floor(Math.min(...al)/1e6)*1e6-1e6,b=Math.ceil(Math.max(...al)/1e6)*1e6+1e6,X=i=>60+(W-90)*i/n,Y=v=>Hh-30-(Hh-50)*(v-a)/(b-a),co=['#06222e','#ff2e7e'];let h='';
+ for(let i=0;i<=4;i++){const v=a+(b-a)*i/4;h+=`<line x1="60" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" stroke="#a9cbd8"/><text x="0" y="${Y(v)+4}">$${F(v/1e6,1)} M</text>`}
+ FL[0].f.forEach((x,i)=>{if(!(i%(W<460?3:2)))h+=`<text x="${X(i+1)}" y="${Hh-8}" text-anchor="middle">${new Date(Math.floor(x.k/12),x.k%12,15).toLocaleDateString('es-AR',{month:'short'}).replace('.','')}</text>`});
+ FL.forEach((z,j)=>{h+=`<path d="${linea([z.f[0].ini,...z.f.map(x=>x.tot)].map((v,i)=>[X(i),Y(v)]))}" fill="none" stroke="${co[j]}" stroke-width="3.5"/>`});s.setAttribute('viewBox',`0 0 ${W} ${Hh}`);s.innerHTML=h;$('fley').innerHTML=FL.map((z,j)=>`<span class="lg" style="background:${co[j]};height:4px"></span>Retirando ${X$(z.G)}`).join(' &nbsp; ')}
+function pintaAporte(m,tot,G){const a=R.ap,sec=$('asec');sec.hidden=!a||!a.igual;if(sec.hidden)return;const de=S.desde&&D(S.desde+'-01')>m.hoy?` desde ${mm(D(S.desde+'-15'))}`:'',mx=a.mix,tb=x=>x.X>0?X$(x.X):'Nada',b0=mx||a.igual;
+ $('at').textContent=b0.X>0?`Para cobrar ${X$(G)} por mes de intereses${de}, te faltan ${X$(b0.X)}`:`Ya podés cobrar ${X$(G)} por mes de intereses${de}`;
+ $('as').textContent=`Con tus ${X$(tot)} de hoy. Cuenta los intereses de todo: Galicia, Fondo Cocos y ${mx?'bonos':'plazos fijos'}. El gasto es ${S.sube?'ajustado por inflación':'fijo, sin ajuste por inflación'}, y el capital no se toca.`;
+ {const r=b0.r,ks=[];for(let k=r.k0;k<=r.k1;k++)ks.push(k);const rem=d.rem,nr=new Date(rem.informe+'-15T12:00').toLocaleDateString('es-AR',{month:'long',year:'numeric'}),cl2=k=>`${Math.floor(k/12)}-${String(k%12+1).padStart(2,'0')}`,real=new Set([d.ipc[1],...(d.ipcReal||[]).map(x=>x[0])].map(x=>x.slice(0,7))),dirM=k=>cl2(k) in rem.ipcM||real.has(cl2(k));
+ $('arem').innerHTML=`<b>Inflación usada: encuesta REM del Banco Central, informe de ${nr}.</b> ${Object.entries(rem.ipcA).map(([a,v])=>`${a}: ${F(v,1)}%`).join(' · ')}. Los meses con asterisco no tienen dato mensual en el REM: salen de repartir lo que falta para llegar al total del año. Los meses ya cerrados usan la inflación oficial. Cuando se publica un informe nuevo, todo se recalcula solo.`;
+ $('ammt').textContent=b0.X>0?`Mes a mes, con los ${X$(b0.X)} de aporte`:'Mes a mes, sin aportar más';
+ $('amm').tBodies[0].innerHTML=ks.map(k=>{const v=r.mes[k]||{int:0,gasto:0};return`<tr><td class="name">${mm(new Date(Math.floor(k/12),k%12,15))}</td><td>${F(100*m.ipc(k),2)}%${dirM(k)?'':'*'}</td><td>${X$(v.int)}</td><td>${X$(v.gasto)}</td><td class="${v.int>=v.gasto?'ok':'bad'}">${v.int>=v.gasto?'+':'−'}${X$(Math.abs(v.int-v.gasto))}</td><td>${X$(v.caja||0)}</td></tr>`}).join('')+`<tr class="sel"><td class="name"><b>Total</b></td><td></td><td><b>${X$(r.sInt)}</b></td><td><b>${X$(r.sGas)}</b></td><td>${r.sInt>=r.sGas-1?'+':'−'}${X$(Math.abs(r.sInt-r.sGas)<2?0:Math.abs(r.sInt-r.sGas))}</td><td></td></tr>`;
+ $('ammn').textContent=(a.solo&&mx&&a.solo.X>mx.X+1e5?`Los meses que sobran compensan a los que faltan. Si querés que cada mes cubra su gasto por sí solo, sin compensar, el aporte sube a ${X$(a.solo.X)}. `:'')+'El interés del bono y de la Lecap se genera todos los meses, pero se cobra al vencimiento. Mientras tanto, el gasto sale del Fondo Cocos.'}
+ const w=S.mixB/100,z=mx&&mx.z,sc=POS.some(p=>!p.b&&D(p.i)>m.hoy),dt=sc?'En lugar del plazo fijo sin colocar, más el aporte':'Tus inversiones de hoy, más el aporte',f=[['Todo como está hoy','El aporte va a otro plazo fijo en '+S.banco,a.igual]];if(mx&&w<1)f.push([w?`${P(w,0)} ${z.cer.n} + ${P(1-w,0)} ${z.letra.n}`:'Todo en '+z.letra.n,dt,mx,1]);if(a.cer)f.push([`Todo en ${a.cer.z.cer.n}`,dt,a.cer,w===1]);
+ $('atb').tBodies[0].innerHTML=f.map(x=>`<tr class="${x[3]?'sel':''}"><td class="name"><b>${esc(x[0])}</b><small>${esc(x[1])}</small></td><td data-l="Interés mensual sin aportar">${X$(x[2].max0)}</td><td data-l="Capital que falta"><b>${tb(x[2])}</b></td><td data-l="Capital total">${X$(tot+x[2].X)}</td></tr>`).join('');
+ $('an').textContent=(mx&&mx.X>0&&w>0&&w<1?`Reparto del aporte: ${X$(mx.X*w)} a ${z.cer.n} y ${X$(mx.X*(1-w))} a ${z.letra.n}. `:'')+'Supone que el aporte se coloca ahora, junto con la plata sin colocar.'}
+let EST=null;
+function pintaEstr(m,pos){const hoy=m.hoy,j=POS.findIndex(p=>!p.b&&D(p.i)>hoy),sec=$('esec');EST=null;if(j<0||hoy>=D('2027-12-01')||D(POS[j].i)>=D('2027-09-01')){sec.hidden=true;return null}
+ const p=POS[j],z=estrategia(m,d,S,p.i,'2027-12-31');if(!z.cer||!z.letra){sec.hidden=true;return null}sec.hidden=false;
+ const w=S.mixB/100,cB=Math.round(p.c*w/1e5)*1e5,cL=p.c-cB,g=(f,di)=>f(di)-1,mz=di=>cB*g(z.f.cer,di)+cL*g(z.f.letra,di),un=f=>di=>p.c*g(f,di);
+ const tl=/^S/.test(z.letra.n)?'Lecap':'Boncap',F=[[cL?cB?`${P(cB/p.c,0)} ${z.cer.n} + ${P(cL/p.c,0)} ${z.letra.n}`:`Todo en ${tl} ${z.letra.n}`:`Todo en ${z.cer.n}`,'La combinación elegida',mz,1]];
+ if(cL)F.push([`Todo en el bono ${z.cer.n}`,'Ajusta por inflación, vence el '+fe(D(z.cer.venc)),un(z.f.cer)]);
+ if(cB)F.push([`Todo en ${tl} ${z.letra.n}`,'Tasa fija, vence el '+fe(D(z.letra.venc))+'; después, Fondo Cocos',un(z.f.letra)]);
+ if(S.pfB2&&z.f.b2())F.push(['Plazo fijo '+S.banco2,'Renovado cada 30 días',un(z.f.b2)]);
+ F.push(['Fondo Cocos','Disponible en el día',un(z.f.fondo)]);const mi=['Plazo fijo '+S.banco,'Lo que está programado, renovado cada 30 días',un(z.f.mio)];F.push(mi);
+ const dif=mz(0)-mi[2](0),dt=[z.f.cer,z.f.letra,z.f.b2,z.f.fondo,z.f.mio].filter(f=>f()||f(0)),mejor=dt.reduce((a,f)=>f(0)>a(0)?f:a);
+ $('et').textContent=`Los ${X$(p.c)} que todavía no colocaste pueden darte ${X$(dif)} más en 2027`;
+ $('es').textContent=`Están programados en ${S.banco} para el ${dm(D(p.i))}. En vez de eso: ${cB?X$(cB)+' en el bono '+z.cer.n:''}${cB&&cL?' y ':''}${cL?X$(cL)+' en '+(tl==='Lecap'?'la Lecap ':'el Boncap ')+z.letra.n:''}.`;
+ $('etb').tBodies[0].innerHTML=F.map(x=>`<tr class="${x[3]?'sel':''}"><td class="name"><b>${esc(x[0])}</b><small>${esc(x[1])}</small></td><td data-l="Interés hasta el 31/12/2027"><b>${X$(x[2](0))}</b></td><td data-l="Si la inflación es 5 puntos más baja">${X$(x[2](-.05))}</td><td data-l="Si es 5 puntos más alta">${X$(x[2](.05))}</td></tr>`).join('');
+ $('lmixB').textContent=`${P(w,0)} en ${z.cer.n}, ${P(1-w,0)} en ${z.letra.n}`;
+ $('eq').innerHTML=`<b>El máximo interés esperado es todo en ${mejor===z.f.cer?'el bono '+z.cer.n:mejor===z.f.letra?z.letra.n:'plazo fijo'}.</b> ${mejor===z.f.cer&&cL?`La combinación resigna ${X$(un(z.f.cer)(0)-mz(0))}, a cambio de recuperar ${X$(cL*Math.pow(1+z.letra.r,(z.letra.d-z.t0)/365)*(1-z.cm))} el ${fe(D(z.letra.venc))}, antes de la elección. Ahí podés decidir de nuevo.`:''} Los intereses se cobran al vencimiento: tus gastos salen del Fondo Cocos.`;
+ EST={j,p,z,cB,cL,tl};
+ return[`Los ${X$(p.c)} sin colocar rinden más en bonos que en plazo fijo`,`Hasta el 31/12/2027, ${F[0][0]} daría ${X$(mz(0))} de interés. En ${S.banco} serían ${X$(mi[2](0))}: ${X$(dif)} menos.`]}
+function aplicar(){if(!EST)return;const{j,p,z,cB,cL,tl}=EST,i0=M.infF(0,365)-1;LS.set('pd36.u',{POS,fci:S.fci,fciF:S.fciF});
+ const mk=(b,c,u,n)=>{const dd=b.d-z.t0,f=Math.pow(1+b.r,dd/365)*(1-z.cm),r=Math.pow(f,365/dd)-1;return{n,c,t:(f-1)*365/dd*100,i:p.i,d:dd,k:u?'u':'t',b:1,r,nom:u?(1+i0)*(1+r)-1:r,...(u?{u0:d.uva[0]*M.uvaF(0,z.t0)}:{})}};
+ POS=[...POS.filter((x,k)=>k!==j),...(cB?[mk(z.cer,cB,1,'Bono '+z.cer.n)]:[]),...(cL?[mk(z.letra,cL,0,tl+' '+z.letra.n)]:[])];S.canc={a:p.c,f:p.i,n:p.n,p};LS.set('pd36.s',S);LS.set('pd36.p',POS);campos();pintar();scrollTo(0,0)}
+function pintaInfla(m,Q,pos,tot,G){const hoy=m.hoy,b=Q.corto,L=Q.lista,ps=x=>(x>=0?'+':'−')+P(Math.abs(x),1),vto=x=>x.venc?fe(D(x.venc)):x.t==='pf'?'Cada 30 días':'A 1 año';
+ $('it').textContent=b?`${b.n}: inflación + ${P(b.real,1)} anual, hasta el ${fe(D(b.venc))}`:'Hoy ningún bono CER a menos de un año cumple los filtros';
+ $('is').textContent=`Es el que más le gana a la inflación entre los que vencen en un año o menos. La inflación proyectada para los próximos 12 meses es ${P(Q.inf,1)}. Los bonos ya tienen descontada tu comisión de compra.`;
+ $('irk').tBodies[0].innerHTML=L.map(x=>`<tr class="${x===b?'sel':''}"><td class="name"><b>${esc(x.n)}</b><small>${esc(x.tipo)}</small></td><td data-l="Le gana a la inflación por"><b class="${x.real>0?'ok':'bad'}">${ps(x.real)}</b></td><td data-l="Si la inflación es 5 puntos más alta" class="${x.mas5>0?'':'bad'}">${ps(x.mas5)}</td><td data-l="Rinde en pesos">${P(x.nom,1)}</td><td data-l="Vence">${vto(x)}</td><td class="l" data-l="¿Asegura ganarle?">${x.cer?(x.real>.0005?'Sí, si lo mantenés hasta el vencimiento':'No: solo la iguala'):'No: la tasa es fija'}</td></tr>`).join('');
+ $('inota').textContent=`Se muestran los mejores, no todos: el bono CER que más rinde a un año, el que más rinde hasta dos años, la mejor Lecap o Boncap y el mejor plazo fijo UVA. Como referencia, ${S.banco} y tu mejor plazo fijo común.`;
+ const cm=S.comB/100,o={...R.b,usd:0,G,opt:true,T:+S.T},z=b&&conBono(m,pos,o,b,cm,0);$('isec').hidden=!z;
+ if(z){const q=[0,.25,.5,1].map(f=>conBono(m,pos,o,b,cm,Math.round(z.max*f/1e5)*1e5)),fN=addD(hoy,z.N);
+  $('ibt').textContent=`Cuánto cambia si pasás parte de tu plata al bono ${b.n}`;
+  $('ibs').textContent=z.can?`La plata sale de los ${X$(z.max)} del plazo fijo programado en ${z.x.n}. El resto sigue el plan.`:`La plata sale del plazo fijo de ${z.x.n} que vence el ${fe(addD(hoy,z.t0))}: ${X$(z.max)}. El resto sigue el plan.`;
+  $('ibh').textContent=`Total al ${fe(fN)}, gastando ${X$(G)} por mes`;
+  $('ibo').tBodies[0].innerHTML=q.map(x=>`<tr><td class="name"><b>${X$(x.b)}</b></td><td data-l="Total al final">${x.agot===null?X$(x.W):'No alcanza la plata disponible'}</td><td data-l="En pesos de hoy">${x.agot===null?X$(x.real):'–'}</td><td data-l="Gasto mensual sin bajar de tu capital">${X$(x.gasto)}</td></tr>`).join('');
+  const u=q[2];$('ibr').innerHTML=`Con la mitad, ${X$(u.b)}, terminás con <b>${X$(u.W-q[0].W)} más</b> que sin el bono, con el mismo gasto y si se cumple la inflación proyectada.`}
+ const c=[['Con el bono '+(b?b.n:''),b],['Con el bono '+(Q.largo?Q.largo.n:''),Q.largo],[Q.uva?Q.uva.n:'',Q.uva]].filter(x=>x[1]&&x[1].real>0);
+ $('ica').innerHTML=c.map(x=>`<tr><td class="name">${esc(x[0])}</td><td>${X$(capReal(G,x[1].real))}</td><td>${X$(tot/capReal(1,x[1].real))}</td></tr>`).join('');$('ich').textContent=`Capital para gastar ${X$(G)} por mes`}
+function pintar(){bancos();const hoy=hoyF(),{pos,tot}=situacion();M=model(d,{...S,tengo:'ars',monto:Math.max(tot,1e5),gasto:0,fciN:'Fondo Cocos'},hoy);const m=M,H=+S.H,o=m.opts(H,m.A),b=o[0],en=false,sal=m.salP;
+ R=resolver(m,pos,tot);PLAN=armarPlan(m);const Z=R.plan,GM=R.G,gana=Math.max(0,R.top-R.igual);
+ $('lvol').textContent=`0 = usar la del último año: ${F(100*volat(d.hFx),1)}%`;
+ $('res').textContent=`Tenés ${X$(tot)} en pesos y ${S.usdh?U$(S.usdh):'ningún dólar'} · gasto mensual: ${R.auto?'calcular el máximo':X$(GM)}`;
+ /* titular */
+ const can=Z.ev.find(e=>e.k==='cancela'),alc=GM<=R.top+1,quePaga=R.top>0?Math.min(1,R.top/GM):0;let v,w;
+ if(tot<1e5){v='Cargá tu plata en «Mi situación»';w='Con tus plazos fijos y tu fondo, el tablero calcula cuánto podés gastar sin tocar el capital.'}
+ else if(R.auto){v=`Podés gastar ${X$(GM)} por mes solo con intereses`;w=`Sin tocar tus ${X$(tot)}. Si dejás todo como está, te alcanza para ${X$(Math.floor(R.igual/1e3)*1e3)}.`}
+ else if(alc){v=`Tus intereses pagan los ${X$(GM)} por mes`;w=`Y podrías llegar a ${X$(Math.floor(R.top/1e3)*1e3)} por mes sin tocar tus ${X$(tot)}.`}
+ else{v=`Tus intereses pagan ${X$(Math.floor(R.top/1e3)*1e3)} de los ${X$(GM)} por mes`;w=`Cubren el ${P(quePaga,0)}. ${R.ap.mix?R.ap.mix.X>0?`Con la combinación de bonos que ves abajo, para cubrir todo te faltan ${X$(R.ap.mix.X)} de capital.`:'Con la combinación de bonos que ves abajo, los cubrís sin aportar más capital.':`Hacen falta ${X$(R.falta)} en total.`}${Z.agot!==null?` Si gastás igual esa plata, el ${fe(addD(hoy,Z.agot))} no te alcanza lo disponible.`:' Si gastás igual esa plata, usás parte del capital.'}`}
+ if(tot>=1e5)w+=can?` El paso más importante es hoy: cancelar el plazo fijo programado en ${can.x.n}.`:'';if(S.sube&&tot>=1e5)w+=' El gasto se ajusta por inflación cada mes.';
+ $('gq').value=S.gasto?F(S.gasto):'';$('ver').textContent=v;$('porque').textContent=w;
+ $('cifras').innerHTML=[[X$(R.igual),'Por mes, si dejás todo como está'],[X$(R.top),'Por mes, si seguís el plan'],['+'+X$(gana),'Por mes, lo que suma el plan']].map(x=>`<div><b>${x[0]}</b><span class="s">${x[1]}</span></div>`).join('');
+ /* mapa de la situación */
+ const fil=[];if(pos.fci>0){const q=Z.ev.find(e=>e.k==='hace'&&e.t<4&&!e.x.g),ap=q?Math.max(0,pos.fci-q.queda):0;fil.push(['Fondo Cocos','Lo retirás en el día',pos.fci,S.fciT,ap>1e5?`Dejá ${X$(q.queda)} para gastos y pasá ${X$(ap)} a plazo fijo ${q.x.n}`:'Dejalo ahí: es tu plata disponible y paga tus gastos',ap>1e5?q.x.tn:null])}
+ POS.forEach((p,j)=>{const f=addD(D(p.i),p.d),q=diff(hoy,f),pr=D(p.i)>hoy,cn=Z.ev.find(e=>e.k==='cancela'&&e.x.j===j),n=Z.ev.find(e=>e.k==='hace'&&e.t>=Math.max(0,q)),nx=Z.ev.find(e=>e.k==='vence'&&e.v.some(x=>x.j===j)),hz=nx?Z.ev.filter(e=>e.k==='hace'&&e.t===nx.t):[],h2=hz.find(e=>e.x.n===p.n)||hz[0];
+  fil.push([p.b?p.n:`Plazo fijo ${p.n}`,q<=0?`Venció el ${fe(f)}`:pr?`${p.b?'Compra':'Programado para'} el ${dm(D(p.i))}, vence el ${fe(f)}`:`Vence el ${fe(f)}`,p.c,p.b?p:p.t,cn?(cn.n?`Cancelalo hoy y hacé el plazo fijo en ${cn.n}`:'Cancelalo hoy y pasalo al Fondo Cocos'):p.b&&q>0?(l=>pr?`Compral${l} el ${dm(D(p.i))} y mantenel${l} hasta el ${dm(f)}`:`Mantenel${l} hasta el ${dm(f)}`)(p.n[0]==='L'?'a':'o'):q<=0?(Z.ev.find(e=>e.k==='hace'&&e.t<4)?`Cobralo y pasalo a plazo fijo ${Z.ev.find(e=>e.k==='hace'&&e.t<4).x.n}`:'Cobralo y dejalo en el Fondo Cocos'):h2?(h2.x.n===p.n?`Renovalo en ${p.n} el ${dm(f)}`:`Esperá al ${dm(f)} y pasalo a plazo fijo ${h2.x.n}`):nx?`Esperá al ${dm(f)} y pasalo al Fondo Cocos`:'Esperá al vencimiento',cn?cn.tn:p.b?null:h2?h2.x.tn:null])});
+ if(S.usdh>0)fil.push(['Dólares','',null,null,m.ventana?`Conservalos hasta el ${fe(addD(hoy,m.ventana.t0))}`:'Conservalos: no los vendas para hacer un plazo fijo',null]);
+ $('mapa').tBodies[0].innerHTML=fil.map(x=>`<tr><td class="name"><b>${esc(x[0])}</b><small>${esc(x[1])}</small></td><td data-l="Monto">${x[2]===null?U$(S.usdh):X$(x[2])}</td><td data-l="Tasa anual hoy">${x[3]===null?'–':typeof x[3]==='object'?(x[3].k==='u'?'Inflación + ':'')+P(x[3].r,1):P$(x[3]/100)}</td><td class="l" data-l="Qué hacer"><b>${esc(x[4])}</b></td><td data-l="Tasa anual nueva">${x[5]===null?'–':P$(x[5])}</td></tr>`).join('')+`<tr class="sel"><td class="name"><b>Total en pesos</b></td><td data-l="Monto"><b>${X$(tot)}</b></td><td data-l="Tasa anual hoy">${tot?P$((pos.fci*S.fciT+POS.reduce((a,p)=>a+p.c*(p.b?p.nom*100:p.t),0))/tot/100):'–'}</td><td class="l"></td><td></td></tr>`;
+ $('hech').hidden=!Z.ev.some(e=>e.k==='cancela'||(e.k==='hace'&&e.t<4))&&!LS.get('pd36.u',null);$('hecho').hidden=!Z.ev.some(e=>e.k==='cancela'||(e.k==='hace'&&e.t<4));$('deshacer').hidden=!LS.get('pd36.u',null);
+ /* plan */
+ $('psub').textContent='Qué hacer, cuándo y con cuánto. Los montos de los meses siguientes usan las tasas esperadas y se corrigen solos cada vez que abrís el tablero.';
+ const li=x=>{const q=diff(hoy,x.f);return`<li class="${x.c||''}"><time datetime="${iso(x.f)}">${q?fe(x.f):'Hoy'}<small>${q?'en '+q+(q===1?' día':' días'):fe(x.f)}</small></time><div><b>${esc(x.t)}</b><p>${esc(x.w)}</p></div><span class="q">${x.q?esc(x.q):''}${x.z?`<small>${/^En dólares/.test(x.z)?'Tu plata queda en dólares':'Tu plata queda e'+esc(x.z.slice(1))}</small>`:''}</span></li>`},cer=PLAN.filter(x=>diff(hoy,x.f)<=65),lej=PLAN.filter(x=>diff(hoy,x.f)>65);
+ $('plan').innerHTML=cer.map(li).join('');$('plan2').innerHTML=lej.map(li).join('');$('masplan').hidden=!lej.length;$('masplans').textContent=`Ver los pasos siguientes, hasta ${mm(addD(hoy,360))} (${lej.length})`;
+ /* reparto entre entidades */
+ {const bg=S.banco,mm0=R.mix[0].g,mj=R.mix.reduce((a,x)=>x.g>a.g?x:a);$('mixt').textContent=`Dejá ${X$(S.minG)} en ${bg} y el resto en Cocos`;
+ $('mix').tBodies[0].innerHTML=R.mix.map(x=>`<tr class="${x.x===S.minG?'sel':''}"><td class="name"><b>${X$(x.x)}</b><small>${P(tot?x.x/tot:0,0)} del total</small></td><td>${X$(tot-x.x)}</td><td>${X$(x.g)}</td><td>${x===mj?'La que más rinde':'−'+X$(mj.g-x.g)}</td></tr>`).join('');
+ $('liq').tBodies[0].innerHTML=R.liq.map(x=>`<tr class="${x.x===S.disp?'sel':''}"><td class="name"><b>${X$(x.x)}</b></td><td>${X$(x.g)}</td></tr>`).join('');
+ const ea=(t,n)=>Math.pow(1+t*n/365,365/n)-1,c2=S.pfB2&&d.pf.find(b=>b[0]===S.banco2),tG=S.tasaB>0?S.tasaB/100:0;
+ $('tas').innerHTML=[tG&&[`Plazo fijo ${bg}, 30 días`,tG,ea(tG,30),'Al vencer'],['Fondo Cocos',S.fciT/100,ea(S.fciT/100,1),'En el día'],c2&&[`Plazo fijo ${S.banco2}, 30 días`,m.tnaPF(c2,30,1e6,true),ea(m.tnaPF(c2,30,1e6,true),30),'Al vencer']].filter(Boolean).map(x=>`<tr><td class="name">${esc(x[0])}</td><td>${P$(x[1])}</td><td>${P$(x[2])}</td><td>${X$(1e6*(x[0]==='Fondo Cocos'?Math.pow(1+x[1]/365,30)-1:x[1]*30/365))}</td><td>${x[3]}</td></tr>`).join('')}
+ /* plazos y riesgo */
+ $('plz').tBodies[0].innerHTML=[30,60,90].map(T=>`<tr class="${T===+S.T?'sel':''}"><td class="name"><b>${T} días</b></td><td>${X$(R.max[T])}</td><td>${T===30?'–':(R.max[T]>=R.max[30]?'+':'−')+X$(Math.abs(R.max[T]-R.max[30]))}</td><td class="l">${T===30?'Cada mes podés cambiar de idea':`La plata queda encerrada ${T/30} meses`}</td></tr>`).join('');
+ const pp=tot?1:0,LT=t=>m.ask/m.askT(t,'techo'),wP=(Z.W)/m.askT(360,'base')+Z.usd,w0=tot/m.ask;
+ $('rusd').innerHTML=tot<1e5?'':`Hoy tu capital equivale a <b>${U$(w0)}</b>. Si gastás los intereses y pasa lo esperado, en un año equivale a <b>${U$(wP)}</b> (${Ps(wP/w0-1,0)}). Si el dólar va al techo de la banda, a <b>${U$(Z.W/m.askT(360,'techo')+Z.usd)}</b>.`;
+ $('lpusd').textContent=S.pusd+'%';$('rpusd').textContent=S.pusd?`Pasás ${X$(Z.costo)} a dólares a medida que vencen. Tus intereses bajan a ${X$(R.top)} por mes.`:'Hoy el plan deja todo en pesos, porque tu objetivo es cobrar intereses. Mové el control para ver cuánto cuesta cuidarte del dólar.';
+DOL=fechasDolar(m,S,pos);pintaFechas(m);pintaAporte(m,tot,GM);const insE=pintaEstr(m,pos);
+ /* cinco decisiones */
+ const f3=sal&&addD(hoy,sal.H),v1=Z.ev.filter(e=>e.k==='vence'&&e.v.some(x=>x.j!==undefined)),RN=renta(m,GM||1e5,S.rk||tot||1e5,S.sube),oR=RN.ops.filter(x=>x.real).sort((a,z)=>a.real-z.real)[0];
+ $('resp').innerHTML=[
+  ['¿Cuánto puedo gastar por mes sin tocar el capital?',`${X$(Math.floor(R.top/1e3)*1e3)}${S.sube?', ajustados por inflación':''}. Hoy, sin cambiar nada, ${X$(Math.floor(R.igual/1e3)*1e3)}.`,'renta'],
+  ['¿Qué hago hoy?',(()=>{const q=Z.ev.find(e=>e.k==='hace'&&e.t<4);const bo=POS.filter(p=>p.b&&!p.ya&&D(p.i)>=hoy&&diff(hoy,D(p.i))<4);if(bo.length)return(S.canc&&S.canc.f>=iso(hoy)?`Cancelá el plazo fijo de ${X$(S.canc.a)} programado en ${S.canc.n}. `:'')+'Comprá '+bo.map(p=>X$(p.c)+' de '+p.n.split(' ')[1]).join(' y ')+`, el ${dm(D(bo[0].i))}.`;return[can?`Cancelá el plazo fijo de ${X$(can.x.c)} programado en ${can.x.n}.`:'',q?`Hacé uno de ${X$(q.x.c)} en ${q.x.n}, a ${q.x.d} días${q.t?`, el ${dm(addD(hoy,q.t))}`:''}.`:''].filter(Boolean).join(' ')||'Nada. Esperá al próximo vencimiento.'})(),'pf'],
+  ['¿Qué hago cuando venza cada inversión?',v1.length?v1.map(e=>{const n=Z.ev.filter(x=>x.k==='hace'&&x.t===e.t);return`${fe(addD(hoy,e.t))}: ${n.length?n.map(q=>X$(q.x.c)+' a plazo fijo '+q.x.n+', '+q.x.d+' días').join(' y '):'dejalo en el Fondo Cocos'}`}).join('. ')+'.':'No tenés plazos fijos vigentes que esperar.','pf'],
+  ['¿Cuándo conviene comprar dólares?',f3?`El ${fe(f3)}, con la parte que quieras proteger. Controlá el ${fe(addD(f3,-60))} y el ${fe(addD(f3,-30))}.`:'Hoy, con la parte que quieras proteger.','cuando'],
+  ['¿Cómo le gano a la inflación?',(()=>{const q=ranking(m,d,S).corto;return q?`Con el bono ${q.n}: inflación + ${P$(q.real)} anual si lo mantenés hasta el ${fe(D(q.venc))}. Usalo solo para plata que no necesites antes.`:'Hoy no hay un bono CER a menos de un año que cumpla los filtros.'})(),'infla'],
+  ['¿Cuánto capital necesito para gastar más?',R.top>0?`Por cada $100.000 más por mes, ${X$(tot*1e5/R.top)} más de capital.`:'Cargá tu situación para calcularlo.','renta']
+ ].map(x=>`<li><span>${x[0]}</span><b>${esc(x[1])}</b><button type="button" class="x" data-ir="${x[2]}">Ver detalle</button></li>`).join('');
+ const uf=m.FU[m.FU.length-1],ff=uf&&uf.p*m.fk,pc=Z.ev.find(e=>e.k==='hace'),q30=mejorPF(m,tot||1e6,30,0),qA=mejorPF({...m,abiertos:true},tot||1e6,30,0),mg=m.mine?m.tnaPF(m.mine,30,tot||1e6,true):0,i12=RN.inf-1,tot12=tot?Z.int/tot:0;
+ $('ins').innerHTML=[
+  insE,
+  q30&&mg&&[mg<S.fciT/100?`El plazo fijo de ${S.banco} rinde menos que tu Fondo Cocos`:`Tu Fondo Cocos rinde menos que el plazo fijo de ${S.banco}`,`${S.banco} paga ${P$(mg)} a 30 días y no podés tocar la plata. El fondo paga ${P$(S.fciT/100)} y lo retirás en el día. El mejor plazo fijo entre tus entidades es ${q30.n}, con ${P$(q30.tna)}.`],
+  [i12>tot12?'Los intereses no le ganan a la inflación':'Los intereses le ganan a la inflación por poco',`En 12 meses cobrarías ${X$(Z.int)}, el ${P(tot12,0)} de tu capital. La inflación esperada es ${P(i12,0)}. Si gastás todos los intereses, conservás los pesos pero compran ${P(1-1/RN.inf,0)} menos.`],
+  qA&&q30&&(qA.tna>q30.tna+1e-6?['Abrir otra cuenta suma poco',`${qA.n} paga ${P$(qA.tna)} contra ${P$(q30.tna)} de ${q30.n}. Con ${X$(tot)}, son ${X$(tot*(qA.tna-q30.tna)*30/365)} más por mes.`]:['Ya tenés cuenta donde más pagan',`${q30.n} iguala la mejor tasa a 30 días abierta a no clientes: ${P$(q30.tna)}.`]),
+  uf&&['La tasa bajaría y el dólar subiría durante 2027',`La tasa mayorista pasaría de ${F(d.tamar[0],1)}% a ${F(m.tamT(355),1)}%. El dólar futuro marca ${X$(ff)} para ${mesC(uf.f)}, contra ${X$(m.may)} de hoy. Por eso hay que revisar el plan en cada vencimiento.`]].filter(Boolean).map(x=>`<div><b>${esc(x[0])}</b><p>${esc(x[1])}</p></div>`).join('');
+ /* cuándo */
+ const senal=x=>x.difR>.0005&&x.difF>.0005?'p':x.difR<-.0005&&x.difF<-.0005?'d':'n',uno=S.ref==='ambos'?senal:x=>x.dif>.0005?'p':x.dif<-.0005?'d':'n',ms=m.meses,sg=ms.map(uno),pd=sg.findIndex((z,i)=>z==='d'&&(sg[i+1]===undefined||sg[i+1]!=='p'));
+ const f2=pd>=0&&mm(addD(hoy,ms[pd].t0+15)),V=m.ventana,HP=m.salP?m.salP.H:0,corto=x=>x.k==='uva'?'Plazo fijo UVA':x.k==='wal'?x.n:x.k==='lec'?'Lecap':'Plazo fijo '+x.n;
+ $('ct').textContent=HP?`Si querés proteger ahorros, comprá dólares el ${fe(addD(hoy,HP))}`:'Si querés proteger ahorros, comprá dólares hoy';
+ $('csub').textContent=`Hasta esa fecha el plazo fijo en pesos rinde un poco más que la suba esperada del dólar. Después, esperar suma casi nada.${f2?` Desde ${f2}, la encuesta del Banco Central y el dólar futuro coinciden en que rinde más el dólar.`:''} La plata que pases a dólares deja de pagar tus gastos.`;
+ const cel=(c,t,q='')=>`<div class="${c}">${t}${q?'<br>'+q:''}</div>`;
+ $('sem').innerHTML='<div class="r"></div>'+ms.map(x=>`<div class="h">${addD(hoy,x.t0+15).toLocaleDateString('es-AR',{month:'short',year:'2-digit'}).replace('.','')}</div>`).join('')
+  +'<div class="r">Lo que querés proteger</div>'+ms.map(x=>x.H<=HP?cel('p','<b>Pesos</b>',esc(corto(m.salP.o))):cel('d','<b>Dólares</b>',HP&&x.H===HP+30?'comprá el '+addD(hoy,HP).toLocaleDateString('es-AR',{day:'numeric',month:'numeric'}):'')).join('')
+  +'<div class="r">Lo que paga tus gastos</div>'+ms.map(x=>cel('p','<b>Pesos</b>',S.evitar&&x.H>=diff(hoy,EL)-30&&x.t0<diff(hoy,EL)&&diff(hoy,EL)>0?'Fondo Cocos':'Plazo fijo y fondo')).join('')
+  +'<div class="r">Qué rinde más ese mes</div>'+ms.map((x,i)=>sg[i]==='p'?cel('n','El peso',P(x.dif,1)+' más'):sg[i]==='d'?cel('n','El dólar',P(-x.dif,1)+' más'):Math.abs(x.dif)<.003?cel('n','Casi igual'):cel('n','No hay acuerdo')).join('');
+ $('g3t').textContent=m.salP?`Pesos a plazo fijo: comprá dólares el ${fe(addD(hoy,m.salP.H))}`:'Pesos ahorrados: comprá dólares hoy';
+ $('g3s').textContent=(m.salP?`Controlá el ${fe(addD(hoy,m.salP.H-60))} y decidí el ${fe(addD(hoy,m.salP.H-30))}. `:'')+'La línea muestra cuántos dólares de más conseguís si los comprás ese día, después de un plazo fijo, en vez de hoy.';
+ $('g4t').textContent=V?`Dólares: vendé el ${fe(addD(hoy,V.t0))} y hacé plazo fijo`:'Dólares: no los vendas para hacer un plazo fijo';
+ $('g4s').textContent='Cada barra es lo que ganás o perdés, en dólares, si ese mes vendés dólares, hacés el mejor plazo fijo en pesos y los recomprás al vencer.';
+ $('tsub').textContent=`Invertís tus pesos y comprás dólares al vencer. ¿Conseguís más que comprándolos hoy a ${X$(m.ask)}?`;
+ const donde=r=>r.H>=m.lim?'<b>Dólares</b><small>vence después de la elección</small>':(en?r.g>.003&&r.p>=.6:r.g>.001&&r.p>=.5)?`<b>Pesos, invertidos</b><small>${sal&&r.H===sal.H?'es el plazo elegido':'conviene, pero suma poco'}</small>`:`<b>Dólares</b><small>${r.g<=0?'en pesos se pierde':'en pesos hay más riesgo que ganancia'}</small>`;
+ $('tab').tHead.innerHTML='<tr><th>Plazo</th><th class="l">Dónde conviene estar</th><th class="l">Mejor inversión en pesos</th><th>Dólar límite</th><th>Dólar esperado</th><th>Ganás o perdés, en dólares</th><th>Según encuesta / futuro</th><th>Probabilidad de no perder</th><th>Tasa que haría falta</th></tr>';
+ $('tab').tBodies[0].innerHTML=m.tabla.map(r=>`<tr class="${sal&&r.H===sal.H?'sel':''}"><td class="name"><b>${r.H} días</b><small>${fe(addD(hoy,r.H))}</small></td><td class="l">${donde(r)}</td><td class="l">${esc(r.o.tit)}<small>${forma(r.o)}</small></td><td>${X$(r.be)}</td><td>${X$(m.askT(r.H,'base'))}</td><td class="${cl(r.g)}">${Ps(r.g)}</td><td>${Ps(r.gr)} / ${Ps(r.gf)}</td><td>${P(r.p,0)}</td><td>${P(m.tnaMin(r.H,'base'))}</td></tr>`).join('');
+ $('ot').textContent=`Dónde poner los pesos a ${H} días: ${b.tit}`;const A=m.A;
+ $('osub').textContent=m.inv>=1e5?`Sobre ${X$(A)}. Cambiá el plazo en «Cambiar gasto y preferencias».`:`Tus ${X$(m.P0)} no superan los gastos que querés tener a mano (${X$(m.reserva)}). La tabla usa $100.000 de referencia.`;
+ $('ops').tBodies[0].innerHTML=o.map((x,i)=>`<tr class="${i?'':'sel'}"><td class="name">${esc(x.tit)}<small>${forma(x)}${x.k==='wal'?(x.tope?' · tope '+X$(x.tope):' · se retira cuando quieras'):''}</small></td><td>${x.k==='uva'?'UVA + '+P$(x.tna):x.k==='lec'?P$(x.tna)+' mes':P$(x.tna)}</td><td>${X$(A*x.f)}<small>${Ps(x.f-1,2)}</small></td><td>${X$(m.be(x.f,H))}</td></tr>`).join('');
+ const up=m.uvaP(H),mt=o.find(x=>x.k==='pf'||x.k==='mio'),nb=Math.ceil(A*b.f/5e7),nt=[];if(['pf','mio','uva'].includes(b.k)&&nb>1)nt.push(`Repartí el plazo fijo en ${nb} bancos: la garantía cubre hasta $50 millones por banco.`);
+ if(up&&mt)nt.push((()=>{const i=Math.pow(mt.f/(1+up.tna*H/365),30/H)-1,z=Math.pow(m.uvaF(0,H),30/H)-1;return`Elegí plazo fijo ${z>i?'UVA':'tradicional'}: el UVA rinde más solo si la inflación pasa de ${P$(i)} por mes, y se espera ${P$(z)}.`})());else if(!up)nt.push('El plazo fijo UVA pide 90 días como mínimo.');
+ if(S.canal!=='bolsa'){const[bi,as]=d.fx.bolsa,c=S.com/100,vm=1-bi*(1-c)/(as*(1+c));if(vm<m.vuelta)nt.push(`Vender y recomprar dólares cuesta ${P(m.vuelta)} por donde cambiás hoy. Por MEP costaría ${P(vm)}.`)}$('onota').textContent=nt.join(' ');
+ const es=[['Dólar calmo','calmo'],['Dólar esperado','base'],['Dólar tenso','tenso'],['Techo de la banda','techo'],['Tu prueba','salto']].map(([n,k])=>[n,m.askT(H,k),m.usdRel(b.f,H,k)]),mxA=Math.max(.05,...es.map(x=>Math.abs(x[2]))),mx=m.maxPesos(b.f,H);
+ $('esub').textContent=`Lo que gana o pierde, en dólares, ${mi(b.tit)} a ${H} días según cuánto cueste el dólar al vencer.`;
+ $('esc').innerHTML=es.map(([n,a,r])=>`<div class="bar"><span>${n}<small class="mut" style="display:block">${X$(a)}</small></span><div class="p"><i style="width:${50*Math.abs(r)/mxA}%;${r<0?'right':'left'}:50%;background:${r<0?'var(--hotbg)':'var(--ok)'}"></i></div><b class="${cl(r)}">${Ps(r)}</b></div>`).join('');
+ $('lsalto').textContent=(S.salto<0?'':'+')+S.salto+'%';$('monmax').innerHTML=`<b>Para no perder más de ${F(S.tol,1)}% en dólares, tendrías que dejar en pesos solo ${X$(tot*mx)}</b> (${P(mx,0)} de tu capital). Tu plan de intereses deja más: es un riesgo que asumís. Con ese monto, si el dólar toca el techo de la banda, perdés como mucho ${F(S.tol,1)}% de tu capital.`;
+ /* vivir de intereses */
+ const QI=ranking(m,d,S),CB=QI.corto;pintaInfla(m,QI,pos,tot,GM);
+ const K=S.rk||tot||1e5,fm=RN.filas,uv=RN.ops.find(x=>x.k==='uva'),segU=uv?K*uv.tna*30/365:0,seg=Math.max(RN.seguro,segU,CB&&CB.real>0?K/capReal(1,CB.real):0),oC=RN.ops.filter(x=>x.anio).sort((a,z)=>a.anio-z.anio)[0];
+ $('rg').value=F(GM);$('rk').value=F(K);
+ $('rt').textContent=R.top>0?`Para gastar ${X$(GM)} por mes necesitás ${X$(Math.round(R.falta/1e5)*1e5)}${GM<=R.top+1?': ya los tenés':''}`:'Cargá tu plata en «Mi situación»';
+ $('rs').textContent='Es el capital total en pesos, repartido como dice el plan, para que los intereses paguen 12 meses de gastos sin gastar lo invertido.';
+ $('niv').innerHTML=[['Lo máximo que podés gastar hoy',R.top,`Por mes, con tus ${X$(tot)} y el plan.`],['Capital para tu gasto',R.falta,R.falta>tot+1?`Tenés ${X$(tot)}: te faltan ${X$(R.falta-tot)}.`:`Tenés ${X$(tot)}: te sobran ${X$(tot-R.falta)}.`],['Capital para no perder contra la inflación',CB&&CB.real>0?capReal(GM,CB.real):oR?oR.real:NaN,CB&&CB.real>0?`En el bono ${CB.n}, inflación + ${P$(CB.real)}, vendiendo una parte por mes. Mirá «Ganarle a la inflación».`:oR?`En ${mi(oR.n)}.`:'Con estas tasas no alcanza ningún capital.']].map(([t,x,q])=>`<div>${t}<b>${isFinite(x)?X$(x):'No alcanza'}</b><p>${q}</p></div>`).join('');
+ $('rc').innerHTML=tot<1e5?'':`<b>Con ${X$(K)}, lo que podés gastar sin perder contra la inflación es ${X$(seg)} por mes.</b> El resto de los intereses solo compensa la suba de precios.`;
+ $('kg').innerHTML=[.75,1,1.5,2,3].map(f=>Math.round(R.top*f/5e4)*5e4).filter((x,i,a)=>x>0&&a.indexOf(x)===i).map(x=>`<tr><td class="name">${X$(x)}</td><td>${X$(tot*x/R.top)}</td><td class="${x<=R.top?'ok':''}">${x<=R.top?'Ya lo tenés':'Te faltan '+X$(tot*x/R.top-tot)}</td></tr>`).join('');
+ $('cap').tBodies[0].innerHTML=RN.ops.map(x=>`<tr><td class="name">${esc(x.n)}<small>${x.k==='uva'?'UVA + '+P$(x.tna)+', paga cada 30 días, a 360 días':P$(x.tna)+' anual'}</small></td>${['anio','real'].map(k=>`<td>${x[k]?X$(x[k]):x.k==='uva'?'–':'No alcanza'}</td>`).join('')}</tr>`).join('');
+ const l12=fm[11];$('rn').innerHTML=`Supone empezar hoy con toda la plata en esa inversión. En un año, ${X$(K)} en pesos compran ${P(1-l12.real/K,0)} menos.`;
+ const MZ=Object.entries(Z.mes).map(([k,x])=>[+k,x]).filter(x=>x[0]>ym(hoy)).slice(0,12);$('men').tBodies[0].innerHTML=MZ.map(([k,x])=>{const y=R.hoy.mes[k]||{int:0};return`<tr><td class="name">${mm(new Date(Math.floor(k/12),k%12,15))}</td><td>${X$(x.int)}</td><td>${X$(y.int)}</td><td>${X$(x.gasto)}</td><td class="${cl((x.int-x.gasto)/(x.gasto||1))}">${x.int<x.gasto?'−':'+'}${X$(Math.abs(x.int-x.gasto))}</td></tr>`}).join('');
+ /* mercado */
+ $('ft').textContent=uf?`El mercado de futuros espera un dólar a ${X$(ff)} en ${mesC(uf.f)}`:'Sin contratos de futuro vigentes';
+ $('fs').textContent=`Dólar mayorista. ${d.fut.mano?'Precios cargados a mano el':'Cierre de A3 del'} ${fe(D(d.fut.fecha))}. Hoy el mayorista está en ${X$(m.may)}.`;
+ $('fut').tBodies[0].innerHTML=m.FU.filter(x=>x.t>=20).map(x=>{const im=(x.p*m.fk/m.may-1)*365/x.t,h=HS.reduce((a,z)=>Math.abs(z-x.t)<Math.abs(a-x.t)?z:a),q=m.bestPF(h,A),t=q?(q.f-1)*365/h:0;return`<tr><td class="name">${fe(D(x.f))}</td><td>${X$(x.p,1)}</td><td>${X$(m.mayT(x.t,'rem'))}</td><td>${P(im)}</td><td>${P(t)}</td><td class="l"><b>${Math.abs(t-im)<.005?'Casi igual':t>im?'Plazo fijo en pesos':'Dólar'}</b></td></tr>`}).join('');
+ $('fn').textContent='Compara la suba anual del dólar que espera el mercado con la tasa anual del mejor plazo fijo en pesos al plazo más parecido. No incluye el costo de vender y recomprar dólares.';
+ if(!$('fe').contains(document.activeElement))$('fe').innerHTML=d.fut.c.filter(x=>D(x[0])>=hoy).map(x=>`<label>${mesC(x[0])}<input type="number" step="0.5" min="100" data-f="${x[0]}" value="${x[1]}"></label>`).join('');
+ $('tpb').textContent=S.banco+' 30 días';$('tpr').tBodies[0].innerHTML=[0,30,60,90,120,150,180,210,240,270,300,330].map(t=>{const e=m.esc(t),q=m.bestPF(30,A),mi=m.mine?m.tnaPF(m.mine,30,A,true):0;return`<tr><td class="name">${t?mm(addD(hoy,t)):'hoy'}</td><td>${P(m.tamT(t)/100)}</td><td>${q?P(q.tna*e):'–'}</td><td>${mi?P(mi*e):'–'}</td><td>${P(m.ipc(addD(hoy,t).getFullYear()*12+addD(hoy,t).getMonth()))}</td></tr>`}).join('');
+ {const h=d.hTam,x=h.reduce((a,z)=>z[1]>a[1]?z:a),u=h[h.length-1][1];$('tth').textContent=`La tasa en pesos ${m.tamT(355)<d.tamar[0]?'bajaría':'subiría'} de ${F(d.tamar[0],1)}% a ${F(m.tamT(355),1)}% en 12 meses`;$('tsn').textContent=`TAMAR: lo que pagan los bancos privados por depósitos grandes. Hoy ${F(d.tamar[0],2)}%; llegó a ${F(x[1],1)}% en ${mm(D(x[0]))}. La punteada es lo que espera la encuesta del Banco Central (REM).`}
+ const Q=d.pf.map(q=>{const mi=m.mias.has(q[0]);return[q,mi,...[30,90,180,360].map(t=>m.tnaPF(q,t,A,mi||!q[2]))]}).sort((x,y)=>y[2]-x[2]),T=Q.filter(x=>[[2,6],[3,2],[4,2],[5,2]].some(([c,n])=>x[c]&&Q.filter(z=>z[c]>x[c]).length<n)).slice(0,14),my=0;Q.filter(x=>x[1]&&!T.includes(x)).forEach(x=>T.push(x));
+ $('rsub').textContent=`TNA para ${X$(A)}. Un guion significa que la entidad no informa ese plazo.`;
+ $('rank').tBodies[0].innerHTML=T.map(x=>`<tr class="${x[1]?'sel':''}"><td class="name">${esc(x[0][0])}<small>${x[1]?'tu entidad':x[0][2]?'abierto a no clientes':'solo clientes'}</small></td>${x.slice(2).map(z=>`<td>${z?P$(z):'–'}</td>`).join('')}</tr>`).join('');
+ $('macro').textContent=`Hoy: riesgo país ${F(d.riesgo[0])} puntos (${fe(D(d.riesgo[1]))}); reservas USD ${F(d.reservas[0])} millones; última inflación ${F(d.ipc[0],1)}%; UVA ${X$(d.uva[0],2)}; plazo fijo promedio a 30 días ${F(d.dep30[0],2)}%. Los textos de esta tabla son del 27/12/2026; las cifras de esta línea se actualizan solas.`;
+ $('chips').innerHTML=G.filter(x=>x[1]&&est[x[0]]&&(!est[x[0]].ok||(x[0]==='fx'&&est.fx.av.length))).map(x=>{const e=est[x[0]];return`<span class="${e?e.ok?'v':'r':''}">${x[1]}${!e?'':e.ok?(x[0]==='rem'?' '+d.rem.informe:x[0]==='fut'?' '+fe(D(d.fut.fecha)):x[0]==='fx'&&e.av.length?' (MEP: precio inválido, uso '+fe(D(d.fx.bolsa[2]))+')':''):x[0]==='fut'?' (cierre del '+fe(D(d.fut.fecha))+')':' (dato guardado)'}</span>`}).join('');
+ $('fuentes').innerHTML='<ul style="padding-left:18px;margin:0 0 12px" class="s">'+G.map(x=>`<li><a href="${x[0]==='fut'?'https://rofex.primary.ventures/futuros/agropecuarios':esc(x[2].replace('&desde=',''))}" target="_blank" rel="noopener">${esc(x[4])}</a>${est[x[0]]&&!est[x[0]].ok?' <b class="bad">sin respuesta</b>':''}</li>`).join('')+'<li>Carga fija del 27/12/2026: REM de noviembre, techo de la banda, calendario electoral, cierre del dólar futuro del 23/12 y fondos de Mercado Pago, Personal Pay y Lemon (tasas del 11/12).</li></ul>';
+ posic();graficos()}
+$('aplica').onclick=aplicar;
+$('hecho').onclick=()=>{const Z=R.plan,c=Z.ev.filter(e=>e.k==='cancela').map(e=>e.x.j),ns=Z.ev.filter(e=>e.k==='hace'&&e.t<4);LS.set('pd36.u',{POS,fci:S.fci,fciF:S.fciF});
+ let caja=fciHoy()+POS.filter((p,j)=>c.includes(j)).reduce((a,p)=>a+p.c,0);const ven=Z.ev.filter(e=>e.k==='vencido');caja+=ven.reduce((a,e)=>a+e.cob,0);const v=ven.map(e=>e.x.j);POS=POS.filter((p,j)=>!c.includes(j)&&!v.includes(j));
+ ns.forEach(n=>{const k=Math.min(n.x.c,Math.floor(caja/1e4)*1e4);if(k<1e5)return;POS.push({n:n.x.n,c:Math.round(k),t:Math.round(n.x.tn*1e4)/100,i:iso(addD(hoyF(),n.t)),d:n.x.d,k:'t'});caja-=k});S.fci=Math.round(caja);S.fciF=iso(hoyF());LS.set('pd36.s',S);LS.set('pd36.p',POS);campos();pintar()};
+$('deshacer').onclick=()=>{const u=LS.get('pd36.u',null);if(u){POS=u.POS;S.fci=u.fci;S.fciF=u.fciF;S.canc=null;LS.set('pd36.s',S);LS.set('pd36.p',POS);LS.set('pd36.u',null);campos();pintar()}};
+$('ir').onclick=()=>{ir('pf',1)};
+$('gq').onchange=e=>{S.gasto=entero(e.target.value);LS.set('pd36.s',S);campos();pintar()};
+$('rg').onchange=e=>{S.gasto=entero(e.target.value);LS.set('pd36.s',S);campos();pintar()};
+$('fe').onchange=e=>{const v=parseFloat(e.target.value),x=d.fut.c.find(z=>z[0]===e.target.dataset.f);if(x&&v>=M.may*.7&&v<=M.may*3){if(d.fut.fecha!==iso(hoyF())||!d.fut.mano){d.fut.c.forEach(z=>{z[1]=Math.round(z[1]*M.fk*2)/2});d.fut.fecha=iso(hoyF());d.fut.spot=M.may;d.fut.mano=1}x[1]=v;LS.set('pd36.d',d)}document.activeElement.blur();pintar()};
+$('fr').onclick=()=>{d.fut=JSON.parse(JSON.stringify(SNAP.fut));LS.set('pd36.d',d);pintar()};
+
+const forma=x=>x.k==='wal'?'rinde todos los días':x.kk>1?`${x.kk} renovaciones de ${x.t} días, desde ${P(x.tna,2)} TNA`.replace(/^(\d+) renovaciones/,(z,n)=>`${n} plazos seguidos`):x.k==='uva'?`un solo plazo, UVA + ${P(x.tna,2)}`:x.k==='lec'?`hasta el vencimiento, ${P(x.tna,2)} mensual`:`un solo plazo, ${P(x.tna,2)} TNA`;
+
+/* posiciones */
+function calc(p){const m=M,ini=D(p.i),fin=addD(ini,p.d),q=diff(m.hoy,fin);let f;
+ if(p.k==='u'){const ks=[];let u=1;for(let x=new Date(ini);x<fin;x=addD(x,1)){const k=x.getDate()>=16?1:0,mm=x.getMonth()+k-1,y=x.getFullYear(),n=diff(new Date(y,mm,15,12),new Date(y,mm+1,15,12));u*=Math.pow(1+m.ipc(y*12+mm-1),1/n)}f=u*(1+p.t/100*p.d/365)}else f=1+p.t/100*p.d/365;
+ const cob=p.c*f,Q=Math.max(0,q);const hoyV=p.k==='u'?null:p.c*(1+p.t/100*Math.min(p.d,Math.max(0,p.d-q))/365);
+ const beH=m.ask*cob/(hoyV||cob/Math.max(1,Math.pow(f,Q/p.d)));const exp=m.askT(Q,'base');let best=null;for(const k of[30,60,90]){if(Q+k>420)continue;const x=m.opts(k,Math.max(cob,1e5),Q)[0],g=m.askT(Q,'base')*x.f/m.askT(Q+k,'base')-1;if(!best||g>best.g)best={g,k,x}}
+ return{fin,q,cob,beH,exp,best}}
+function cobertura(c){const u=addD(c.fin,0),x=M.FU.find(z=>z.t>=c.q);if(!x||c.q<=0)return null;const p=x.p*M.fk,b=c.beH*M.may/M.ask*p/M.mayT(c.q,'fut'),n=Math.floor(c.cob/(p*M.ask/M.may)/1000);return n<1?null:{p,b,n,x,ok:p<b}}
+function accion(c,ent){const nx=R&&R.plan.ev.filter(e=>e.k==='hace'&&e.t===c.q);if(nx&&nx.length)return nx.map(e=>e.x.n===ent?`renovalo en ${e.x.n}`:`pasalo a plazo fijo ${e.x.n}`)[0];const q=mejorPF(M,Math.max(c.cob,1e5),30,Math.max(0,c.q));return q&&q.tna>S.fciT/100?`pasalo a plazo fijo ${q.n}`:'pasalo al Fondo Cocos'}
+const mesC=f=>D(f).toLocaleDateString('es-AR',{month:'long',year:'numeric'}).replace(' de ',' ');
+function posic(){$('pos').tHead.innerHTML='<tr><th>Plazo fijo</th><th>Vence</th><th>Cobrás</th><th>Dólar límite</th><th>Dólar esperado</th><th class="l">Qué hacer</th><th></th></tr>';
+ $('pos').tBodies[0].innerHTML=POS.map((p,i)=>{const c=calc(p),ac=esc(accion(c,p.n)),h=cobertura(c);
+ const pr=D(p.i)>M.hoy,cn=pr&&R&&R.plan.ev.some(e=>e.k==='cancela'&&e.x.j===i),t=c.q<=0?`<b class="bad">Ya venció.</b> ${ac[0].toUpperCase()+ac.slice(1)}.`:cn?'<b class="bad">Cancelalo antes de que se debite</b> y hacelo donde pagan más.':`<b>Al vencer, ${ac}.</b> Si preferís dólares, compralos si cuestan menos de $${F(c.beH)}.`;
+ const hh=!h?'':h.ok?`<small>Podés asegurar el dólar ya, con futuros: ${h.n} contrato${h.n>1?'s':''} de ${mesC(h.x.f)} a $${F(h.p)}, por debajo de tu límite mayorista de $${F(h.b)}.</small>`:`<small>Asegurar el dólar con futuros no conviene: ${mesC(h.x.f)} está a $${F(h.p)} y tu límite mayorista es $${F(h.b)}.</small>`;
+ return`<tr><td class="name">${esc(p.n)}<small>$${F(p.c)}</small>${p.b?`<small>${p.q?F(p.q)+' nominales · ':''}${p.k==='u'?'Inflación + ':''}${P(p.r,1)} anual</small>`:`<label class="tn">${p.k==='u'?'UVA +':'Tasa anual'} <input data-tn="${i}" type="number" step="0.05" min="0" max="300" value="${p.t}"> %</label>`}</td><td>${fe(c.fin)}<small>${c.q<=0?'venció':D(p.i)>M.hoy?'empieza el '+fe(D(p.i)):'faltan '+c.q+' días'}</small></td><td>$${F(c.cob)}</td><td>$${F(c.beH)}</td><td class="${c.exp<c.beH?'ok':'bad'}">$${F(c.exp)}</td><td class="l" style="min-width:260px">${t}${hh}</td><td><button class="x" data-i="${i}" aria-label="Borrar ${esc(p.n)}">Borrar</button></td></tr>`}).join('')||'<tr><td colspan="7" class="l">Todavía no cargaste ninguno.</td></tr>'}
+$('pos').onchange=e=>{const i=e.target.dataset.tn,v=+e.target.value;if(i===undefined)return;if(v>=0&&v<=300&&e.target.value!=='')POS[+i].t=v;LS.set('pd36.p',POS);pintar()};
+$('pos').onclick=e=>{const b=e.target.closest('[data-i]');if(b){POS.splice(+b.dataset.i,1);LS.set('pd36.p',POS);pintar()}};
+$('pc').onchange=e=>e.target.value=F(entero(e.target.value));
+$('padd').onclick=()=>{const p={n:$('pn').value.trim()||S.banco,c:entero($('pc').value),t:parseFloat($('pt').value),i:$('pi').value,d:parseInt($('pd').value),k:$('pk').value};if(!p.c||!(p.t>=0)||!p.i||!(p.d>0)){$('pmsg').textContent='Completá capital, TNA, fecha y días.';return}
+ $('pmsg').textContent='';POS.push(p);LS.set('pd36.p',POS);['pn','pc','pt','pd'].forEach(k=>$(k).value='');pintar()};
+$('ics').onclick=()=>{const f=x=>iso(x).replace(/-/g,''),t=z=>z.replace(/([,;\\])/g,'\\$1').replace(/[\r\n]+/g,' '),E=[],st=new Date().toISOString().replace(/[-:]|\.\d+/g,'');
+ /* líneas de hasta 74 bytes, como pide el formato iCalendar */
+ const pl=l=>{const e=new TextEncoder();let o='',n=0;for(const ch of l){const k=e.encode(ch).length;if(n+k>73){o+='\r\n ';n=1}o+=ch;n+=k}return o};
+ PLAN.filter(x=>x.f>M.hoy).forEach((x,i)=>{const de=[x.q,x.w.replace(/<[^>]+>/g,''),'Abrí el tablero antes de decidir: las cifras son del '+fe(M.hoy)+'.'].filter(Boolean).join('. ').replace(/\.\. /g,'. ');
+  E.push(['BEGIN:VEVENT','UID:'+f(x.f)+'-'+i+'-'+st+'@pesosdolares','DTSTAMP:'+st,'DTSTART;VALUE=DATE:'+f(x.f),'DTEND;VALUE=DATE:'+f(addD(x.f,1)),'SUMMARY:'+t(x.t),'DESCRIPTION:'+t(de),'BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:PT9H','DESCRIPTION:'+t(x.t),'END:VALARM','END:VEVENT'].map(pl).join('\r\n'))});
+ if(!E.length){$('icsm').textContent='No hay fechas futuras para agendar.';return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Pesos o dolares//ES',...E,'END:VCALENDAR',''].join('\r\n')],{type:'text/calendar'}));a.download='plan-pesos-dolares.ics';a.click();$('icsm').textContent=`Se descargó un archivo con ${E.length} avisos. Abrilo con tu calendario.`};
+
+/* gráficos */
+const linea=p=>p.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join('');
+const ver=k=>!$('p-'+k).hidden;
+function graficos(){if(ver('plan'))graf5();if(ver('flujo')&&M&&R){pintaFlujo(M,R.pos,R.tot);grafFlujo()}if(ver('cuando')){graf1();graf3();graf4()}if(ver('merc'))graf2();}
+const ejeM=(t,l)=>addD(M.hoy,t).toLocaleDateString('es-AR',l?{month:'short',year:'2-digit'}:{month:'short'}).replace('.','');
+function graf1(){const m=M,s=$('g1'),W=s.clientWidth||600,Hh=380,R=W<460?70:112,L=46,X=t=>L+(W-L-R)*t/360,ts=Array.from({length:61},(_,i)=>i*6);
+ const beS=[[0,m.be(1,0)],...m.tabla.map(r=>[r.H,r.be])],q=e=>ts.map(t=>m.askT(t,e)),C={calmo:q('calmo'),tenso:q('tenso'),base:q('base'),rem:q('rem'),fut:q('fut'),techo:q('techo')};
+ const all=[...C.calmo,...C.tenso,...C.techo.slice(4),...C.fut,...beS.map(x=>x[1])],a=Math.floor(Math.min(...all)/100)*100,b=Math.ceil(Math.max(...all)/100)*100,Y=v=>Hh-34-(Hh-58)*(v-a)/(b-a),ln=k=>linea(ts.map((t,i)=>[X(t),Y(C[k][i])]));
+ let h='';for(let v=Math.ceil(a/200)*200;v<=b;v+=200)h+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="#a9cbd8"/><text x="0" y="${Y(v)+4}">${F(v)}</text>`;
+ h+=`<path d="${linea([...ts.map((t,i)=>[X(t),Y(C.tenso[i])]),...ts.map((t,i)=>[X(t),Y(C.calmo[i])]).reverse()])}Z" fill="#fff" opacity=".75"/><path d="${linea(ts.slice(4).map((t,i)=>[X(t),Y(C.techo[i+4])]))}" fill="none" stroke="#06222e" stroke-dasharray="2 5" stroke-width="1.5"/>`;
+ const el=diff(m.hoy,EL);if(el>0&&el<360)h+=`<line x1="${X(el)}" x2="${X(el)}" y1="10" y2="${Hh-34}" stroke="#06222e"/><text x="${X(el)-6}" y="${Hh-42}" text-anchor="end">Elección 24/10</text>`;
+ if(S.ref==='ambos')h+=`<path d="${ln('rem')}" fill="none" stroke="#06222e" stroke-width="1.3"/><path d="${ln('fut')}" fill="none" stroke="#06222e" stroke-width="1.3" stroke-dasharray="7 4"/>`;
+ h+=`<path d="${ln('base')}" fill="none" stroke="#06222e" stroke-width="3.2"/><path d="${linea(beS.map(x=>[X(x[0]),Y(x[1])]))}" fill="none" stroke="#ff2e7e" stroke-width="3.5"/>`;
+ if(m.salP){const t=m.salP.H,v=m.salP.be;h+=`<circle cx="${X(t)}" cy="${Y(v)}" r="7" fill="#ff2e7e" stroke="#fff" stroke-width="2"/><text x="${X(t)}" y="${Y(v)+27}" text-anchor="middle" style="font-weight:700">Comprá dólares</text>`}
+ for(let t=0;t<=360;t+=W<460?120:60)h+=`<text x="${X(t)}" y="${Hh-10}" text-anchor="${t?'middle':'start'}">${ejeM(t,1)}</text>`;
+ const z=60,lb=[[W<460?'Techo':'Techo de banda',C.techo[z],'#06222e'],['Tenso',C.tenso[z],'#06222e'],[W<460?'Límite':'Dólar límite',beS[beS.length-1][1],'#d6125f'],['Esperado',C.base[z],'#06222e'],['Calmo',C.calmo[z],'#06222e'],...(S.ref==='ambos'?[['Futuro',C.fut[z],'#06222e'],['Encuesta',C.rem[z],'#06222e']]:[])].map(x=>[x[0],Y(x[1]),x[2]]).sort((x,y)=>x[1]-y[1]);for(let i=1;i<lb.length;i++)if(lb[i][1]-lb[i-1][1]<16)lb[i][1]=lb[i-1][1]+16;
+ h+=lb.map(x=>`<text x="${W-R+8}" y="${x[1]+4}" style="fill:${x[2]};font-weight:${/Esperado|ímite/.test(x[0])?700:500}">${x[0]}</text>`).join('')+`<line id="cx" y1="10" y2="${Hh-34}" stroke="#d6125f" visibility="hidden"/>`;
+ s.setAttribute('viewBox',`0 0 ${W} ${Hh}`);s.innerHTML=h;const base='Rosa: tu dólar límite. Oscura: el dólar esperado. Cuando la oscura va por encima, conviene estar en dólares.';$('tip1').textContent=base;
+ s.onpointermove=e=>{const r=s.getBoundingClientRect(),t=Math.max(0,Math.min(360,Math.round((e.clientX-r.left-L)/(W-L-R)*360))),x=$('cx');x.setAttribute('x1',X(t));x.setAttribute('x2',X(t));x.setAttribute('visibility','visible');const i=Math.max(1,beS.findIndex(q=>q[0]>=t)),[p,q]=[beS[i-1],beS[i]],bv=p[1]+(q[1]-p[1])*(t-p[0])/(q[0]-p[0]),f=k=>X$(m.askT(t,k));
+  $('tip1').textContent=`${fe(addD(m.hoy,t))}: dólar límite ${X$(bv)}, dólar esperado ${f('base')} (encuesta ${f('rem')}, futuro ${f('fut')}), techo ${f('techo')}.`};s.onpointerleave=()=>{$('cx').setAttribute('visibility','hidden');$('tip1').textContent=base}}
+function marco(s,Hh,vals,pad){const W=s.clientWidth||520,lo=Math.min(0,...vals),hi=Math.max(0,...vals),r=(hi-lo)||.01,st=[.0025,.005,.01,.02,.05,.1].find(x=>r/x<=6)||.2,a=Math.floor((lo-r*pad)/st)*st,b=Math.ceil((hi+r*pad)/st)*st,Y=v=>Hh-30-(Hh-48)*(v-a)/(b-a);let h='';for(let v=a;v<=b+1e-9;v+=st)h+=`<line x1="50" x2="${W}" y1="${Y(v)}" y2="${Y(v)}" stroke="${Math.abs(v)<1e-9?'#06222e':'#a9cbd8'}"/><text x="0" y="${Y(v)+4}">${P(Math.abs(v)<1e-9?0:v,st<.005?2:1)}</text>`;s.setAttribute('viewBox',`0 0 ${W} ${Hh}`);return{W,Y,h}}
+function graf3(){const m=M,s=$('g3'),T=m.tabP.filter(r=>r.H<=330),k=S.ref==='ambos',{W,Y,h:h0}=marco(s,310,[...T.map(r=>r.g),...(k?T.flatMap(r=>[r.gr,r.gf]):[])],.08),X=t=>54+(W-64)*t/330;let h=h0;
+ if(k)h+=`<path d="${linea([[X(0),Y(0)],...T.map(r=>[X(r.H),Y(r.gr)]),...T.slice().reverse().map(r=>[X(r.H),Y(r.gf)]),[X(0),Y(0)]])}Z" fill="#fff" opacity=".8"/>`;
+ h+=`<path d="${linea([[X(0),Y(0)],...T.map(r=>[X(r.H),Y(r.g)])])}" fill="none" stroke="#06222e" stroke-width="3"/>`;
+ const el=diff(m.hoy,EL);if(el>0&&el<330)h+=`<line x1="${X(el)}" x2="${X(el)}" y1="10" y2="280" stroke="#06222e" stroke-dasharray="3 4"/><text x="${X(el)-5}" y="22" text-anchor="end">Elección</text>`;
+ if(m.salP){const z=m.salP;for(const n of[60,30]){const t=z.H-n;if(t>=0){h+=`<line x1="${X(t)}" x2="${X(t)}" y1="${Y(0)-9}" y2="${Y(0)+9}" stroke="#d6125f" stroke-width="3"/><text x="${X(t)}" y="${Y(0)+25}" text-anchor="${t<20?'start':'middle'}" style="fill:#d6125f;font-weight:600">${W<460?n:'−'+n+' d'}</text>`}}h+=`<circle cx="${X(z.H)}" cy="${Y(z.g)}" r="8" fill="#ff2e7e" stroke="#fff" stroke-width="2"/><text x="${X(z.H)}" y="${Y(z.g)-14}" text-anchor="middle" style="font-weight:700">Comprá: ${Ps(z.g)}</text>`}
+ for(let t=0;t<=330;t+=W<420?90:60)h+=`<text x="${X(t)}" y="304" text-anchor="${t?'middle':'start'}">${ejeM(t)}</text>`;s.innerHTML=h}
+function graf4(){const m=M,s=$('g4'),T=m.meses.filter(x=>x.ent),{W,Y,h:h0}=marco(s,310,[...T.map(r=>r.ent.g),.012],.05),bw=(W-60)/T.length;let h=h0;h+=`<line x1="50" x2="${W}" y1="${Y(.01)}" y2="${Y(.01)}" stroke="#d6125f" stroke-dasharray="5 4" stroke-width="2"/><text x="${W}" y="${Y(.01)-7}" text-anchor="end" style="fill:#d6125f;font-weight:600">Conviene vender desde +1%</text>`;
+ T.forEach((x,i)=>{const g=x.ent.g,a=Y(Math.max(0,g)),b=Y(Math.min(0,g));h+=`<rect x="${56+i*bw}" y="${a}" width="${bw*.72}" height="${Math.max(1,b-a)}" fill="${g>=.01?'#0b6b52':'#06222e'}"><title>${fe(addD(m.hoy,x.t0))}: ${Ps(g)} a ${x.ent.k} días</title></rect>`;if(!(i%(W<420?3:2)))h+=`<text x="${56+i*bw+bw*.36}" y="304" text-anchor="middle">${ejeM(x.t0)}</text>`});s.innerHTML=h}
+function graf2(){const m=M,s=$('g2'),W=s.clientWidth||500,Hh=250,h0=d.hTam,a=D(h0[0][0]),n=diff(a,m.hoy),T=n+360,X=t=>38+(W-38-50)*t/T,mx=Math.ceil(Math.max(...h0.map(x=>x[1]))/10)*10,Y=v=>Hh-30-(Hh-46)*v/mx;let h='';
+ for(let v=0;v<=mx;v+=10)h+=`<line x1="38" x2="${W-50}" y1="${Y(v)}" y2="${Y(v)}" stroke="#a9cbd8"/><text x="0" y="${Y(v)+4}">${v}%</text>`;
+ h+=`<path d="${linea(h0.map(x=>[X(diff(a,D(x[0]))),Y(x[1])]))}" fill="none" stroke="#06222e" stroke-width="3"/><path d="${linea(Array.from({length:13},(_,i)=>[X(n+30*i),Y(m.tamT(30*i))]))}" fill="none" stroke="#ff2e7e" stroke-width="3" stroke-dasharray="6 5"/><text x="${W-44}" y="${Y(m.tamT(360))+4}" style="font-weight:600;fill:#d6125f">${F(m.tamT(360),1)}%</text>`;
+ h+=`<text x="38" y="${Hh-6}">${a.toLocaleDateString('es-AR',{month:'short',year:'2-digit'})}</text><text x="${X(n)}" y="${Hh-6}" text-anchor="middle">hoy</text><text x="${W-50}" y="${Hh-6}" text-anchor="end">${ejeM(360,1)}</text>`;s.setAttribute('viewBox',`0 0 ${W} ${Hh}`);s.innerHTML=h}
+function graf5(){const s=$('g5'),W=s.clientWidth||500,Hh=330,q=Object.keys(R.plan.mes).map(Number).filter(k=>k>ym(M.hoy)).sort((a,b)=>a-b).slice(0,12),f=q.map(k=>({k,i:R.plan.mes[k].int,g:R.plan.mes[k].gasto,o:(R.hoy.mes[k]||{int:0}).int}));if(!f.length)return;const mz=Math.max(1,...f.map(x=>Math.max(x.i,x.g,x.o)))*1.12/4,pz=10**Math.floor(Math.log10(mz)),mx=4*pz*[1,1.5,2,2.5,5,10].find(z=>z*pz>=mz),Y=v=>Hh-30-(Hh-62)*v/mx,bw=(W-56)/f.length,K=v=>!v?'0':v>=1e6?F(v/1e6,1)+' M':F(v/1e3)+' mil';let h='';
+ for(let i=0;i<=4;i++)h+=`<line x1="54" x2="${W}" y1="${Y(mx*i/4)}" y2="${Y(mx*i/4)}" stroke="#a9cbd8"/><text x="0" y="${Y(mx*i/4)+4}">${K(mx*i/4)}</text>`;
+ f.forEach((x,i)=>{const a=56+i*bw;h+=`<rect x="${a}" y="${Y(x.i)}" width="${bw*.52}" height="${Y(0)-Y(x.i)}" fill="#06222e"/><rect x="${a+bw*.52}" y="${Y(x.o)}" width="${bw*.28}" height="${Y(0)-Y(x.o)}" fill="#7fb0c1"/>`;if(!(i%(W<460?3:2)))h+=`<text x="${a+bw*.4}" y="${Hh-8}" text-anchor="middle">${new Date(Math.floor(x.k/12),x.k%12,15).toLocaleDateString('es-AR',{month:'short'}).replace('.','')}</text>`});
+ const p=f.map((x,i)=>x.g>0?[56+i*bw+bw*.4,Y(x.g)]:null).filter(Boolean);if(p.length)h+=`<path d="${linea(p)}" fill="none" stroke="#dff1f7" stroke-width="7"/><path d="${linea(p)}" fill="none" stroke="#ff2e7e" stroke-width="3.5"/>`;s.setAttribute('viewBox',`0 0 ${W} ${Hh}`);s.innerHTML=h}
+
+let an=0;new ResizeObserver(()=>{const w=document.body.clientWidth;if(M&&w!==an){an=w;graficos()}}).observe(document.body);
+ir(location.hash.slice(1));addEventListener('hashchange',()=>ir(location.hash.slice(1)));campos();pintar();$('hora').textContent='Buscando datos…';actualizar();setInterval(()=>{if(!document.hidden)actualizar()},6e5);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&d.fecha!==iso(hoyF()))actualizar()});
+}
+
+</script></body></html>
